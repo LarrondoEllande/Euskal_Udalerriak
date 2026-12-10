@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+:root{--ink:#1d302b;--green:#214d42;--green2:#2e6a58;--cream:#f6f3eb;--paper:#fffdf8;--line:#e6e1d5;--muted:#7d877f;--yellow:#f0c75e;--red:#d94d43;--good:#38a477}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;min-height:100vh}.topbar{height:76px;padding:0 max(22px,calc((100vw - 1120px)/2));display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);background:#fbf9f3}.brand-mark{width:38px;height:38px;background:var(--green);color:#fff;border-radius:11px;display:grid;place-items:center;font-family:'Playfair Display';font-size:25px}.brand{font-weight:800;letter-spacing:2px;font-size:13px}.brand span{color:var(--green2)}.tagline{font-size:10px;color:var(--muted);margin-top:2px;letter-spacing:.3px}.topbar .ghost{margin-left:auto}.shell{max-width:980px;margin:38px auto 55px;padding:0 20px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,46px);box-shadow:0 16px 45px #4c49340c}.home-panel{max-width:790px;margin:auto}.eyebrow,.section-label{font-size:10px;font-weight:800;letter-spacing:1.8px;color:var(--green2)}h1{font-family:'Playfair Display',serif;font-size:clamp(38px,6vw,58px);line-height:1.04;margin:15px 0 14px;letter-spacing:-1.6px}h1 em{color:var(--green2)}.intro{color:#69756d;max-width:520px;line-height:1.6;font-size:14px;margin-bottom:32px}.section-label{margin:26px 0 12px;color:#7a8279}.mode-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.mode-card{border:1px solid var(--line);background:#fff;border-radius:13px;padding:15px 13px;text-align:left;cursor:pointer;color:var(--ink);display:flex;flex-direction:column;gap:6px;min-height:120px;transition:.18s}.mode-card:hover,.mode-card.selected{border-color:var(--green2);background:#f1f6f1;box-shadow:inset 0 0 0 1px var(--green2)}.mode-icon{font-size:21px;color:var(--green2);font-weight:800}.mode-card strong{font-size:13px}.mode-card small{font-size:11px;color:var(--muted);line-height:1.35}.select{width:100%;border:1px solid var(--line);border-radius:10px;padding:13px;background:#fff;color:var(--ink);font:inherit}.difficulty-row{display:flex;gap:8px}.difficulty-row button,.secondary,.ghost{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:9px;padding:10px 15px;font:600 12px 'DM Sans';cursor:pointer}.difficulty-row button.selected{background:#eaf1eb;border-color:#739382;color:var(--green)}.home-actions{display:flex;gap:10px;margin-top:27px}.primary{background:var(--green);color:#fff;border:0;border-radius:10px;padding:14px 20px;font:700 13px 'DM Sans';cursor:pointer;transition:.15s}.primary:hover{background:var(--green2);transform:translateY(-1px)}.primary span{margin-left:18px;font-size:18px}.secondary{padding:13px 17px}.ghost{border-color:transparent;background:transparent;color:var(--green2)}.small{font-size:11px;padding:8px 12px}.muted{color:var(--muted)}.tiny{font-size:11px}.hidden{display:none!important}.game-panel{padding:24px}.game-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.game-title{text-align:center;display:flex;flex-direction:column;gap:3px}.game-title span{font-size:9px;letter-spacing:1.7px;color:var(--green2);font-weight:800}.game-title strong{font-size:14px}.progress-line{height:5px;background:#ece9df;border-radius:9px;margin:23px 0 10px;overflow:hidden}.progress-line div{height:100%;background:var(--green2);width:0;transition:width .25s}.score-row{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;font-weight:600}.challenge{max-width:570px;text-align:center;margin:55px auto 45px}.challenge h2{font-family:'Playfair Display';font-size:36px;margin:10px 0 22px}.challenge input,.shape-answer input{width:min(100%,470px);padding:16px;border:1px solid #dcd8cc;border-radius:10px;background:#fff;font:15px 'DM Sans';outline:none}.challenge input:focus,.shape-answer input:focus{border-color:var(--green2);box-shadow:0 0 0 3px #2e6a5818}.suggestions{max-width:470px;margin:0 auto;text-align:left;position:relative;z-index:2}.suggestion{padding:9px 13px;background:#fff;border:1px solid var(--line);border-top:0;cursor:pointer;font-size:12px}.suggestion:hover{background:#eef4ee}.feedback{min-height:22px;font-size:12px;font-weight:700;color:var(--green2)}.feedback.bad{color:var(--red)}.challenge .primary{min-width:180px}.game-foot{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:15px}.map-area{position:relative;margin:20px auto 12px}.map-instruction{text-align:center;font-weight:700;margin:10px 0 15px}.map-viewport{height:min(62vh,600px);min-height:320px;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:#f3eee1;cursor:grab}.map-canvas{width:100%;height:100%;display:flex;align-items:center;justify-content:center;transform-origin:center;transition:transform .12s}.map-canvas svg{width:100%;height:100%;object-fit:contain}.map-canvas svg path,.map-canvas svg g{transition:fill .12s,stroke .12s,stroke-width .12s}.map-canvas [data-game-muni]{cursor:pointer}.map-canvas [data-game-muni]:hover{fill:#f4c84e!important;stroke:#183c35!important;stroke-width:2.8!important;filter:drop-shadow(0 0 2px #fff)}.map-canvas .is-target{fill:#efc34d!important;stroke:#73550c!important;stroke-width:2.2!important}.map-canvas .is-correct{fill:#46b486!important;stroke:#145b43!important;stroke-width:2.4!important}.map-canvas .is-wrong{fill:#df6258!important;stroke:#8c211c!important;stroke-width:2.4!important}.map-tools{display:flex;justify-content:center;gap:8px;margin:12px}.map-tools button{width:35px;height:32px;border:1px solid var(--line);background:#fff;border-radius:8px;font-size:18px;cursor:pointer}.shape-answer{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.shape-answer input{width:min(100%,360px)}.overlay{position:fixed;inset:0;background:#172b25a8;display:grid;place-items:center;padding:20px;z-index:10}.pause-card{background:var(--paper);padding:35px;border-radius:18px;text-align:center;width:min(100%,390px)}.pause-card h2{font-family:'Playfair Display';font-size:32px}.pause-card button{width:100%;margin-top:9px}#statsContent{margin-top:25px}.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:#f4f3ec;padding:18px;border-radius:12px}.stat strong{font-size:25px;display:block}.stat span{font-size:10px;color:var(--muted)}footer{text-align:center;color:#9aa198;font-size:9px;letter-spacing:1.5px;padding:0 15px 24px}footer span{padding:0 8px}@media(max-width:650px){.shell{margin:18px auto 35px;padding:0 12px}.mode-grid{grid-template-columns:1fr}.mode-card{min-height:0;display:grid;grid-template-columns:35px 1fr;align-items:center}.mode-card small{grid-column:2}.mode-icon{grid-row:span 2}.panel{border-radius:16px;padding:22px 17px}.game-panel{padding:15px}.game-head .ghost{font-size:11px;padding:8px 4px}.challenge{margin:38px auto}.score-row{font-size:10px}.stat-grid{grid-template-columns:1fr 1fr}}
+
+/* Nouvelle apparence de la carte */
+.map-viewport {
+  background: #f3eee1;
+}
+
+.map-canvas svg path {
+  fill: #e8e1d2 !important;
+  stroke: #758779 !important;
+  stroke-width: 0.75 !important;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+
+/* Survol */
+.map-canvas svg path:hover {
+  fill: #f4c84e !important;
+  stroke: #183c35 !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Commune à identifier : Forma eta kokapena */
+.map-canvas .is-target {
+  fill: #efc34d !important;
+  stroke: #73550c !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Commune trouvée */
+.map-canvas .is-correct {
+  fill: #46b486 !important;
+  stroke: #145b43 !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Trois erreurs */
+.map-canvas .is-wrong {
+  fill: #df6258 !important;
+  stroke: #8c211c !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Suggestions réservées au mode Forma eta kokapena */
+.shape-answer {
+  position: relative;
+}
+
+.shape-answer .suggestions {
+  flex-basis: 100%;
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+/* Couleurs des communes */
+.map-canvas svg path.is-correct {
+  fill: #46b486 !important;
+  stroke: #145b43 !important;
+  stroke-width: 1.8 !important;
+}
+
+.map-canvas svg path.is-target {
+  fill: #efc34d !important;
+  stroke: #73550c !important;
+  stroke-width: 1.8 !important;
+}
+
+.map-canvas svg path.is-wrong {
+  fill: #df6258 !important;
+  stroke: #8c211c !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Les communes hors du territoire sélectionné restent masquées */
+.map-canvas svg g[style*="display: none"] {
+  display: none !important;
+}
+
+/* Interaction avec les communes */
+.map-canvas svg path {
+  cursor: pointer;
+  pointer-events: all;
+}
+
+/* Couleurs des communes */
+.map-canvas svg path.is-correct {
+  fill: #46b486 !important;
+  stroke: #145b43 !important;
+  stroke-width: 1.8 !important;
+}
+
+.map-canvas svg path.is-target {
+  fill: #efc34d !important;
+  stroke: #73550c !important;
+  stroke-width: 1.8 !important;
+}
+
+.map-canvas svg path.is-wrong {
+  fill: #df6258 !important;
+  stroke: #8c211c !important;
+  stroke-width: 1.8 !important;
+}
+
+.map-canvas svg g[style*="display: none"] {
+  display: none !important;
+}
+
+.map-canvas svg path {
+  cursor: pointer;
+  pointer-events: all;
+}
+

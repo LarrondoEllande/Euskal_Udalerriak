@@ -1,0 +1,239 @@
+
+<!doctype html>
+<html lang="eu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c35">
+  <title>Eskual Udalerriak</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <div class="brand-mark">E</div>
+    <div>
+      <div class="brand">ESKUAL <span>UDALERRIAK</span></div>
+      <div class="tagline">Euskal Herriko udalerriak ezagutzen</div>
+    </div>
+    <button id="statsBtn" class="ghost small">Estatistikak</button>
+  </header>
+
+  <main class="shell">
+
+    <!-- MENU PRINCIPAL -->
+    <section id="home" class="panel home-panel">
+
+      <p class="eyebrow">ONGI ETORRI</p>
+
+      <h1>
+        Euskal Herria ezagutu,<br>
+        <em>udalerriz udalerri.</em>
+      </h1>
+
+      <p class="intro">
+        Aukeratu jokoa eta lurraldea. Zure aurrerapena automatikoki gordeko da.
+      </p>
+
+      <div class="section-label">JOKO MODUA</div>
+
+      <div class="mode-grid">
+
+        <button class="mode-card selected" data-mode="write">
+          <span class="mode-icon">Aa</span>
+          <strong>Idatziz</strong>
+          <small>Idatzi udalerrien izenak oroimenetik</small>
+        </button>
+
+        <button class="mode-card" data-mode="locate">
+          <span class="mode-icon">⌖</span>
+          <strong>Kokapena</strong>
+          <small>Aurkitu udalerria mapan</small>
+        </button>
+
+        <button class="mode-card" data-mode="shape">
+          <span class="mode-icon">⬡</span>
+          <strong>Forma eta kokapena</strong>
+          <small>Asmatzen saiatu, izenik gabe</small>
+        </button>
+
+      </div>
+
+      <div class="section-label">LURRALDEA</div>
+      <select id="scope" class="select"></select>
+
+
+      <div class="home-actions">
+        <button id="startBtn" class="primary">
+          Jolasten hasi <span>→</span>
+        </button>
+        <button id="resumeBtn" class="secondary hidden">
+          Jarraitu
+        </button>
+      </div>
+
+      <p id="savedHint" class="muted tiny"></p>
+
+    </section>
+
+
+    <!-- JEU -->
+    <section id="game" class="panel game-panel hidden">
+
+      <div class="game-head">
+
+        <button id="menuBtn" class="ghost">
+          ← Menua
+        </button>
+
+        <div class="game-title">
+          <span id="modeLabel">IDATZIZ</span>
+          <strong id="scopeLabel">Euskal Herria</strong>
+        </div>
+
+        <button id="pauseBtn" class="ghost">
+          Gelditu Ⅱ
+        </button>
+
+      </div>
+
+      <div class="progress-line">
+        <div id="progressFill"></div>
+      </div>
+
+      <div class="score-row">
+        <span id="scoreText">0 / 682</span>
+        <span id="percentText">0 %</span>
+        <span id="remainingText">682 falta dira</span>
+      </div>
+
+
+      <!-- MODE IDATZIZ -->
+      <div id="writeArea" class="challenge">
+
+        <p class="eyebrow">IDATZI UDALERRIAK</p>
+
+        <h2 id="questionName" class="hidden">—</h2>
+
+        <input
+          id="answer"
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          placeholder="Idatzi udalerriaren izena…"
+        >
+
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+
+        <button id="checkBtn" class="primary">
+          Egiaztatu
+        </button>
+
+      </div>
+
+
+      <!-- CARTE -->
+      <div id="mapArea" class="map-area hidden">
+
+        <div class="map-instruction" id="mapInstruction">
+          Bilatu udalerria mapan
+        </div>
+
+        <div id="mapViewport" class="map-viewport">
+          <div id="mapCanvas" class="map-canvas"></div>
+        </div>
+
+        <div class="map-tools">
+          <button id="zoomOut" title="Urrundu">−</button>
+          <button id="zoomIn" title="Hurbildu">+</button>
+          <button id="zoomReset" title="Berrezarri">↺</button>
+        </div>
+
+        <p id="mapFeedback" class="feedback" aria-live="polite"></p>
+
+
+        <!-- MODE FORMA ETA KOKAPENA -->
+        <div id="shapeAnswer" class="shape-answer hidden">
+
+          <input
+            id="shapeInput"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            placeholder="Zein udalerri da?"
+          >
+
+          <div id="suggestions" class="suggestions"></div>
+
+          <button id="shapeCheck" class="primary">
+            Egiaztatu
+          </button>
+
+        </div>
+
+      </div>
+
+
+      <div class="game-foot">
+
+        <button id="skipBtn" class="secondary">
+          Saltatu
+        </button>
+
+        <button id="reviewBtn" class="ghost">
+          Akatsak berrikusi
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- STATISTIQUES -->
+    <section id="stats" class="panel hidden">
+
+      <div class="game-head">
+        <button id="statsBack" class="ghost">← Menua</button>
+        <h2>Estatistikak</h2>
+      </div>
+
+      <div id="statsContent"></div>
+
+    </section>
+
+
+    <!-- PAUSE -->
+    <section id="pauseOverlay" class="overlay hidden">
+
+      <div class="pause-card">
+
+        <p class="eyebrow">JOKOA GELDITUTA</p>
+
+        <h2>Ondo ari zara.</h2>
+
+        <p>Zure aurrerapena gordeta dago.</p>
+
+        <button id="continueBtn" class="primary">
+          Jarraitu
+        </button>
+
+        <button id="quitBtn" class="secondary">
+          Menu nagusira itzuli
+        </button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <footer>
+    ESKUAL UDALERRIAK <span>·</span> Euskal Herria
+  </footer>
+
+  <script src="app.js"></script>
+
+</body>
+</html>

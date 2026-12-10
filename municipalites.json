@@ -1,0 +1,5911 @@
+{
+  "schema_version": 1,
+  "language": "eu",
+  "normalization": {
+    "case_insensitive": true,
+    "ignore_diacritics": true,
+    "trim_whitespace": true,
+    "collapse_spaces": true
+  },
+  "territories": [
+    "Nafarroa",
+    "Araba",
+    "Bizkaia",
+    "Gipuzkoa",
+    "Lapurdi",
+    "Baxe-Nafarroa",
+    "Zuberoa"
+  ],
+  "municipalities": [
+    {
+      "id": "nafarroa-abaigar",
+      "territory": "Nafarroa",
+      "name": "Abaigar",
+      "accepted_answers": [
+        "Abaigar"
+      ]
+    },
+    {
+      "id": "nafarroa-abartzuza",
+      "territory": "Nafarroa",
+      "name": "Abartzuza",
+      "accepted_answers": [
+        "Abartzuza"
+      ]
+    },
+    {
+      "id": "nafarroa-abaurregaina",
+      "territory": "Nafarroa",
+      "name": "Abaurregaina",
+      "accepted_answers": [
+        "Abaurregaina"
+      ]
+    },
+    {
+      "id": "nafarroa-abaurrepea",
+      "territory": "Nafarroa",
+      "name": "Abaurrepea",
+      "accepted_answers": [
+        "Abaurrepea"
+      ]
+    },
+    {
+      "id": "nafarroa-aberin",
+      "territory": "Nafarroa",
+      "name": "Aberin",
+      "accepted_answers": [
+        "Aberin"
+      ]
+    },
+    {
+      "id": "nafarroa-ablitas",
+      "territory": "Nafarroa",
+      "name": "Ablitas",
+      "accepted_answers": [
+        "Ablitas"
+      ]
+    },
+    {
+      "id": "nafarroa-adios",
+      "territory": "Nafarroa",
+      "name": "Adios",
+      "accepted_answers": [
+        "Adios"
+      ]
+    },
+    {
+      "id": "nafarroa-agoitz",
+      "territory": "Nafarroa",
+      "name": "Agoitz",
+      "accepted_answers": [
+        "Agoitz",
+        "Aoiz"
+      ]
+    },
+    {
+      "id": "nafarroa-aguilar-kodes",
+      "territory": "Nafarroa",
+      "name": "Aguilar Kodes",
+      "accepted_answers": [
+        "Aguilar Kodes",
+        "Aguilar de Codés"
+      ]
+    },
+    {
+      "id": "nafarroa-aiegi",
+      "territory": "Nafarroa",
+      "name": "Aiegi",
+      "accepted_answers": [
+        "Aiegi",
+        "Ayegui"
+      ]
+    },
+    {
+      "id": "nafarroa-alesbes",
+      "territory": "Nafarroa",
+      "name": "Alesbes",
+      "accepted_answers": [
+        "Alesbes",
+        "Villafranca"
+      ]
+    },
+    {
+      "id": "nafarroa-allin",
+      "territory": "Nafarroa",
+      "name": "Allin",
+      "accepted_answers": [
+        "Allin"
+      ]
+    },
+    {
+      "id": "nafarroa-allo",
+      "territory": "Nafarroa",
+      "name": "Allo",
+      "accepted_answers": [
+        "Allo"
+      ]
+    },
+    {
+      "id": "nafarroa-altsasu",
+      "territory": "Nafarroa",
+      "name": "Altsasu",
+      "accepted_answers": [
+        "Altsasu",
+        "Alsasua"
+      ]
+    },
+    {
+      "id": "nafarroa-ameskoabarrena",
+      "territory": "Nafarroa",
+      "name": "Ameskoabarrena",
+      "accepted_answers": [
+        "Ameskoabarrena",
+        "Améscoa Baja"
+      ]
+    },
+    {
+      "id": "nafarroa-andosilla",
+      "territory": "Nafarroa",
+      "name": "Andosilla",
+      "accepted_answers": [
+        "Andosilla"
+      ]
+    },
+    {
+      "id": "nafarroa-antsoain",
+      "territory": "Nafarroa",
+      "name": "Antsoain",
+      "accepted_answers": [
+        "Antsoain",
+        "Ansoáin"
+      ]
+    },
+    {
+      "id": "nafarroa-antzin",
+      "territory": "Nafarroa",
+      "name": "Antzin",
+      "accepted_answers": [
+        "Antzin",
+        "Ancín"
+      ]
+    },
+    {
+      "id": "nafarroa-anue",
+      "territory": "Nafarroa",
+      "name": "Anue",
+      "accepted_answers": [
+        "Anue"
+      ]
+    },
+    {
+      "id": "nafarroa-anorbe",
+      "territory": "Nafarroa",
+      "name": "Añorbe",
+      "accepted_answers": [
+        "Añorbe"
+      ]
+    },
+    {
+      "id": "nafarroa-araitz",
+      "territory": "Nafarroa",
+      "name": "Araitz",
+      "accepted_answers": [
+        "Araitz"
+      ]
+    },
+    {
+      "id": "nafarroa-arakil",
+      "territory": "Nafarroa",
+      "name": "Arakil",
+      "accepted_answers": [
+        "Arakil"
+      ]
+    },
+    {
+      "id": "nafarroa-aranaratxe",
+      "territory": "Nafarroa",
+      "name": "Aranaratxe",
+      "accepted_answers": [
+        "Aranaratxe",
+        "Aranarache"
+      ]
+    },
+    {
+      "id": "nafarroa-aranguren",
+      "territory": "Nafarroa",
+      "name": "Aranguren",
+      "accepted_answers": [
+        "Aranguren"
+      ]
+    },
+    {
+      "id": "nafarroa-arano",
+      "territory": "Nafarroa",
+      "name": "Arano",
+      "accepted_answers": [
+        "Arano"
+      ]
+    },
+    {
+      "id": "nafarroa-arantza",
+      "territory": "Nafarroa",
+      "name": "Arantza",
+      "accepted_answers": [
+        "Arantza"
+      ]
+    },
+    {
+      "id": "nafarroa-aras",
+      "territory": "Nafarroa",
+      "name": "Aras",
+      "accepted_answers": [
+        "Aras"
+      ]
+    },
+    {
+      "id": "nafarroa-arbizu",
+      "territory": "Nafarroa",
+      "name": "Arbizu",
+      "accepted_answers": [
+        "Arbizu"
+      ]
+    },
+    {
+      "id": "nafarroa-arellano",
+      "territory": "Nafarroa",
+      "name": "Arellano",
+      "accepted_answers": [
+        "Arellano"
+      ]
+    },
+    {
+      "id": "nafarroa-areso",
+      "territory": "Nafarroa",
+      "name": "Areso",
+      "accepted_answers": [
+        "Areso"
+      ]
+    },
+    {
+      "id": "nafarroa-arguedas",
+      "territory": "Nafarroa",
+      "name": "Arguedas",
+      "accepted_answers": [
+        "Arguedas"
+      ]
+    },
+    {
+      "id": "nafarroa-aria",
+      "territory": "Nafarroa",
+      "name": "Aria",
+      "accepted_answers": [
+        "Aria"
+      ]
+    },
+    {
+      "id": "nafarroa-aribe",
+      "territory": "Nafarroa",
+      "name": "Aribe",
+      "accepted_answers": [
+        "Aribe"
+      ]
+    },
+    {
+      "id": "nafarroa-armanantzas",
+      "territory": "Nafarroa",
+      "name": "Armañantzas",
+      "accepted_answers": [
+        "Armañantzas",
+        "Armañanzas"
+      ]
+    },
+    {
+      "id": "nafarroa-arroitz",
+      "territory": "Nafarroa",
+      "name": "Arroitz",
+      "accepted_answers": [
+        "Arroitz",
+        "Arróniz"
+      ]
+    },
+    {
+      "id": "nafarroa-arruazu",
+      "territory": "Nafarroa",
+      "name": "Arruazu",
+      "accepted_answers": [
+        "Arruazu"
+      ]
+    },
+    {
+      "id": "nafarroa-artaxoa",
+      "territory": "Nafarroa",
+      "name": "Artaxoa",
+      "accepted_answers": [
+        "Artaxoa",
+        "Artajona"
+      ]
+    },
+    {
+      "id": "nafarroa-artazu",
+      "territory": "Nafarroa",
+      "name": "Artazu",
+      "accepted_answers": [
+        "Artazu"
+      ]
+    },
+    {
+      "id": "nafarroa-artzibar",
+      "territory": "Nafarroa",
+      "name": "Artzibar",
+      "accepted_answers": [
+        "Artzibar",
+        "Valle de Arce"
+      ]
+    },
+    {
+      "id": "nafarroa-atarrabia",
+      "territory": "Nafarroa",
+      "name": "Atarrabia",
+      "accepted_answers": [
+        "Atarrabia",
+        "Villava"
+      ]
+    },
+    {
+      "id": "nafarroa-atetz",
+      "territory": "Nafarroa",
+      "name": "Atetz",
+      "accepted_answers": [
+        "Atetz",
+        "Atez"
+      ]
+    },
+    {
+      "id": "nafarroa-auritz",
+      "territory": "Nafarroa",
+      "name": "Auritz",
+      "accepted_answers": [
+        "Auritz",
+        "Burguete"
+      ]
+    },
+    {
+      "id": "nafarroa-azagra",
+      "territory": "Nafarroa",
+      "name": "Azagra",
+      "accepted_answers": [
+        "Azagra"
+      ]
+    },
+    {
+      "id": "nafarroa-azkoien",
+      "territory": "Nafarroa",
+      "name": "Azkoien",
+      "accepted_answers": [
+        "Azkoien",
+        "Peralta"
+      ]
+    },
+    {
+      "id": "nafarroa-azuelo",
+      "territory": "Nafarroa",
+      "name": "Azuelo",
+      "accepted_answers": [
+        "Azuelo"
+      ]
+    },
+    {
+      "id": "nafarroa-bakaiku",
+      "territory": "Nafarroa",
+      "name": "Bakaiku",
+      "accepted_answers": [
+        "Bakaiku"
+      ]
+    },
+    {
+      "id": "nafarroa-baranain",
+      "territory": "Nafarroa",
+      "name": "Barañain",
+      "accepted_answers": [
+        "Barañain"
+      ]
+    },
+    {
+      "id": "nafarroa-barasoain",
+      "territory": "Nafarroa",
+      "name": "Barasoain",
+      "accepted_answers": [
+        "Barasoain"
+      ]
+    },
+    {
+      "id": "nafarroa-barbarin",
+      "territory": "Nafarroa",
+      "name": "Barbarin",
+      "accepted_answers": [
+        "Barbarin"
+      ]
+    },
+    {
+      "id": "nafarroa-bargota",
+      "territory": "Nafarroa",
+      "name": "Bargota",
+      "accepted_answers": [
+        "Bargota"
+      ]
+    },
+    {
+      "id": "nafarroa-barillas",
+      "territory": "Nafarroa",
+      "name": "Barillas",
+      "accepted_answers": [
+        "Barillas"
+      ]
+    },
+    {
+      "id": "nafarroa-basaburua",
+      "territory": "Nafarroa",
+      "name": "Basaburua",
+      "accepted_answers": [
+        "Basaburua"
+      ]
+    },
+    {
+      "id": "nafarroa-baztan",
+      "territory": "Nafarroa",
+      "name": "Baztan",
+      "accepted_answers": [
+        "Baztan"
+      ]
+    },
+    {
+      "id": "nafarroa-beire",
+      "territory": "Nafarroa",
+      "name": "Beire",
+      "accepted_answers": [
+        "Beire"
+      ]
+    },
+    {
+      "id": "nafarroa-bera",
+      "territory": "Nafarroa",
+      "name": "Bera",
+      "accepted_answers": [
+        "Bera",
+        "Vera de Bidasoa"
+      ]
+    },
+    {
+      "id": "nafarroa-beraskoain",
+      "territory": "Nafarroa",
+      "name": "Beraskoain",
+      "accepted_answers": [
+        "Beraskoain",
+        "Belascoáin"
+      ]
+    },
+    {
+      "id": "nafarroa-berbintzana",
+      "territory": "Nafarroa",
+      "name": "Berbintzana",
+      "accepted_answers": [
+        "Berbintzana",
+        "Berbinzana"
+      ]
+    },
+    {
+      "id": "nafarroa-beriain",
+      "territory": "Nafarroa",
+      "name": "Beriain",
+      "accepted_answers": [
+        "Beriain"
+      ]
+    },
+    {
+      "id": "nafarroa-berriobeiti",
+      "territory": "Nafarroa",
+      "name": "Berriobeiti",
+      "accepted_answers": [
+        "Berriobeiti",
+        "Berrioplano"
+      ]
+    },
+    {
+      "id": "nafarroa-berriozar",
+      "territory": "Nafarroa",
+      "name": "Berriozar",
+      "accepted_answers": [
+        "Berriozar"
+      ]
+    },
+    {
+      "id": "nafarroa-bertizarana",
+      "territory": "Nafarroa",
+      "name": "Bertizarana",
+      "accepted_answers": [
+        "Bertizarana"
+      ]
+    },
+    {
+      "id": "nafarroa-betelu",
+      "territory": "Nafarroa",
+      "name": "Betelu",
+      "accepted_answers": [
+        "Betelu"
+      ]
+    },
+    {
+      "id": "nafarroa-bidankoze",
+      "territory": "Nafarroa",
+      "name": "Bidankoze",
+      "accepted_answers": [
+        "Bidankoze",
+        "Vidángoz"
+      ]
+    },
+    {
+      "id": "nafarroa-bidaurreta",
+      "territory": "Nafarroa",
+      "name": "Bidaurreta",
+      "accepted_answers": [
+        "Bidaurreta"
+      ]
+    },
+    {
+      "id": "nafarroa-biurrun-olkotz",
+      "territory": "Nafarroa",
+      "name": "Biurrun-Olkotz",
+      "accepted_answers": [
+        "Biurrun-Olkotz",
+        "Biurrun-Olcoz"
+      ]
+    },
+    {
+      "id": "nafarroa-bunuel",
+      "territory": "Nafarroa",
+      "name": "Buñuel",
+      "accepted_answers": [
+        "Buñuel"
+      ]
+    },
+    {
+      "id": "nafarroa-burgi",
+      "territory": "Nafarroa",
+      "name": "Burgi",
+      "accepted_answers": [
+        "Burgi",
+        "Burgui"
+      ]
+    },
+    {
+      "id": "nafarroa-burlata",
+      "territory": "Nafarroa",
+      "name": "Burlata",
+      "accepted_answers": [
+        "Burlata",
+        "Burlada"
+      ]
+    },
+    {
+      "id": "nafarroa-cabanillas",
+      "territory": "Nafarroa",
+      "name": "Cabanillas",
+      "accepted_answers": [
+        "Cabanillas"
+      ]
+    },
+    {
+      "id": "nafarroa-cabredo",
+      "territory": "Nafarroa",
+      "name": "Cabredo",
+      "accepted_answers": [
+        "Cabredo"
+      ]
+    },
+    {
+      "id": "nafarroa-cadreita",
+      "territory": "Nafarroa",
+      "name": "Cadreita",
+      "accepted_answers": [
+        "Cadreita"
+      ]
+    },
+    {
+      "id": "nafarroa-caparroso",
+      "territory": "Nafarroa",
+      "name": "Caparroso",
+      "accepted_answers": [
+        "Caparroso"
+      ]
+    },
+    {
+      "id": "nafarroa-carcar",
+      "territory": "Nafarroa",
+      "name": "Cárcar",
+      "accepted_answers": [
+        "Cárcar"
+      ]
+    },
+    {
+      "id": "nafarroa-cascante",
+      "territory": "Nafarroa",
+      "name": "Cascante",
+      "accepted_answers": [
+        "Cascante"
+      ]
+    },
+    {
+      "id": "nafarroa-castejon",
+      "territory": "Nafarroa",
+      "name": "Castejón",
+      "accepted_answers": [
+        "Castejón"
+      ]
+    },
+    {
+      "id": "nafarroa-cintruenigo",
+      "territory": "Nafarroa",
+      "name": "Cintruénigo",
+      "accepted_answers": [
+        "Cintruénigo"
+      ]
+    },
+    {
+      "id": "nafarroa-corella",
+      "territory": "Nafarroa",
+      "name": "Corella",
+      "accepted_answers": [
+        "Corella"
+      ]
+    },
+    {
+      "id": "nafarroa-cortes",
+      "territory": "Nafarroa",
+      "name": "Cortes",
+      "accepted_answers": [
+        "Cortes"
+      ]
+    },
+    {
+      "id": "nafarroa-deierri",
+      "territory": "Nafarroa",
+      "name": "Deierri",
+      "accepted_answers": [
+        "Deierri",
+        "Valle de Yerri"
+      ]
+    },
+    {
+      "id": "nafarroa-deikaztelu",
+      "territory": "Nafarroa",
+      "name": "Deikaztelu",
+      "accepted_answers": [
+        "Deikaztelu",
+        "Dicastillo"
+      ]
+    },
+    {
+      "id": "nafarroa-desoio",
+      "territory": "Nafarroa",
+      "name": "Desoio",
+      "accepted_answers": [
+        "Desoio",
+        "Desojo"
+      ]
+    },
+    {
+      "id": "nafarroa-donamaria",
+      "territory": "Nafarroa",
+      "name": "Donamaria",
+      "accepted_answers": [
+        "Donamaria"
+      ]
+    },
+    {
+      "id": "nafarroa-doneztebe",
+      "territory": "Nafarroa",
+      "name": "Doneztebe",
+      "accepted_answers": [
+        "Doneztebe",
+        "Santesteban"
+      ]
+    },
+    {
+      "id": "nafarroa-eguesibar",
+      "territory": "Nafarroa",
+      "name": "Eguesibar",
+      "accepted_answers": [
+        "Eguesibar",
+        "Egüés"
+      ]
+    },
+    {
+      "id": "nafarroa-el-busto",
+      "territory": "Nafarroa",
+      "name": "El Busto",
+      "accepted_answers": [
+        "El Busto"
+      ]
+    },
+    {
+      "id": "nafarroa-elgorriaga",
+      "territory": "Nafarroa",
+      "name": "Elgorriaga",
+      "accepted_answers": [
+        "Elgorriaga"
+      ]
+    },
+    {
+      "id": "nafarroa-elizagorria",
+      "territory": "Nafarroa",
+      "name": "Elizagorria",
+      "accepted_answers": [
+        "Elizagorria",
+        "Lazagurría"
+      ]
+    },
+    {
+      "id": "nafarroa-elo",
+      "territory": "Nafarroa",
+      "name": "Elo",
+      "accepted_answers": [
+        "Elo",
+        "Monreal"
+      ]
+    },
+    {
+      "id": "nafarroa-eneritz",
+      "territory": "Nafarroa",
+      "name": "Eneritz",
+      "accepted_answers": [
+        "Eneritz",
+        "Enériz"
+      ]
+    },
+    {
+      "id": "nafarroa-eratsun",
+      "territory": "Nafarroa",
+      "name": "Eratsun",
+      "accepted_answers": [
+        "Eratsun"
+      ]
+    },
+    {
+      "id": "nafarroa-ergoiena",
+      "territory": "Nafarroa",
+      "name": "Ergoiena",
+      "accepted_answers": [
+        "Ergoiena"
+      ]
+    },
+    {
+      "id": "nafarroa-erriberri",
+      "territory": "Nafarroa",
+      "name": "Erriberri",
+      "accepted_answers": [
+        "Erriberri",
+        "Olite"
+      ]
+    },
+    {
+      "id": "nafarroa-erroibar",
+      "territory": "Nafarroa",
+      "name": "Erroibar",
+      "accepted_answers": [
+        "Erroibar",
+        "Valle de Erro"
+      ]
+    },
+    {
+      "id": "nafarroa-erromantzatua",
+      "territory": "Nafarroa",
+      "name": "Erromantzatua",
+      "accepted_answers": [
+        "Erromantzatua",
+        "Romanzado"
+      ]
+    },
+    {
+      "id": "nafarroa-erronkari",
+      "territory": "Nafarroa",
+      "name": "Erronkari",
+      "accepted_answers": [
+        "Erronkari",
+        "Roncal"
+      ]
+    },
+    {
+      "id": "nafarroa-esa",
+      "territory": "Nafarroa",
+      "name": "Esa",
+      "accepted_answers": [
+        "Esa",
+        "Yesa"
+      ]
+    },
+    {
+      "id": "nafarroa-eslaba",
+      "territory": "Nafarroa",
+      "name": "Eslaba",
+      "accepted_answers": [
+        "Eslaba",
+        "Eslava"
+      ]
+    },
+    {
+      "id": "nafarroa-espartza",
+      "territory": "Nafarroa",
+      "name": "Espartza (Zaraitzu)",
+      "accepted_answers": [
+        "Espartza (Zaraitzu)",
+        "Espartza",
+        "Esparza de Salazar"
+      ]
+    },
+    {
+      "id": "nafarroa-esprontzeda",
+      "territory": "Nafarroa",
+      "name": "Esprontzeda",
+      "accepted_answers": [
+        "Esprontzeda",
+        "Espronceda"
+      ]
+    },
+    {
+      "id": "nafarroa-esteribar",
+      "territory": "Nafarroa",
+      "name": "Esteribar",
+      "accepted_answers": [
+        "Esteribar"
+      ]
+    },
+    {
+      "id": "nafarroa-etaiu",
+      "territory": "Nafarroa",
+      "name": "Etaiu",
+      "accepted_answers": [
+        "Etaiu",
+        "Etayo"
+      ]
+    },
+    {
+      "id": "nafarroa-etxalar",
+      "territory": "Nafarroa",
+      "name": "Etxalar",
+      "accepted_answers": [
+        "Etxalar"
+      ]
+    },
+    {
+      "id": "nafarroa-etxarri",
+      "territory": "Nafarroa",
+      "name": "Etxarri",
+      "accepted_answers": [
+        "Etxarri",
+        "Echarri"
+      ]
+    },
+    {
+      "id": "nafarroa-etxarri-aranatz",
+      "territory": "Nafarroa",
+      "name": "Etxarri Aranatz",
+      "accepted_answers": [
+        "Etxarri Aranatz"
+      ]
+    },
+    {
+      "id": "nafarroa-etxauri",
+      "territory": "Nafarroa",
+      "name": "Etxauri",
+      "accepted_answers": [
+        "Etxauri"
+      ]
+    },
+    {
+      "id": "nafarroa-eulate",
+      "territory": "Nafarroa",
+      "name": "Eulate",
+      "accepted_answers": [
+        "Eulate"
+      ]
+    },
+    {
+      "id": "nafarroa-ezkabarte",
+      "territory": "Nafarroa",
+      "name": "Ezkabarte",
+      "accepted_answers": [
+        "Ezkabarte"
+      ]
+    },
+    {
+      "id": "nafarroa-ezkaroze",
+      "territory": "Nafarroa",
+      "name": "Ezkaroze",
+      "accepted_answers": [
+        "Ezkaroze",
+        "Ezcároz"
+      ]
+    },
+    {
+      "id": "nafarroa-ezkurra",
+      "territory": "Nafarroa",
+      "name": "Ezkurra",
+      "accepted_answers": [
+        "Ezkurra"
+      ]
+    },
+    {
+      "id": "nafarroa-ezporogi",
+      "territory": "Nafarroa",
+      "name": "Ezporogi",
+      "accepted_answers": [
+        "Ezporogi",
+        "Ezprogui"
+      ]
+    },
+    {
+      "id": "nafarroa-faltzes",
+      "territory": "Nafarroa",
+      "name": "Faltzes",
+      "accepted_answers": [
+        "Faltzes",
+        "Falces"
+      ]
+    },
+    {
+      "id": "nafarroa-fitero",
+      "territory": "Nafarroa",
+      "name": "Fitero",
+      "accepted_answers": [
+        "Fitero"
+      ]
+    },
+    {
+      "id": "nafarroa-fontellas",
+      "territory": "Nafarroa",
+      "name": "Fontellas",
+      "accepted_answers": [
+        "Fontellas"
+      ]
+    },
+    {
+      "id": "nafarroa-funes",
+      "territory": "Nafarroa",
+      "name": "Funes",
+      "accepted_answers": [
+        "Funes"
+      ]
+    },
+    {
+      "id": "nafarroa-fustinana",
+      "territory": "Nafarroa",
+      "name": "Fustiñana",
+      "accepted_answers": [
+        "Fustiñana"
+      ]
+    },
+    {
+      "id": "nafarroa-galar",
+      "territory": "Nafarroa",
+      "name": "Galar",
+      "accepted_answers": [
+        "Galar"
+      ]
+    },
+    {
+      "id": "nafarroa-galipentzu",
+      "territory": "Nafarroa",
+      "name": "Galipentzu",
+      "accepted_answers": [
+        "Galipentzu",
+        "Gallipienzo"
+      ]
+    },
+    {
+      "id": "nafarroa-galoze",
+      "territory": "Nafarroa",
+      "name": "Galoze",
+      "accepted_answers": [
+        "Galoze",
+        "Gallués"
+      ]
+    },
+    {
+      "id": "nafarroa-garaioa",
+      "territory": "Nafarroa",
+      "name": "Garaioa",
+      "accepted_answers": [
+        "Garaioa"
+      ]
+    },
+    {
+      "id": "nafarroa-garde",
+      "territory": "Nafarroa",
+      "name": "Garde",
+      "accepted_answers": [
+        "Garde"
+      ]
+    },
+    {
+      "id": "nafarroa-gares",
+      "territory": "Nafarroa",
+      "name": "Gares",
+      "accepted_answers": [
+        "Gares",
+        "Puente de la Reina"
+      ]
+    },
+    {
+      "id": "nafarroa-garinoain",
+      "territory": "Nafarroa",
+      "name": "Garinoain",
+      "accepted_answers": [
+        "Garinoain",
+        "Garínoain"
+      ]
+    },
+    {
+      "id": "nafarroa-garralda",
+      "territory": "Nafarroa",
+      "name": "Garralda",
+      "accepted_answers": [
+        "Garralda"
+      ]
+    },
+    {
+      "id": "nafarroa-gazteluberri",
+      "territory": "Nafarroa",
+      "name": "Gazteluberri",
+      "accepted_answers": [
+        "Gazteluberri",
+        "Castillo-Nuevo"
+      ]
+    },
+    {
+      "id": "nafarroa-genevilla",
+      "territory": "Nafarroa",
+      "name": "Genevilla",
+      "accepted_answers": [
+        "Genevilla"
+      ]
+    },
+    {
+      "id": "nafarroa-gesalatz",
+      "territory": "Nafarroa",
+      "name": "Gesalatz",
+      "accepted_answers": [
+        "Gesalatz",
+        "Guesálaz"
+      ]
+    },
+    {
+      "id": "nafarroa-girgillao",
+      "territory": "Nafarroa",
+      "name": "Girgillao",
+      "accepted_answers": [
+        "Girgillao",
+        "Guirguillano"
+      ]
+    },
+    {
+      "id": "nafarroa-goizueta",
+      "territory": "Nafarroa",
+      "name": "Goizueta",
+      "accepted_answers": [
+        "Goizueta"
+      ]
+    },
+    {
+      "id": "nafarroa-gonerri-gonibar",
+      "territory": "Nafarroa",
+      "name": "Goñerri / Goñibar",
+      "accepted_answers": [
+        "Goñerri / Goñibar",
+        "Goñerri",
+        "Goñibar",
+        "Goñi"
+      ]
+    },
+    {
+      "id": "nafarroa-gorza",
+      "territory": "Nafarroa",
+      "name": "Gorza",
+      "accepted_answers": [
+        "Gorza",
+        "Güesa"
+      ]
+    },
+    {
+      "id": "nafarroa-hiriberri",
+      "territory": "Nafarroa",
+      "name": "Hiriberri (Aezkoa)",
+      "accepted_answers": [
+        "Hiriberri (Aezkoa)",
+        "Hiriberri",
+        "Villanueva de Aezkoa"
+      ]
+    },
+    {
+      "id": "nafarroa-ibargoiti",
+      "territory": "Nafarroa",
+      "name": "Ibargoiti",
+      "accepted_answers": [
+        "Ibargoiti"
+      ]
+    },
+    {
+      "id": "nafarroa-igantzi",
+      "territory": "Nafarroa",
+      "name": "Igantzi",
+      "accepted_answers": [
+        "Igantzi"
+      ]
+    },
+    {
+      "id": "nafarroa-iguzkitza",
+      "territory": "Nafarroa",
+      "name": "Iguzkitza",
+      "accepted_answers": [
+        "Iguzkitza",
+        "Igúzquiza"
+      ]
+    },
+    {
+      "id": "nafarroa-imotz",
+      "territory": "Nafarroa",
+      "name": "Imotz",
+      "accepted_answers": [
+        "Imotz"
+      ]
+    },
+    {
+      "id": "nafarroa-iraneta",
+      "territory": "Nafarroa",
+      "name": "Irañeta",
+      "accepted_answers": [
+        "Irañeta"
+      ]
+    },
+    {
+      "id": "nafarroa-irunberri",
+      "territory": "Nafarroa",
+      "name": "Irunberri",
+      "accepted_answers": [
+        "Irunberri",
+        "Lumbier"
+      ]
+    },
+    {
+      "id": "nafarroa-irunea",
+      "territory": "Nafarroa",
+      "name": "Iruñea",
+      "accepted_answers": [
+        "Iruñea",
+        "Pamplona",
+        "Iruña"
+      ]
+    },
+    {
+      "id": "nafarroa-irurtzun",
+      "territory": "Nafarroa",
+      "name": "Irurtzun",
+      "accepted_answers": [
+        "Irurtzun"
+      ]
+    },
+    {
+      "id": "nafarroa-ituren",
+      "territory": "Nafarroa",
+      "name": "Ituren",
+      "accepted_answers": [
+        "Ituren"
+      ]
+    },
+    {
+      "id": "nafarroa-iturmendi",
+      "territory": "Nafarroa",
+      "name": "Iturmendi",
+      "accepted_answers": [
+        "Iturmendi"
+      ]
+    },
+    {
+      "id": "nafarroa-itza",
+      "territory": "Nafarroa",
+      "name": "Itza",
+      "accepted_answers": [
+        "Itza",
+        "Iza"
+      ]
+    },
+    {
+      "id": "nafarroa-itzagaondoa",
+      "territory": "Nafarroa",
+      "name": "Itzagaondoa",
+      "accepted_answers": [
+        "Itzagaondoa",
+        "Izagaondoa"
+      ]
+    },
+    {
+      "id": "nafarroa-itzaltzu",
+      "territory": "Nafarroa",
+      "name": "Itzaltzu",
+      "accepted_answers": [
+        "Itzaltzu",
+        "Izalzu"
+      ]
+    },
+    {
+      "id": "nafarroa-izaba",
+      "territory": "Nafarroa",
+      "name": "Izaba",
+      "accepted_answers": [
+        "Izaba",
+        "Isaba"
+      ]
+    },
+    {
+      "id": "nafarroa-jaitz",
+      "territory": "Nafarroa",
+      "name": "Jaitz",
+      "accepted_answers": [
+        "Jaitz",
+        "Salinas de Oro"
+      ]
+    },
+    {
+      "id": "nafarroa-jaurrieta",
+      "territory": "Nafarroa",
+      "name": "Jaurrieta",
+      "accepted_answers": [
+        "Jaurrieta"
+      ]
+    },
+    {
+      "id": "nafarroa-kaseda",
+      "territory": "Nafarroa",
+      "name": "Kaseda",
+      "accepted_answers": [
+        "Kaseda",
+        "Cáseda"
+      ]
+    },
+    {
+      "id": "nafarroa-labaien",
+      "territory": "Nafarroa",
+      "name": "Labaien",
+      "accepted_answers": [
+        "Labaien"
+      ]
+    },
+    {
+      "id": "nafarroa-lakuntza",
+      "territory": "Nafarroa",
+      "name": "Lakuntza",
+      "accepted_answers": [
+        "Lakuntza"
+      ]
+    },
+    {
+      "id": "nafarroa-lana",
+      "territory": "Nafarroa",
+      "name": "Lana",
+      "accepted_answers": [
+        "Lana"
+      ]
+    },
+    {
+      "id": "nafarroa-lantz",
+      "territory": "Nafarroa",
+      "name": "Lantz",
+      "accepted_answers": [
+        "Lantz"
+      ]
+    },
+    {
+      "id": "nafarroa-lapoblacion",
+      "territory": "Nafarroa",
+      "name": "Lapoblación",
+      "accepted_answers": [
+        "Lapoblación"
+      ]
+    },
+    {
+      "id": "nafarroa-larraga",
+      "territory": "Nafarroa",
+      "name": "Larraga",
+      "accepted_answers": [
+        "Larraga"
+      ]
+    },
+    {
+      "id": "nafarroa-larragoa",
+      "territory": "Nafarroa",
+      "name": "Larragoa",
+      "accepted_answers": [
+        "Larragoa",
+        "Larraona"
+      ]
+    },
+    {
+      "id": "nafarroa-larraun",
+      "territory": "Nafarroa",
+      "name": "Larraun",
+      "accepted_answers": [
+        "Larraun"
+      ]
+    },
+    {
+      "id": "nafarroa-leatxe",
+      "territory": "Nafarroa",
+      "name": "Leatxe",
+      "accepted_answers": [
+        "Leatxe",
+        "Leache"
+      ]
+    },
+    {
+      "id": "nafarroa-ledea",
+      "territory": "Nafarroa",
+      "name": "Ledea",
+      "accepted_answers": [
+        "Ledea",
+        "Liédena"
+      ]
+    },
+    {
+      "id": "nafarroa-legarda",
+      "territory": "Nafarroa",
+      "name": "Legarda",
+      "accepted_answers": [
+        "Legarda"
+      ]
+    },
+    {
+      "id": "nafarroa-legaria",
+      "territory": "Nafarroa",
+      "name": "Legaria",
+      "accepted_answers": [
+        "Legaria"
+      ]
+    },
+    {
+      "id": "nafarroa-leitza",
+      "territory": "Nafarroa",
+      "name": "Leitza",
+      "accepted_answers": [
+        "Leitza"
+      ]
+    },
+    {
+      "id": "nafarroa-lekunberri",
+      "territory": "Nafarroa",
+      "name": "Lekunberri",
+      "accepted_answers": [
+        "Lekunberri"
+      ]
+    },
+    {
+      "id": "nafarroa-leotz",
+      "territory": "Nafarroa",
+      "name": "Leotz",
+      "accepted_answers": [
+        "Leotz",
+        "Leoz"
+      ]
+    },
+    {
+      "id": "nafarroa-lerga",
+      "territory": "Nafarroa",
+      "name": "Lerga",
+      "accepted_answers": [
+        "Lerga"
+      ]
+    },
+    {
+      "id": "nafarroa-lerin",
+      "territory": "Nafarroa",
+      "name": "Lerin",
+      "accepted_answers": [
+        "Lerin",
+        "Lerín"
+      ]
+    },
+    {
+      "id": "nafarroa-lesaka",
+      "territory": "Nafarroa",
+      "name": "Lesaka",
+      "accepted_answers": [
+        "Lesaka"
+      ]
+    },
+    {
+      "id": "nafarroa-lezaun",
+      "territory": "Nafarroa",
+      "name": "Lezaun",
+      "accepted_answers": [
+        "Lezaun",
+        "Lezáun"
+      ]
+    },
+    {
+      "id": "nafarroa-lizarra",
+      "territory": "Nafarroa",
+      "name": "Lizarra",
+      "accepted_answers": [
+        "Lizarra",
+        "Estella"
+      ]
+    },
+    {
+      "id": "nafarroa-lizoainibar-arriasgoiti",
+      "territory": "Nafarroa",
+      "name": "Lizoainibar-Arriasgoiti",
+      "accepted_answers": [
+        "Lizoainibar-Arriasgoiti",
+        "Lizoáin-Arriasgoiti"
+      ]
+    },
+    {
+      "id": "nafarroa-lodosa",
+      "territory": "Nafarroa",
+      "name": "Lodosa",
+      "accepted_answers": [
+        "Lodosa"
+      ]
+    },
+    {
+      "id": "nafarroa-longida",
+      "territory": "Nafarroa",
+      "name": "Longida",
+      "accepted_answers": [
+        "Longida",
+        "Lónguida"
+      ]
+    },
+    {
+      "id": "nafarroa-los-arcos",
+      "territory": "Nafarroa",
+      "name": "Los Arcos",
+      "accepted_answers": [
+        "Los Arcos"
+      ]
+    },
+    {
+      "id": "nafarroa-lukin",
+      "territory": "Nafarroa",
+      "name": "Lukin",
+      "accepted_answers": [
+        "Lukin",
+        "Luquin"
+      ]
+    },
+    {
+      "id": "nafarroa-luzaide",
+      "territory": "Nafarroa",
+      "name": "Luzaide",
+      "accepted_answers": [
+        "Luzaide",
+        "Valcarlos"
+      ]
+    },
+    {
+      "id": "nafarroa-maneru",
+      "territory": "Nafarroa",
+      "name": "Mañeru",
+      "accepted_answers": [
+        "Mañeru"
+      ]
+    },
+    {
+      "id": "nafarroa-maranon",
+      "territory": "Nafarroa",
+      "name": "Marañón",
+      "accepted_answers": [
+        "Marañón"
+      ]
+    },
+    {
+      "id": "nafarroa-martzilla",
+      "territory": "Nafarroa",
+      "name": "Martzilla",
+      "accepted_answers": [
+        "Martzilla",
+        "Marcilla"
+      ]
+    },
+    {
+      "id": "nafarroa-melida",
+      "territory": "Nafarroa",
+      "name": "Mélida",
+      "accepted_answers": [
+        "Mélida"
+      ]
+    },
+    {
+      "id": "nafarroa-mendabia",
+      "territory": "Nafarroa",
+      "name": "Mendabia",
+      "accepted_answers": [
+        "Mendabia",
+        "Mendavia"
+      ]
+    },
+    {
+      "id": "nafarroa-mendaza",
+      "territory": "Nafarroa",
+      "name": "Mendaza",
+      "accepted_answers": [
+        "Mendaza"
+      ]
+    },
+    {
+      "id": "nafarroa-mendigorria",
+      "territory": "Nafarroa",
+      "name": "Mendigorria",
+      "accepted_answers": [
+        "Mendigorria",
+        "Mendigorría"
+      ]
+    },
+    {
+      "id": "nafarroa-metauten",
+      "territory": "Nafarroa",
+      "name": "Metauten",
+      "accepted_answers": [
+        "Metauten"
+      ]
+    },
+    {
+      "id": "nafarroa-milagro",
+      "territory": "Nafarroa",
+      "name": "Milagro",
+      "accepted_answers": [
+        "Milagro"
+      ]
+    },
+    {
+      "id": "nafarroa-mirafuentes",
+      "territory": "Nafarroa",
+      "name": "Mirafuentes",
+      "accepted_answers": [
+        "Mirafuentes"
+      ]
+    },
+    {
+      "id": "nafarroa-miranda-arga",
+      "territory": "Nafarroa",
+      "name": "Miranda Arga",
+      "accepted_answers": [
+        "Miranda Arga",
+        "Miranda de Arga"
+      ]
+    },
+    {
+      "id": "nafarroa-monteagudo",
+      "territory": "Nafarroa",
+      "name": "Monteagudo",
+      "accepted_answers": [
+        "Monteagudo"
+      ]
+    },
+    {
+      "id": "nafarroa-morentin",
+      "territory": "Nafarroa",
+      "name": "Morentin",
+      "accepted_answers": [
+        "Morentin"
+      ]
+    },
+    {
+      "id": "nafarroa-mues",
+      "territory": "Nafarroa",
+      "name": "Mues",
+      "accepted_answers": [
+        "Mues",
+        "Mués"
+      ]
+    },
+    {
+      "id": "nafarroa-murchante",
+      "territory": "Nafarroa",
+      "name": "Murchante",
+      "accepted_answers": [
+        "Murchante"
+      ]
+    },
+    {
+      "id": "nafarroa-murieta",
+      "territory": "Nafarroa",
+      "name": "Murieta",
+      "accepted_answers": [
+        "Murieta"
+      ]
+    },
+    {
+      "id": "nafarroa-murillo-el-cuende",
+      "territory": "Nafarroa",
+      "name": "Murillo el Cuende",
+      "accepted_answers": [
+        "Murillo el Cuende"
+      ]
+    },
+    {
+      "id": "nafarroa-murillo-el-fruto",
+      "territory": "Nafarroa",
+      "name": "Murillo el Fruto",
+      "accepted_answers": [
+        "Murillo el Fruto"
+      ]
+    },
+    {
+      "id": "nafarroa-muruzabal",
+      "territory": "Nafarroa",
+      "name": "Muruzabal",
+      "accepted_answers": [
+        "Muruzabal",
+        "Muruzábal"
+      ]
+    },
+    {
+      "id": "nafarroa-nabaskoze",
+      "territory": "Nafarroa",
+      "name": "Nabaskoze",
+      "accepted_answers": [
+        "Nabaskoze",
+        "Navascués"
+      ]
+    },
+    {
+      "id": "nafarroa-nazar",
+      "territory": "Nafarroa",
+      "name": "Nazar",
+      "accepted_answers": [
+        "Nazar"
+      ]
+    },
+    {
+      "id": "nafarroa-noain-elortzibar",
+      "territory": "Nafarroa",
+      "name": "Noain Elortzibar",
+      "accepted_answers": [
+        "Noain Elortzibar",
+        "Noáin",
+        "Valle de Elorz"
+      ]
+    },
+    {
+      "id": "nafarroa-obanos",
+      "territory": "Nafarroa",
+      "name": "Obanos",
+      "accepted_answers": [
+        "Obanos"
+      ]
+    },
+    {
+      "id": "nafarroa-odieta",
+      "territory": "Nafarroa",
+      "name": "Odieta",
+      "accepted_answers": [
+        "Odieta"
+      ]
+    },
+    {
+      "id": "nafarroa-oibar",
+      "territory": "Nafarroa",
+      "name": "Oibar",
+      "accepted_answers": [
+        "Oibar",
+        "Aibar"
+      ]
+    },
+    {
+      "id": "nafarroa-oiz",
+      "territory": "Nafarroa",
+      "name": "Oiz",
+      "accepted_answers": [
+        "Oiz",
+        "Oitz"
+      ]
+    },
+    {
+      "id": "nafarroa-oko",
+      "territory": "Nafarroa",
+      "name": "Oko",
+      "accepted_answers": [
+        "Oko",
+        "Oco"
+      ]
+    },
+    {
+      "id": "nafarroa-olaibar",
+      "territory": "Nafarroa",
+      "name": "Olaibar",
+      "accepted_answers": [
+        "Olaibar",
+        "Oláibar"
+      ]
+    },
+    {
+      "id": "nafarroa-olatzagutia",
+      "territory": "Nafarroa",
+      "name": "Olatzagutia",
+      "accepted_answers": [
+        "Olatzagutia",
+        "Olazti",
+        "Olazagutía"
+      ]
+    },
+    {
+      "id": "nafarroa-olexoa",
+      "territory": "Nafarroa",
+      "name": "Olexoa",
+      "accepted_answers": [
+        "Olexoa",
+        "Olejua"
+      ]
+    },
+    {
+      "id": "nafarroa-ollaran-olloibar",
+      "territory": "Nafarroa",
+      "name": "Ollaran / Olloibar",
+      "accepted_answers": [
+        "Ollaran / Olloibar",
+        "Ollaran",
+        "Olloibar",
+        "Ollo"
+      ]
+    },
+    {
+      "id": "nafarroa-oloritz",
+      "territory": "Nafarroa",
+      "name": "Oloritz",
+      "accepted_answers": [
+        "Oloritz",
+        "Olóriz"
+      ]
+    },
+    {
+      "id": "nafarroa-oltza-zendea",
+      "territory": "Nafarroa",
+      "name": "Oltza zendea",
+      "accepted_answers": [
+        "Oltza zendea",
+        "Cendea de Olza"
+      ]
+    },
+    {
+      "id": "nafarroa-orbaizeta",
+      "territory": "Nafarroa",
+      "name": "Orbaizeta",
+      "accepted_answers": [
+        "Orbaizeta"
+      ]
+    },
+    {
+      "id": "nafarroa-orbara",
+      "territory": "Nafarroa",
+      "name": "Orbara",
+      "accepted_answers": [
+        "Orbara"
+      ]
+    },
+    {
+      "id": "nafarroa-orisoain",
+      "territory": "Nafarroa",
+      "name": "Orisoain",
+      "accepted_answers": [
+        "Orisoain"
+      ]
+    },
+    {
+      "id": "nafarroa-orkoien",
+      "territory": "Nafarroa",
+      "name": "Orkoien",
+      "accepted_answers": [
+        "Orkoien"
+      ]
+    },
+    {
+      "id": "nafarroa-orontze",
+      "territory": "Nafarroa",
+      "name": "Orontze",
+      "accepted_answers": [
+        "Orontze",
+        "Oronz"
+      ]
+    },
+    {
+      "id": "nafarroa-orotz-betelu",
+      "territory": "Nafarroa",
+      "name": "Orotz-Betelu",
+      "accepted_answers": [
+        "Orotz-Betelu",
+        "Oroz-Betelu"
+      ]
+    },
+    {
+      "id": "nafarroa-orreaga",
+      "territory": "Nafarroa",
+      "name": "Orreaga",
+      "accepted_answers": [
+        "Orreaga",
+        "Roncesvalles"
+      ]
+    },
+    {
+      "id": "nafarroa-oteitza",
+      "territory": "Nafarroa",
+      "name": "Oteitza",
+      "accepted_answers": [
+        "Oteitza",
+        "Oteiza"
+      ]
+    },
+    {
+      "id": "nafarroa-otsagabia",
+      "territory": "Nafarroa",
+      "name": "Otsagabia",
+      "accepted_answers": [
+        "Otsagabia",
+        "Ochagavía"
+      ]
+    },
+    {
+      "id": "nafarroa-petilla-aragoi",
+      "territory": "Nafarroa",
+      "name": "Petilla Aragoi",
+      "accepted_answers": [
+        "Petilla Aragoi",
+        "Petilla de Aragón"
+      ]
+    },
+    {
+      "id": "nafarroa-piedramillera",
+      "territory": "Nafarroa",
+      "name": "Piedramillera",
+      "accepted_answers": [
+        "Piedramillera"
+      ]
+    },
+    {
+      "id": "nafarroa-pitillas",
+      "territory": "Nafarroa",
+      "name": "Pitillas",
+      "accepted_answers": [
+        "Pitillas"
+      ]
+    },
+    {
+      "id": "nafarroa-puiu",
+      "territory": "Nafarroa",
+      "name": "Puiu",
+      "accepted_answers": [
+        "Puiu",
+        "Pueyo"
+      ]
+    },
+    {
+      "id": "nafarroa-ribaforada",
+      "territory": "Nafarroa",
+      "name": "Ribaforada",
+      "accepted_answers": [
+        "Ribaforada"
+      ]
+    },
+    {
+      "id": "nafarroa-saldias",
+      "territory": "Nafarroa",
+      "name": "Saldias",
+      "accepted_answers": [
+        "Saldias"
+      ]
+    },
+    {
+      "id": "nafarroa-san-adrian",
+      "territory": "Nafarroa",
+      "name": "San Adrián",
+      "accepted_answers": [
+        "San Adrián"
+      ]
+    },
+    {
+      "id": "nafarroa-san-martin-unx",
+      "territory": "Nafarroa",
+      "name": "San Martin Unx",
+      "accepted_answers": [
+        "San Martin Unx",
+        "San Martín de Unx"
+      ]
+    },
+    {
+      "id": "nafarroa-santakara",
+      "territory": "Nafarroa",
+      "name": "Santakara",
+      "accepted_answers": [
+        "Santakara",
+        "Santacara"
+      ]
+    },
+    {
+      "id": "nafarroa-santsol",
+      "territory": "Nafarroa",
+      "name": "Santsol",
+      "accepted_answers": [
+        "Santsol",
+        "Sansol"
+      ]
+    },
+    {
+      "id": "nafarroa-sartaguda",
+      "territory": "Nafarroa",
+      "name": "Sartaguda",
+      "accepted_answers": [
+        "Sartaguda"
+      ]
+    },
+    {
+      "id": "nafarroa-sartze",
+      "territory": "Nafarroa",
+      "name": "Sartze",
+      "accepted_answers": [
+        "Sartze",
+        "Sarriés"
+      ]
+    },
+    {
+      "id": "nafarroa-sesma",
+      "territory": "Nafarroa",
+      "name": "Sesma",
+      "accepted_answers": [
+        "Sesma"
+      ]
+    },
+    {
+      "id": "nafarroa-sorlada",
+      "territory": "Nafarroa",
+      "name": "Sorlada",
+      "accepted_answers": [
+        "Sorlada"
+      ]
+    },
+    {
+      "id": "nafarroa-sunbilla",
+      "territory": "Nafarroa",
+      "name": "Sunbilla",
+      "accepted_answers": [
+        "Sunbilla"
+      ]
+    },
+    {
+      "id": "nafarroa-tafalla",
+      "territory": "Nafarroa",
+      "name": "Tafalla",
+      "accepted_answers": [
+        "Tafalla"
+      ]
+    },
+    {
+      "id": "nafarroa-tebas-muru-artederreta",
+      "territory": "Nafarroa",
+      "name": "Tebas - Muru Artederreta",
+      "accepted_answers": [
+        "Tebas - Muru Artederreta",
+        "Tiebas - Muruarte de Reta"
+      ]
+    },
+    {
+      "id": "nafarroa-tirapu",
+      "territory": "Nafarroa",
+      "name": "Tirapu",
+      "accepted_answers": [
+        "Tirapu"
+      ]
+    },
+    {
+      "id": "nafarroa-torralba-del-rio",
+      "territory": "Nafarroa",
+      "name": "Torralba del Río",
+      "accepted_answers": [
+        "Torralba del Río"
+      ]
+    },
+    {
+      "id": "nafarroa-torres-del-rio",
+      "territory": "Nafarroa",
+      "name": "Torres del Río",
+      "accepted_answers": [
+        "Torres del Río"
+      ]
+    },
+    {
+      "id": "nafarroa-tulebras",
+      "territory": "Nafarroa",
+      "name": "Tulebras",
+      "accepted_answers": [
+        "Tulebras"
+      ]
+    },
+    {
+      "id": "nafarroa-tutera",
+      "territory": "Nafarroa",
+      "name": "Tutera",
+      "accepted_answers": [
+        "Tutera",
+        "Tudela"
+      ]
+    },
+    {
+      "id": "nafarroa-txulapain",
+      "territory": "Nafarroa",
+      "name": "Txulapain",
+      "accepted_answers": [
+        "Txulapain",
+        "Juslapeña"
+      ]
+    },
+    {
+      "id": "nafarroa-uharte",
+      "territory": "Nafarroa",
+      "name": "Uharte (Eguesibar)",
+      "accepted_answers": [
+        "Uharte (Eguesibar)",
+        "Uharte",
+        "Huarte"
+      ]
+    },
+    {
+      "id": "nafarroa-uharte-arakil",
+      "territory": "Nafarroa",
+      "name": "Uharte Arakil",
+      "accepted_answers": [
+        "Uharte Arakil"
+      ]
+    },
+    {
+      "id": "nafarroa-ukar",
+      "territory": "Nafarroa",
+      "name": "Ukar",
+      "accepted_answers": [
+        "Ukar",
+        "Úcar"
+      ]
+    },
+    {
+      "id": "nafarroa-ultzama",
+      "territory": "Nafarroa",
+      "name": "Ultzama",
+      "accepted_answers": [
+        "Ultzama"
+      ]
+    },
+    {
+      "id": "nafarroa-untzitibar",
+      "territory": "Nafarroa",
+      "name": "Untzitibar",
+      "accepted_answers": [
+        "Untzitibar",
+        "Unciti"
+      ]
+    },
+    {
+      "id": "nafarroa-untzue",
+      "territory": "Nafarroa",
+      "name": "Untzue",
+      "accepted_answers": [
+        "Untzue",
+        "Unzué"
+      ]
+    },
+    {
+      "id": "nafarroa-urdazubi",
+      "territory": "Nafarroa",
+      "name": "Urdazubi",
+      "accepted_answers": [
+        "Urdazubi",
+        "Urdax"
+      ]
+    },
+    {
+      "id": "nafarroa-urdiain",
+      "territory": "Nafarroa",
+      "name": "Urdiain",
+      "accepted_answers": [
+        "Urdiain"
+      ]
+    },
+    {
+      "id": "nafarroa-urraulbeiti",
+      "territory": "Nafarroa",
+      "name": "Urraulbeiti",
+      "accepted_answers": [
+        "Urraulbeiti",
+        "Urraúl Bajo"
+      ]
+    },
+    {
+      "id": "nafarroa-urraulgoiti",
+      "territory": "Nafarroa",
+      "name": "Urraulgoiti",
+      "accepted_answers": [
+        "Urraulgoiti",
+        "Urraúl Alto"
+      ]
+    },
+    {
+      "id": "nafarroa-urrotz",
+      "territory": "Nafarroa",
+      "name": "Urrotz",
+      "accepted_answers": [
+        "Urrotz",
+        "Urroz-Villa"
+      ]
+    },
+    {
+      "id": "nafarroa-urroz",
+      "territory": "Nafarroa",
+      "name": "Urroz",
+      "accepted_answers": [
+        "Urroz"
+      ]
+    },
+    {
+      "id": "nafarroa-urzainki",
+      "territory": "Nafarroa",
+      "name": "Urzainki",
+      "accepted_answers": [
+        "Urzainki",
+        "Urzainqui"
+      ]
+    },
+    {
+      "id": "nafarroa-uterga",
+      "territory": "Nafarroa",
+      "name": "Uterga",
+      "accepted_answers": [
+        "Uterga"
+      ]
+    },
+    {
+      "id": "nafarroa-uxue",
+      "territory": "Nafarroa",
+      "name": "Uxue",
+      "accepted_answers": [
+        "Uxue",
+        "Ujué"
+      ]
+    },
+    {
+      "id": "nafarroa-uztarroze",
+      "territory": "Nafarroa",
+      "name": "Uztarroze",
+      "accepted_answers": [
+        "Uztarroze",
+        "Uztárroz"
+      ]
+    },
+    {
+      "id": "nafarroa-valtierra",
+      "territory": "Nafarroa",
+      "name": "Valtierra",
+      "accepted_answers": [
+        "Valtierra"
+      ]
+    },
+    {
+      "id": "nafarroa-viana",
+      "territory": "Nafarroa",
+      "name": "Viana",
+      "accepted_answers": [
+        "Viana"
+      ]
+    },
+    {
+      "id": "nafarroa-villamayor-de-monjardin",
+      "territory": "Nafarroa",
+      "name": "Villamayor de Monjardín",
+      "accepted_answers": [
+        "Villamayor de Monjardín"
+      ]
+    },
+    {
+      "id": "nafarroa-villatuerta",
+      "territory": "Nafarroa",
+      "name": "Villatuerta",
+      "accepted_answers": [
+        "Villatuerta"
+      ]
+    },
+    {
+      "id": "nafarroa-xabier",
+      "territory": "Nafarroa",
+      "name": "Xabier",
+      "accepted_answers": [
+        "Xabier",
+        "Javier"
+      ]
+    },
+    {
+      "id": "nafarroa-zabaltza",
+      "territory": "Nafarroa",
+      "name": "Zabaltza",
+      "accepted_answers": [
+        "Zabaltza",
+        "Zabalza"
+      ]
+    },
+    {
+      "id": "nafarroa-zangoza",
+      "territory": "Nafarroa",
+      "name": "Zangoza",
+      "accepted_answers": [
+        "Zangoza",
+        "Sangüesa"
+      ]
+    },
+    {
+      "id": "nafarroa-zare",
+      "territory": "Nafarroa",
+      "name": "Zare",
+      "accepted_answers": [
+        "Zare",
+        "Sada"
+      ]
+    },
+    {
+      "id": "nafarroa-zarrakaztelu",
+      "territory": "Nafarroa",
+      "name": "Zarrakaztelu",
+      "accepted_answers": [
+        "Zarrakaztelu",
+        "Carcastillo"
+      ]
+    },
+    {
+      "id": "nafarroa-ziordia",
+      "territory": "Nafarroa",
+      "name": "Ziordia",
+      "accepted_answers": [
+        "Ziordia"
+      ]
+    },
+    {
+      "id": "nafarroa-zirauki",
+      "territory": "Nafarroa",
+      "name": "Zirauki",
+      "accepted_answers": [
+        "Zirauki",
+        "Cirauqui"
+      ]
+    },
+    {
+      "id": "nafarroa-ziritza",
+      "territory": "Nafarroa",
+      "name": "Ziritza",
+      "accepted_answers": [
+        "Ziritza",
+        "Ciriza"
+      ]
+    },
+    {
+      "id": "nafarroa-zizur",
+      "territory": "Nafarroa",
+      "name": "Zizur",
+      "accepted_answers": [
+        "Zizur",
+        "Cizur"
+      ]
+    },
+    {
+      "id": "nafarroa-zizur-nagusia",
+      "territory": "Nafarroa",
+      "name": "Zizur Nagusia",
+      "accepted_answers": [
+        "Zizur Nagusia",
+        "Zizur Mayor"
+      ]
+    },
+    {
+      "id": "nafarroa-zubieta",
+      "territory": "Nafarroa",
+      "name": "Zubieta",
+      "accepted_answers": [
+        "Zubieta"
+      ]
+    },
+    {
+      "id": "nafarroa-zugarramurdi",
+      "territory": "Nafarroa",
+      "name": "Zugarramurdi",
+      "accepted_answers": [
+        "Zugarramurdi"
+      ]
+    },
+    {
+      "id": "nafarroa-zuniga",
+      "territory": "Nafarroa",
+      "name": "Zuñiga",
+      "accepted_answers": [
+        "Zuñiga",
+        "Zúñiga"
+      ]
+    },
+    {
+      "id": "araba-dulantzi",
+      "territory": "Araba",
+      "name": "Dulantzi",
+      "accepted_answers": [
+        "Dulantzi",
+        "Alegría-Dulantzi"
+      ]
+    },
+    {
+      "id": "araba-agurain",
+      "territory": "Araba",
+      "name": "Agurain",
+      "accepted_answers": [
+        "Agurain",
+        "Salvatierra",
+        "Salbaterra"
+      ]
+    },
+    {
+      "id": "araba-amurrio",
+      "territory": "Araba",
+      "name": "Amurrio",
+      "accepted_answers": [
+        "Amurrio"
+      ]
+    },
+    {
+      "id": "araba-anana",
+      "territory": "Araba",
+      "name": "Añana",
+      "accepted_answers": [
+        "Añana"
+      ]
+    },
+    {
+      "id": "araba-aramaio",
+      "territory": "Araba",
+      "name": "Aramaio",
+      "accepted_answers": [
+        "Aramaio"
+      ]
+    },
+    {
+      "id": "araba-arminon",
+      "territory": "Araba",
+      "name": "Armiñon",
+      "accepted_answers": [
+        "Armiñon",
+        "Armiñón"
+      ]
+    },
+    {
+      "id": "araba-arraia-maeztu",
+      "territory": "Araba",
+      "name": "Arraia-Maeztu",
+      "accepted_answers": [
+        "Arraia-Maeztu"
+      ]
+    },
+    {
+      "id": "araba-arratzua-ubarrundia",
+      "territory": "Araba",
+      "name": "Arratzua-Ubarrundia",
+      "accepted_answers": [
+        "Arratzua-Ubarrundia"
+      ]
+    },
+    {
+      "id": "araba-artziniega",
+      "territory": "Araba",
+      "name": "Artziniega",
+      "accepted_answers": [
+        "Artziniega"
+      ]
+    },
+    {
+      "id": "araba-asparrena",
+      "territory": "Araba",
+      "name": "Asparrena",
+      "accepted_answers": [
+        "Asparrena"
+      ]
+    },
+    {
+      "id": "araba-aiara",
+      "territory": "Araba",
+      "name": "Aiara",
+      "accepted_answers": [
+        "Aiara",
+        "Ayala"
+      ]
+    },
+    {
+      "id": "araba-manueta",
+      "territory": "Araba",
+      "name": "Mañueta",
+      "accepted_answers": [
+        "Mañueta",
+        "Baños de Ebro"
+      ]
+    },
+    {
+      "id": "araba-barrundia",
+      "territory": "Araba",
+      "name": "Barrundia",
+      "accepted_answers": [
+        "Barrundia"
+      ]
+    },
+    {
+      "id": "araba-berantevilla",
+      "territory": "Araba",
+      "name": "Berantevilla",
+      "accepted_answers": [
+        "Berantevilla",
+        "Beranturi"
+      ]
+    },
+    {
+      "id": "araba-bernedo",
+      "territory": "Araba",
+      "name": "Bernedo",
+      "accepted_answers": [
+        "Bernedo"
+      ]
+    },
+    {
+      "id": "araba-kanpezu",
+      "territory": "Araba",
+      "name": "Kanpezu",
+      "accepted_answers": [
+        "Kanpezu",
+        "Campezo"
+      ]
+    },
+    {
+      "id": "araba-burgu",
+      "territory": "Araba",
+      "name": "Burgu",
+      "accepted_answers": [
+        "Burgu",
+        "Elburgo"
+      ]
+    },
+    {
+      "id": "araba-eltziego",
+      "territory": "Araba",
+      "name": "Eltziego",
+      "accepted_answers": [
+        "Eltziego",
+        "Elciego"
+      ]
+    },
+    {
+      "id": "araba-bilar",
+      "territory": "Araba",
+      "name": "Bilar",
+      "accepted_answers": [
+        "Bilar",
+        "Elvillar"
+      ]
+    },
+    {
+      "id": "araba-erriberagoitia",
+      "territory": "Araba",
+      "name": "Erriberagoitia",
+      "accepted_answers": [
+        "Erriberagoitia",
+        "Ribera Alta"
+      ]
+    },
+    {
+      "id": "araba-harana",
+      "territory": "Araba",
+      "name": "Harana",
+      "accepted_answers": [
+        "Harana",
+        "Valle de Arana"
+      ]
+    },
+    {
+      "id": "araba-iruna-oka",
+      "territory": "Araba",
+      "name": "Iruña Oka",
+      "accepted_answers": [
+        "Iruña Oka",
+        "Iruña de Oca"
+      ]
+    },
+    {
+      "id": "araba-iruraiz-gauna",
+      "territory": "Araba",
+      "name": "Iruraiz-Gauna",
+      "accepted_answers": [
+        "Iruraiz-Gauna"
+      ]
+    },
+    {
+      "id": "araba-kripan",
+      "territory": "Araba",
+      "name": "Kripan",
+      "accepted_answers": [
+        "Kripan"
+      ]
+    },
+    {
+      "id": "araba-kuartango",
+      "territory": "Araba",
+      "name": "Kuartango",
+      "accepted_answers": [
+        "Kuartango"
+      ]
+    },
+    {
+      "id": "araba-bastida-errioxa",
+      "territory": "Araba",
+      "name": "Bastida Errioxa",
+      "accepted_answers": [
+        "Bastida Errioxa",
+        "Labastida"
+      ]
+    },
+    {
+      "id": "araba-lagran",
+      "territory": "Araba",
+      "name": "Lagran",
+      "accepted_answers": [
+        "Lagran",
+        "Lagrán"
+      ]
+    },
+    {
+      "id": "araba-guardia",
+      "territory": "Araba",
+      "name": "Guardia",
+      "accepted_answers": [
+        "Guardia",
+        "Laguardia"
+      ]
+    },
+    {
+      "id": "araba-lantziego",
+      "territory": "Araba",
+      "name": "Lantziego",
+      "accepted_answers": [
+        "Lantziego",
+        "Lanciego"
+      ]
+    },
+    {
+      "id": "araba-lantaron",
+      "territory": "Araba",
+      "name": "Lantaron",
+      "accepted_answers": [
+        "Lantaron",
+        "Lantarón"
+      ]
+    },
+    {
+      "id": "araba-lapuebla-de-labarca",
+      "territory": "Araba",
+      "name": "Lapuebla de Labarca",
+      "accepted_answers": [
+        "Lapuebla de Labarca"
+      ]
+    },
+    {
+      "id": "araba-laudio",
+      "territory": "Araba",
+      "name": "Laudio",
+      "accepted_answers": [
+        "Laudio",
+        "Llodio"
+      ]
+    },
+    {
+      "id": "araba-legutio",
+      "territory": "Araba",
+      "name": "Legutio",
+      "accepted_answers": [
+        "Legutio"
+      ]
+    },
+    {
+      "id": "araba-leza",
+      "territory": "Araba",
+      "name": "Leza",
+      "accepted_answers": [
+        "Leza"
+      ]
+    },
+    {
+      "id": "araba-moreda-araba",
+      "territory": "Araba",
+      "name": "Moreda Araba",
+      "accepted_answers": [
+        "Moreda Araba",
+        "Moreda de Álava"
+      ]
+    },
+    {
+      "id": "araba-navaridas",
+      "territory": "Araba",
+      "name": "Navaridas",
+      "accepted_answers": [
+        "Navaridas"
+      ]
+    },
+    {
+      "id": "araba-okondo",
+      "territory": "Araba",
+      "name": "Okondo",
+      "accepted_answers": [
+        "Okondo"
+      ]
+    },
+    {
+      "id": "araba-oion",
+      "territory": "Araba",
+      "name": "Oion",
+      "accepted_answers": [
+        "Oion",
+        "Oyón"
+      ]
+    },
+    {
+      "id": "araba-urizaharra",
+      "territory": "Araba",
+      "name": "Urizaharra",
+      "accepted_answers": [
+        "Urizaharra",
+        "Peñacerrada"
+      ]
+    },
+    {
+      "id": "araba-erriberabeitia",
+      "territory": "Araba",
+      "name": "Erriberabeitia",
+      "accepted_answers": [
+        "Erriberabeitia",
+        "Ribera Baja"
+      ]
+    },
+    {
+      "id": "araba-samaniego",
+      "territory": "Araba",
+      "name": "Samaniego",
+      "accepted_answers": [
+        "Samaniego"
+      ]
+    },
+    {
+      "id": "araba-donemiliaga",
+      "territory": "Araba",
+      "name": "Donemiliaga",
+      "accepted_answers": [
+        "Donemiliaga",
+        "San Millán"
+      ]
+    },
+    {
+      "id": "araba-urkabustaiz",
+      "territory": "Araba",
+      "name": "Urkabustaiz",
+      "accepted_answers": [
+        "Urkabustaiz"
+      ]
+    },
+    {
+      "id": "araba-gaubea",
+      "territory": "Araba",
+      "name": "Gaubea",
+      "accepted_answers": [
+        "Gaubea",
+        "Valdegovía"
+      ]
+    },
+    {
+      "id": "araba-villabuena",
+      "territory": "Araba",
+      "name": "Villabuena",
+      "accepted_answers": [
+        "Villabuena"
+      ]
+    },
+    {
+      "id": "araba-gasteiz",
+      "territory": "Araba",
+      "name": "Gasteiz",
+      "accepted_answers": [
+        "Gasteiz",
+        "Vitoria-Gasteiz"
+      ]
+    },
+    {
+      "id": "araba-ekora",
+      "territory": "Araba",
+      "name": "Ekora",
+      "accepted_answers": [
+        "Ekora",
+        "Yécora"
+      ]
+    },
+    {
+      "id": "araba-zalduondo",
+      "territory": "Araba",
+      "name": "Zalduondo",
+      "accepted_answers": [
+        "Zalduondo"
+      ]
+    },
+    {
+      "id": "araba-zanbrana",
+      "territory": "Araba",
+      "name": "Zanbrana",
+      "accepted_answers": [
+        "Zanbrana",
+        "Zambrana"
+      ]
+    },
+    {
+      "id": "araba-zigoitia",
+      "territory": "Araba",
+      "name": "Zigoitia",
+      "accepted_answers": [
+        "Zigoitia"
+      ]
+    },
+    {
+      "id": "araba-zuia",
+      "territory": "Araba",
+      "name": "Zuia",
+      "accepted_answers": [
+        "Zuia"
+      ]
+    },
+    {
+      "id": "bizkaia-abadino",
+      "territory": "Bizkaia",
+      "name": "Abadiño",
+      "accepted_answers": [
+        "Abadiño"
+      ]
+    },
+    {
+      "id": "bizkaia-abanto-zierbena",
+      "territory": "Bizkaia",
+      "name": "Abanto Zierbena",
+      "accepted_answers": [
+        "Abanto Zierbena",
+        "Abanto y Ciérvana"
+      ]
+    },
+    {
+      "id": "bizkaia-ajangiz",
+      "territory": "Bizkaia",
+      "name": "Ajangiz",
+      "accepted_answers": [
+        "Ajangiz"
+      ]
+    },
+    {
+      "id": "bizkaia-alonsotegi",
+      "territory": "Bizkaia",
+      "name": "Alonsotegi",
+      "accepted_answers": [
+        "Alonsotegi"
+      ]
+    },
+    {
+      "id": "bizkaia-zornotza",
+      "territory": "Bizkaia",
+      "name": "Zornotza",
+      "accepted_answers": [
+        "Zornotza",
+        "Amorebieta-Etxano"
+      ]
+    },
+    {
+      "id": "bizkaia-amoroto",
+      "territory": "Bizkaia",
+      "name": "Amoroto",
+      "accepted_answers": [
+        "Amoroto"
+      ]
+    },
+    {
+      "id": "bizkaia-arakaldo",
+      "territory": "Bizkaia",
+      "name": "Arakaldo",
+      "accepted_answers": [
+        "Arakaldo"
+      ]
+    },
+    {
+      "id": "bizkaia-arantzazu",
+      "territory": "Bizkaia",
+      "name": "Arantzazu",
+      "accepted_answers": [
+        "Arantzazu"
+      ]
+    },
+    {
+      "id": "bizkaia-areatza",
+      "territory": "Bizkaia",
+      "name": "Areatza",
+      "accepted_answers": [
+        "Areatza",
+        "Villaro"
+      ]
+    },
+    {
+      "id": "bizkaia-arrankudiaga",
+      "territory": "Bizkaia",
+      "name": "Arrankudiaga",
+      "accepted_answers": [
+        "Arrankudiaga"
+      ]
+    },
+    {
+      "id": "bizkaia-arratzu",
+      "territory": "Bizkaia",
+      "name": "Arratzu",
+      "accepted_answers": [
+        "Arratzu",
+        "Arrazua"
+      ]
+    },
+    {
+      "id": "bizkaia-arrieta",
+      "territory": "Bizkaia",
+      "name": "Arrieta",
+      "accepted_answers": [
+        "Arrieta"
+      ]
+    },
+    {
+      "id": "bizkaia-arrigorriaga",
+      "territory": "Bizkaia",
+      "name": "Arrigorriaga",
+      "accepted_answers": [
+        "Arrigorriaga"
+      ]
+    },
+    {
+      "id": "bizkaia-arteaga",
+      "territory": "Bizkaia",
+      "name": "Arteaga",
+      "accepted_answers": [
+        "Arteaga",
+        "Artea"
+      ]
+    },
+    {
+      "id": "bizkaia-artzentales",
+      "territory": "Bizkaia",
+      "name": "Artzentales",
+      "accepted_answers": [
+        "Artzentales"
+      ]
+    },
+    {
+      "id": "bizkaia-atxondo",
+      "territory": "Bizkaia",
+      "name": "Atxondo",
+      "accepted_answers": [
+        "Atxondo"
+      ]
+    },
+    {
+      "id": "bizkaia-aulesti",
+      "territory": "Bizkaia",
+      "name": "Aulesti",
+      "accepted_answers": [
+        "Aulesti"
+      ]
+    },
+    {
+      "id": "bizkaia-bakio",
+      "territory": "Bizkaia",
+      "name": "Bakio",
+      "accepted_answers": [
+        "Bakio",
+        "Baquio"
+      ]
+    },
+    {
+      "id": "bizkaia-balmaseda",
+      "territory": "Bizkaia",
+      "name": "Balmaseda",
+      "accepted_answers": [
+        "Balmaseda",
+        "Valmaseda"
+      ]
+    },
+    {
+      "id": "bizkaia-barakaldo",
+      "territory": "Bizkaia",
+      "name": "Barakaldo",
+      "accepted_answers": [
+        "Barakaldo",
+        "Baracaldo"
+      ]
+    },
+    {
+      "id": "bizkaia-barrika",
+      "territory": "Bizkaia",
+      "name": "Barrika",
+      "accepted_answers": [
+        "Barrika",
+        "Barrica"
+      ]
+    },
+    {
+      "id": "bizkaia-basauri",
+      "territory": "Bizkaia",
+      "name": "Basauri",
+      "accepted_answers": [
+        "Basauri"
+      ]
+    },
+    {
+      "id": "bizkaia-bedia",
+      "territory": "Bizkaia",
+      "name": "Bedia",
+      "accepted_answers": [
+        "Bedia"
+      ]
+    },
+    {
+      "id": "bizkaia-berango",
+      "territory": "Bizkaia",
+      "name": "Berango",
+      "accepted_answers": [
+        "Berango"
+      ]
+    },
+    {
+      "id": "bizkaia-bermeo",
+      "territory": "Bizkaia",
+      "name": "Bermeo",
+      "accepted_answers": [
+        "Bermeo"
+      ]
+    },
+    {
+      "id": "bizkaia-berriatua",
+      "territory": "Bizkaia",
+      "name": "Berriatua",
+      "accepted_answers": [
+        "Berriatua"
+      ]
+    },
+    {
+      "id": "bizkaia-berriz",
+      "territory": "Bizkaia",
+      "name": "Berriz",
+      "accepted_answers": [
+        "Berriz",
+        "Bérriz"
+      ]
+    },
+    {
+      "id": "bizkaia-bilbo",
+      "territory": "Bizkaia",
+      "name": "Bilbo",
+      "accepted_answers": [
+        "Bilbo",
+        "Bilbao"
+      ]
+    },
+    {
+      "id": "bizkaia-busturia",
+      "territory": "Bizkaia",
+      "name": "Busturia",
+      "accepted_answers": [
+        "Busturia"
+      ]
+    },
+    {
+      "id": "bizkaia-derio",
+      "territory": "Bizkaia",
+      "name": "Derio",
+      "accepted_answers": [
+        "Derio"
+      ]
+    },
+    {
+      "id": "bizkaia-dima",
+      "territory": "Bizkaia",
+      "name": "Dima",
+      "accepted_answers": [
+        "Dima"
+      ]
+    },
+    {
+      "id": "bizkaia-durango",
+      "territory": "Bizkaia",
+      "name": "Durango",
+      "accepted_answers": [
+        "Durango"
+      ]
+    },
+    {
+      "id": "bizkaia-ea",
+      "territory": "Bizkaia",
+      "name": "Ea",
+      "accepted_answers": [
+        "Ea"
+      ]
+    },
+    {
+      "id": "bizkaia-elantxobe",
+      "territory": "Bizkaia",
+      "name": "Elantxobe",
+      "accepted_answers": [
+        "Elantxobe",
+        "Elanchove"
+      ]
+    },
+    {
+      "id": "bizkaia-elorrio",
+      "territory": "Bizkaia",
+      "name": "Elorrio",
+      "accepted_answers": [
+        "Elorrio"
+      ]
+    },
+    {
+      "id": "bizkaia-erandio",
+      "territory": "Bizkaia",
+      "name": "Erandio",
+      "accepted_answers": [
+        "Erandio"
+      ]
+    },
+    {
+      "id": "bizkaia-ereno",
+      "territory": "Bizkaia",
+      "name": "Ereño",
+      "accepted_answers": [
+        "Ereño"
+      ]
+    },
+    {
+      "id": "bizkaia-ermua",
+      "territory": "Bizkaia",
+      "name": "Ermua",
+      "accepted_answers": [
+        "Ermua"
+      ]
+    },
+    {
+      "id": "bizkaia-errigoiti",
+      "territory": "Bizkaia",
+      "name": "Errigoiti",
+      "accepted_answers": [
+        "Errigoiti",
+        "Rigoitia"
+      ]
+    },
+    {
+      "id": "bizkaia-etxebarri",
+      "territory": "Bizkaia",
+      "name": "Etxebarri",
+      "accepted_answers": [
+        "Etxebarri",
+        "Echévarri"
+      ]
+    },
+    {
+      "id": "bizkaia-etxebarria",
+      "territory": "Bizkaia",
+      "name": "Etxebarria",
+      "accepted_answers": [
+        "Etxebarria",
+        "Echevarría"
+      ]
+    },
+    {
+      "id": "bizkaia-forua",
+      "territory": "Bizkaia",
+      "name": "Forua",
+      "accepted_answers": [
+        "Forua"
+      ]
+    },
+    {
+      "id": "bizkaia-fruiz",
+      "territory": "Bizkaia",
+      "name": "Fruiz",
+      "accepted_answers": [
+        "Fruiz",
+        "Frúniz"
+      ]
+    },
+    {
+      "id": "bizkaia-galdakao",
+      "territory": "Bizkaia",
+      "name": "Galdakao",
+      "accepted_answers": [
+        "Galdakao",
+        "Galdácano"
+      ]
+    },
+    {
+      "id": "bizkaia-galdames",
+      "territory": "Bizkaia",
+      "name": "Galdames",
+      "accepted_answers": [
+        "Galdames"
+      ]
+    },
+    {
+      "id": "bizkaia-gamiz-fika",
+      "territory": "Bizkaia",
+      "name": "Gamiz-Fika",
+      "accepted_answers": [
+        "Gamiz-Fika",
+        "Gamiz-Fica"
+      ]
+    },
+    {
+      "id": "bizkaia-garai",
+      "territory": "Bizkaia",
+      "name": "Garai",
+      "accepted_answers": [
+        "Garai",
+        "Garay"
+      ]
+    },
+    {
+      "id": "bizkaia-gatika",
+      "territory": "Bizkaia",
+      "name": "Gatika",
+      "accepted_answers": [
+        "Gatika",
+        "Gática"
+      ]
+    },
+    {
+      "id": "bizkaia-gautegiz-arteaga",
+      "territory": "Bizkaia",
+      "name": "Gautegiz Arteaga",
+      "accepted_answers": [
+        "Gautegiz Arteaga",
+        "Gauteguiz de Arteaga"
+      ]
+    },
+    {
+      "id": "bizkaia-gernika-lumo",
+      "territory": "Bizkaia",
+      "name": "Gernika-Lumo",
+      "accepted_answers": [
+        "Gernika-Lumo",
+        "Guernica y Luno"
+      ]
+    },
+    {
+      "id": "bizkaia-getxo",
+      "territory": "Bizkaia",
+      "name": "Getxo",
+      "accepted_answers": [
+        "Getxo",
+        "Guecho"
+      ]
+    },
+    {
+      "id": "bizkaia-gizaburuaga",
+      "territory": "Bizkaia",
+      "name": "Gizaburuaga",
+      "accepted_answers": [
+        "Gizaburuaga"
+      ]
+    },
+    {
+      "id": "bizkaia-gordexola",
+      "territory": "Bizkaia",
+      "name": "Gordexola",
+      "accepted_answers": [
+        "Gordexola",
+        "Gordejuela"
+      ]
+    },
+    {
+      "id": "bizkaia-gorliz",
+      "territory": "Bizkaia",
+      "name": "Gorliz",
+      "accepted_answers": [
+        "Gorliz",
+        "Górliz"
+      ]
+    },
+    {
+      "id": "bizkaia-guenes",
+      "territory": "Bizkaia",
+      "name": "Güeñes",
+      "accepted_answers": [
+        "Güeñes"
+      ]
+    },
+    {
+      "id": "bizkaia-ibarrangelu",
+      "territory": "Bizkaia",
+      "name": "Ibarrangelu",
+      "accepted_answers": [
+        "Ibarrangelu",
+        "Ibarranguelua"
+      ]
+    },
+    {
+      "id": "bizkaia-igorre",
+      "territory": "Bizkaia",
+      "name": "Igorre",
+      "accepted_answers": [
+        "Igorre",
+        "Yurre"
+      ]
+    },
+    {
+      "id": "bizkaia-ispaster",
+      "territory": "Bizkaia",
+      "name": "Ispaster",
+      "accepted_answers": [
+        "Ispaster",
+        "Ispáster"
+      ]
+    },
+    {
+      "id": "bizkaia-iurreta",
+      "territory": "Bizkaia",
+      "name": "Iurreta",
+      "accepted_answers": [
+        "Iurreta",
+        "Yurreta"
+      ]
+    },
+    {
+      "id": "bizkaia-izurtza",
+      "territory": "Bizkaia",
+      "name": "Izurtza",
+      "accepted_answers": [
+        "Izurtza",
+        "Izurza"
+      ]
+    },
+    {
+      "id": "bizkaia-karrantza",
+      "territory": "Bizkaia",
+      "name": "Karrantza",
+      "accepted_answers": [
+        "Karrantza",
+        "Valle de Carranza"
+      ]
+    },
+    {
+      "id": "bizkaia-kortezubi",
+      "territory": "Bizkaia",
+      "name": "Kortezubi",
+      "accepted_answers": [
+        "Kortezubi",
+        "Cortézubi"
+      ]
+    },
+    {
+      "id": "bizkaia-lanestosa",
+      "territory": "Bizkaia",
+      "name": "Lanestosa",
+      "accepted_answers": [
+        "Lanestosa"
+      ]
+    },
+    {
+      "id": "bizkaia-larrabetzu",
+      "territory": "Bizkaia",
+      "name": "Larrabetzu",
+      "accepted_answers": [
+        "Larrabetzu",
+        "Larrabezúa"
+      ]
+    },
+    {
+      "id": "bizkaia-laukiz",
+      "territory": "Bizkaia",
+      "name": "Laukiz",
+      "accepted_answers": [
+        "Laukiz",
+        "Lauquíniz"
+      ]
+    },
+    {
+      "id": "bizkaia-leioa",
+      "territory": "Bizkaia",
+      "name": "Leioa",
+      "accepted_answers": [
+        "Leioa",
+        "Lejona"
+      ]
+    },
+    {
+      "id": "bizkaia-lekeitio",
+      "territory": "Bizkaia",
+      "name": "Lekeitio",
+      "accepted_answers": [
+        "Lekeitio",
+        "Lequeitio"
+      ]
+    },
+    {
+      "id": "bizkaia-lemoa",
+      "territory": "Bizkaia",
+      "name": "Lemoa",
+      "accepted_answers": [
+        "Lemoa",
+        "Lemona"
+      ]
+    },
+    {
+      "id": "bizkaia-lemoiz",
+      "territory": "Bizkaia",
+      "name": "Lemoiz",
+      "accepted_answers": [
+        "Lemoiz",
+        "Lemóniz"
+      ]
+    },
+    {
+      "id": "bizkaia-lezama",
+      "territory": "Bizkaia",
+      "name": "Lezama",
+      "accepted_answers": [
+        "Lezama"
+      ]
+    },
+    {
+      "id": "bizkaia-loiu",
+      "territory": "Bizkaia",
+      "name": "Loiu",
+      "accepted_answers": [
+        "Loiu",
+        "Lujua"
+      ]
+    },
+    {
+      "id": "bizkaia-mallabia",
+      "territory": "Bizkaia",
+      "name": "Mallabia",
+      "accepted_answers": [
+        "Mallabia",
+        "Mallavia"
+      ]
+    },
+    {
+      "id": "bizkaia-manaria",
+      "territory": "Bizkaia",
+      "name": "Mañaria",
+      "accepted_answers": [
+        "Mañaria"
+      ]
+    },
+    {
+      "id": "bizkaia-markina-xemein",
+      "territory": "Bizkaia",
+      "name": "Markina-Xemein",
+      "accepted_answers": [
+        "Markina-Xemein",
+        "Marquina-Jeméin"
+      ]
+    },
+    {
+      "id": "bizkaia-jatabe",
+      "territory": "Bizkaia",
+      "name": "Jatabe",
+      "accepted_answers": [
+        "Jatabe",
+        "Maruri-Jatabe"
+      ]
+    },
+    {
+      "id": "bizkaia-menaka",
+      "territory": "Bizkaia",
+      "name": "Meñaka",
+      "accepted_answers": [
+        "Meñaka",
+        "Meñaca"
+      ]
+    },
+    {
+      "id": "bizkaia-mendata",
+      "territory": "Bizkaia",
+      "name": "Mendata",
+      "accepted_answers": [
+        "Mendata"
+      ]
+    },
+    {
+      "id": "bizkaia-mendexa",
+      "territory": "Bizkaia",
+      "name": "Mendexa",
+      "accepted_answers": [
+        "Mendexa"
+      ]
+    },
+    {
+      "id": "bizkaia-morga",
+      "territory": "Bizkaia",
+      "name": "Morga",
+      "accepted_answers": [
+        "Morga"
+      ]
+    },
+    {
+      "id": "bizkaia-mundaka",
+      "territory": "Bizkaia",
+      "name": "Mundaka",
+      "accepted_answers": [
+        "Mundaka",
+        "Mundaca"
+      ]
+    },
+    {
+      "id": "bizkaia-mungia",
+      "territory": "Bizkaia",
+      "name": "Mungia",
+      "accepted_answers": [
+        "Mungia",
+        "Munguía"
+      ]
+    },
+    {
+      "id": "bizkaia-munitibar",
+      "territory": "Bizkaia",
+      "name": "Munitibar",
+      "accepted_answers": [
+        "Munitibar",
+        "Munitibar-Arbatzegi Gerrikaitz"
+      ]
+    },
+    {
+      "id": "bizkaia-murueta",
+      "territory": "Bizkaia",
+      "name": "Murueta",
+      "accepted_answers": [
+        "Murueta"
+      ]
+    },
+    {
+      "id": "bizkaia-muskiz",
+      "territory": "Bizkaia",
+      "name": "Muskiz",
+      "accepted_answers": [
+        "Muskiz",
+        "Musques"
+      ]
+    },
+    {
+      "id": "bizkaia-muxika",
+      "territory": "Bizkaia",
+      "name": "Muxika",
+      "accepted_answers": [
+        "Muxika",
+        "Múgica"
+      ]
+    },
+    {
+      "id": "bizkaia-nabarniz",
+      "territory": "Bizkaia",
+      "name": "Nabarniz",
+      "accepted_answers": [
+        "Nabarniz",
+        "Navárniz"
+      ]
+    },
+    {
+      "id": "bizkaia-ondarroa",
+      "territory": "Bizkaia",
+      "name": "Ondarroa",
+      "accepted_answers": [
+        "Ondarroa",
+        "Ondárroa"
+      ]
+    },
+    {
+      "id": "bizkaia-orozko",
+      "territory": "Bizkaia",
+      "name": "Orozko",
+      "accepted_answers": [
+        "Orozko",
+        "Orozco"
+      ]
+    },
+    {
+      "id": "bizkaia-ortuella",
+      "territory": "Bizkaia",
+      "name": "Ortuella",
+      "accepted_answers": [
+        "Ortuella"
+      ]
+    },
+    {
+      "id": "bizkaia-otxandio",
+      "territory": "Bizkaia",
+      "name": "Otxandio",
+      "accepted_answers": [
+        "Otxandio",
+        "Ochandiano"
+      ]
+    },
+    {
+      "id": "bizkaia-plentzia",
+      "territory": "Bizkaia",
+      "name": "Plentzia",
+      "accepted_answers": [
+        "Plentzia",
+        "Plencia"
+      ]
+    },
+    {
+      "id": "bizkaia-portugalete",
+      "territory": "Bizkaia",
+      "name": "Portugalete",
+      "accepted_answers": [
+        "Portugalete"
+      ]
+    },
+    {
+      "id": "bizkaia-santurtzi",
+      "territory": "Bizkaia",
+      "name": "Santurtzi",
+      "accepted_answers": [
+        "Santurtzi",
+        "Santurce"
+      ]
+    },
+    {
+      "id": "bizkaia-sestao",
+      "territory": "Bizkaia",
+      "name": "Sestao",
+      "accepted_answers": [
+        "Sestao"
+      ]
+    },
+    {
+      "id": "bizkaia-sondika",
+      "territory": "Bizkaia",
+      "name": "Sondika",
+      "accepted_answers": [
+        "Sondika",
+        "Sondica"
+      ]
+    },
+    {
+      "id": "bizkaia-sopela",
+      "territory": "Bizkaia",
+      "name": "Sopela",
+      "accepted_answers": [
+        "Sopela",
+        "Sopelana"
+      ]
+    },
+    {
+      "id": "bizkaia-sopuerta",
+      "territory": "Bizkaia",
+      "name": "Sopuerta",
+      "accepted_answers": [
+        "Sopuerta"
+      ]
+    },
+    {
+      "id": "bizkaia-sukarrieta",
+      "territory": "Bizkaia",
+      "name": "Sukarrieta",
+      "accepted_answers": [
+        "Sukarrieta",
+        "Pedernales"
+      ]
+    },
+    {
+      "id": "bizkaia-turtzioz",
+      "territory": "Bizkaia",
+      "name": "Turtzioz",
+      "accepted_answers": [
+        "Turtzioz",
+        "Trucios"
+      ]
+    },
+    {
+      "id": "bizkaia-ubide",
+      "territory": "Bizkaia",
+      "name": "Ubide",
+      "accepted_answers": [
+        "Ubide",
+        "Ubidea"
+      ]
+    },
+    {
+      "id": "bizkaia-urduliz",
+      "territory": "Bizkaia",
+      "name": "Urduliz",
+      "accepted_answers": [
+        "Urduliz"
+      ]
+    },
+    {
+      "id": "bizkaia-ugao",
+      "territory": "Bizkaia",
+      "name": "Ugao",
+      "accepted_answers": [
+        "Ugao",
+        "Miravalles"
+      ]
+    },
+    {
+      "id": "bizkaia-urduna",
+      "territory": "Bizkaia",
+      "name": "Urduña",
+      "accepted_answers": [
+        "Urduña",
+        "Orduña"
+      ]
+    },
+    {
+      "id": "bizkaia-usansolo",
+      "territory": "Bizkaia",
+      "name": "Usansolo",
+      "accepted_answers": [
+        "Usansolo"
+      ]
+    },
+    {
+      "id": "bizkaia-trapagaran",
+      "territory": "Bizkaia",
+      "name": "Trapagaran",
+      "accepted_answers": [
+        "Trapagaran",
+        "Valle de Trápaga"
+      ]
+    },
+    {
+      "id": "bizkaia-zaldibar",
+      "territory": "Bizkaia",
+      "name": "Zaldibar",
+      "accepted_answers": [
+        "Zaldibar",
+        "Zaldívar"
+      ]
+    },
+    {
+      "id": "bizkaia-zalla",
+      "territory": "Bizkaia",
+      "name": "Zalla",
+      "accepted_answers": [
+        "Zalla"
+      ]
+    },
+    {
+      "id": "bizkaia-zamudio",
+      "territory": "Bizkaia",
+      "name": "Zamudio",
+      "accepted_answers": [
+        "Zamudio"
+      ]
+    },
+    {
+      "id": "bizkaia-zaratamo",
+      "territory": "Bizkaia",
+      "name": "Zaratamo",
+      "accepted_answers": [
+        "Zaratamo",
+        "Zarátamo"
+      ]
+    },
+    {
+      "id": "bizkaia-zeanuri",
+      "territory": "Bizkaia",
+      "name": "Zeanuri",
+      "accepted_answers": [
+        "Zeanuri",
+        "Ceánuri"
+      ]
+    },
+    {
+      "id": "bizkaia-zeberio",
+      "territory": "Bizkaia",
+      "name": "Zeberio",
+      "accepted_answers": [
+        "Zeberio",
+        "Ceberio"
+      ]
+    },
+    {
+      "id": "bizkaia-zierbena",
+      "territory": "Bizkaia",
+      "name": "Zierbena",
+      "accepted_answers": [
+        "Zierbena",
+        "Ciérvana"
+      ]
+    },
+    {
+      "id": "bizkaia-ziortza-bolibar",
+      "territory": "Bizkaia",
+      "name": "Ziortza-Bolibar",
+      "accepted_answers": [
+        "Ziortza-Bolibar",
+        "Cenarruza-Puebla de Bolívar"
+      ]
+    },
+    {
+      "id": "gipuzkoa-abaltzisketa",
+      "territory": "Gipuzkoa",
+      "name": "Abaltzisketa",
+      "accepted_answers": [
+        "Abaltzisketa"
+      ]
+    },
+    {
+      "id": "gipuzkoa-aduna",
+      "territory": "Gipuzkoa",
+      "name": "Aduna",
+      "accepted_answers": [
+        "Aduna"
+      ]
+    },
+    {
+      "id": "gipuzkoa-aia",
+      "territory": "Gipuzkoa",
+      "name": "Aia",
+      "accepted_answers": [
+        "Aia"
+      ]
+    },
+    {
+      "id": "gipuzkoa-aizarnazabal",
+      "territory": "Gipuzkoa",
+      "name": "Aizarnazabal",
+      "accepted_answers": [
+        "Aizarnazabal"
+      ]
+    },
+    {
+      "id": "gipuzkoa-albiztur",
+      "territory": "Gipuzkoa",
+      "name": "Albiztur",
+      "accepted_answers": [
+        "Albiztur"
+      ]
+    },
+    {
+      "id": "gipuzkoa-alegia",
+      "territory": "Gipuzkoa",
+      "name": "Alegia",
+      "accepted_answers": [
+        "Alegia"
+      ]
+    },
+    {
+      "id": "gipuzkoa-alkiza",
+      "territory": "Gipuzkoa",
+      "name": "Alkiza",
+      "accepted_answers": [
+        "Alkiza"
+      ]
+    },
+    {
+      "id": "gipuzkoa-altzaga",
+      "territory": "Gipuzkoa",
+      "name": "Altzaga",
+      "accepted_answers": [
+        "Altzaga"
+      ]
+    },
+    {
+      "id": "gipuzkoa-altzo",
+      "territory": "Gipuzkoa",
+      "name": "Altzo",
+      "accepted_answers": [
+        "Altzo"
+      ]
+    },
+    {
+      "id": "gipuzkoa-amezketa",
+      "territory": "Gipuzkoa",
+      "name": "Amezketa",
+      "accepted_answers": [
+        "Amezketa"
+      ]
+    },
+    {
+      "id": "gipuzkoa-andoain",
+      "territory": "Gipuzkoa",
+      "name": "Andoain",
+      "accepted_answers": [
+        "Andoain"
+      ]
+    },
+    {
+      "id": "gipuzkoa-anoeta",
+      "territory": "Gipuzkoa",
+      "name": "Anoeta",
+      "accepted_answers": [
+        "Anoeta"
+      ]
+    },
+    {
+      "id": "gipuzkoa-antzuola",
+      "territory": "Gipuzkoa",
+      "name": "Antzuola",
+      "accepted_answers": [
+        "Antzuola"
+      ]
+    },
+    {
+      "id": "gipuzkoa-arama",
+      "territory": "Gipuzkoa",
+      "name": "Arama",
+      "accepted_answers": [
+        "Arama"
+      ]
+    },
+    {
+      "id": "gipuzkoa-aretxabaleta",
+      "territory": "Gipuzkoa",
+      "name": "Aretxabaleta",
+      "accepted_answers": [
+        "Aretxabaleta",
+        "Arechavaleta"
+      ]
+    },
+    {
+      "id": "gipuzkoa-arrasate",
+      "territory": "Gipuzkoa",
+      "name": "Arrasate",
+      "accepted_answers": [
+        "Arrasate",
+        "Mondragón"
+      ]
+    },
+    {
+      "id": "gipuzkoa-asteasu",
+      "territory": "Gipuzkoa",
+      "name": "Asteasu",
+      "accepted_answers": [
+        "Asteasu"
+      ]
+    },
+    {
+      "id": "gipuzkoa-astigarraga",
+      "territory": "Gipuzkoa",
+      "name": "Astigarraga",
+      "accepted_answers": [
+        "Astigarraga"
+      ]
+    },
+    {
+      "id": "gipuzkoa-ataun",
+      "territory": "Gipuzkoa",
+      "name": "Ataun",
+      "accepted_answers": [
+        "Ataun"
+      ]
+    },
+    {
+      "id": "gipuzkoa-azkoitia",
+      "territory": "Gipuzkoa",
+      "name": "Azkoitia",
+      "accepted_answers": [
+        "Azkoitia",
+        "Azcoitia"
+      ]
+    },
+    {
+      "id": "gipuzkoa-azpeitia",
+      "territory": "Gipuzkoa",
+      "name": "Azpeitia",
+      "accepted_answers": [
+        "Azpeitia"
+      ]
+    },
+    {
+      "id": "gipuzkoa-baliarrain",
+      "territory": "Gipuzkoa",
+      "name": "Baliarrain",
+      "accepted_answers": [
+        "Baliarrain"
+      ]
+    },
+    {
+      "id": "gipuzkoa-beasain",
+      "territory": "Gipuzkoa",
+      "name": "Beasain",
+      "accepted_answers": [
+        "Beasain"
+      ]
+    },
+    {
+      "id": "gipuzkoa-beizama",
+      "territory": "Gipuzkoa",
+      "name": "Beizama",
+      "accepted_answers": [
+        "Beizama"
+      ]
+    },
+    {
+      "id": "gipuzkoa-belauntza",
+      "territory": "Gipuzkoa",
+      "name": "Belauntza",
+      "accepted_answers": [
+        "Belauntza"
+      ]
+    },
+    {
+      "id": "gipuzkoa-berastegi",
+      "territory": "Gipuzkoa",
+      "name": "Berastegi",
+      "accepted_answers": [
+        "Berastegi"
+      ]
+    },
+    {
+      "id": "gipuzkoa-bergara",
+      "territory": "Gipuzkoa",
+      "name": "Bergara",
+      "accepted_answers": [
+        "Bergara",
+        "Vergara"
+      ]
+    },
+    {
+      "id": "gipuzkoa-berrobi",
+      "territory": "Gipuzkoa",
+      "name": "Berrobi",
+      "accepted_answers": [
+        "Berrobi"
+      ]
+    },
+    {
+      "id": "gipuzkoa-bidania-goiatz",
+      "territory": "Gipuzkoa",
+      "name": "Bidania-Goiatz",
+      "accepted_answers": [
+        "Bidania-Goiatz",
+        "Bidegoian"
+      ]
+    },
+    {
+      "id": "gipuzkoa-deba",
+      "territory": "Gipuzkoa",
+      "name": "Deba",
+      "accepted_answers": [
+        "Deba",
+        "Deva"
+      ]
+    },
+    {
+      "id": "gipuzkoa-donostia",
+      "territory": "Gipuzkoa",
+      "name": "Donostia",
+      "accepted_answers": [
+        "Donostia",
+        "San Sebastián"
+      ]
+    },
+    {
+      "id": "gipuzkoa-eibar",
+      "territory": "Gipuzkoa",
+      "name": "Eibar",
+      "accepted_answers": [
+        "Eibar",
+        "Éibar"
+      ]
+    },
+    {
+      "id": "gipuzkoa-elduain",
+      "territory": "Gipuzkoa",
+      "name": "Elduain",
+      "accepted_answers": [
+        "Elduain"
+      ]
+    },
+    {
+      "id": "gipuzkoa-elgeta",
+      "territory": "Gipuzkoa",
+      "name": "Elgeta",
+      "accepted_answers": [
+        "Elgeta"
+      ]
+    },
+    {
+      "id": "gipuzkoa-elgoibar",
+      "territory": "Gipuzkoa",
+      "name": "Elgoibar",
+      "accepted_answers": [
+        "Elgoibar"
+      ]
+    },
+    {
+      "id": "gipuzkoa-errenteria",
+      "territory": "Gipuzkoa",
+      "name": "Errenteria",
+      "accepted_answers": [
+        "Errenteria",
+        "Rentería"
+      ]
+    },
+    {
+      "id": "gipuzkoa-errezil",
+      "territory": "Gipuzkoa",
+      "name": "Errezil",
+      "accepted_answers": [
+        "Errezil",
+        "Régil"
+      ]
+    },
+    {
+      "id": "gipuzkoa-eskoriatza",
+      "territory": "Gipuzkoa",
+      "name": "Eskoriatza",
+      "accepted_answers": [
+        "Eskoriatza",
+        "Escoriaza"
+      ]
+    },
+    {
+      "id": "gipuzkoa-ezkio-itsaso",
+      "territory": "Gipuzkoa",
+      "name": "Ezkio-Itsaso",
+      "accepted_answers": [
+        "Ezkio-Itsaso"
+      ]
+    },
+    {
+      "id": "gipuzkoa-gabiria",
+      "territory": "Gipuzkoa",
+      "name": "Gabiria",
+      "accepted_answers": [
+        "Gabiria"
+      ]
+    },
+    {
+      "id": "gipuzkoa-gaintza",
+      "territory": "Gipuzkoa",
+      "name": "Gaintza",
+      "accepted_answers": [
+        "Gaintza"
+      ]
+    },
+    {
+      "id": "gipuzkoa-gaztelu",
+      "territory": "Gipuzkoa",
+      "name": "Gaztelu",
+      "accepted_answers": [
+        "Gaztelu"
+      ]
+    },
+    {
+      "id": "gipuzkoa-getaria",
+      "territory": "Gipuzkoa",
+      "name": "Getaria",
+      "accepted_answers": [
+        "Getaria"
+      ]
+    },
+    {
+      "id": "gipuzkoa-hernani",
+      "territory": "Gipuzkoa",
+      "name": "Hernani",
+      "accepted_answers": [
+        "Hernani"
+      ]
+    },
+    {
+      "id": "gipuzkoa-hernialde",
+      "territory": "Gipuzkoa",
+      "name": "Hernialde",
+      "accepted_answers": [
+        "Hernialde"
+      ]
+    },
+    {
+      "id": "gipuzkoa-hondarribia",
+      "territory": "Gipuzkoa",
+      "name": "Hondarribia",
+      "accepted_answers": [
+        "Hondarribia",
+        "Fuenterrabía"
+      ]
+    },
+    {
+      "id": "gipuzkoa-ibarra",
+      "territory": "Gipuzkoa",
+      "name": "Ibarra",
+      "accepted_answers": [
+        "Ibarra"
+      ]
+    },
+    {
+      "id": "gipuzkoa-idiazabal",
+      "territory": "Gipuzkoa",
+      "name": "Idiazabal",
+      "accepted_answers": [
+        "Idiazabal",
+        "Idiazábal"
+      ]
+    },
+    {
+      "id": "gipuzkoa-ikaztegieta",
+      "territory": "Gipuzkoa",
+      "name": "Ikaztegieta",
+      "accepted_answers": [
+        "Ikaztegieta",
+        "Icazteguieta"
+      ]
+    },
+    {
+      "id": "gipuzkoa-irun",
+      "territory": "Gipuzkoa",
+      "name": "Irun",
+      "accepted_answers": [
+        "Irun",
+        "Irún"
+      ]
+    },
+    {
+      "id": "gipuzkoa-irura",
+      "territory": "Gipuzkoa",
+      "name": "Irura",
+      "accepted_answers": [
+        "Irura"
+      ]
+    },
+    {
+      "id": "gipuzkoa-itsasondo",
+      "territory": "Gipuzkoa",
+      "name": "Itsasondo",
+      "accepted_answers": [
+        "Itsasondo"
+      ]
+    },
+    {
+      "id": "gipuzkoa-larraul",
+      "territory": "Gipuzkoa",
+      "name": "Larraul",
+      "accepted_answers": [
+        "Larraul"
+      ]
+    },
+    {
+      "id": "gipuzkoa-lasarte-oria",
+      "territory": "Gipuzkoa",
+      "name": "Lasarte-Oria",
+      "accepted_answers": [
+        "Lasarte-Oria"
+      ]
+    },
+    {
+      "id": "gipuzkoa-lazkao",
+      "territory": "Gipuzkoa",
+      "name": "Lazkao",
+      "accepted_answers": [
+        "Lazkao",
+        "Lazcano"
+      ]
+    },
+    {
+      "id": "gipuzkoa-leaburu",
+      "territory": "Gipuzkoa",
+      "name": "Leaburu",
+      "accepted_answers": [
+        "Leaburu"
+      ]
+    },
+    {
+      "id": "gipuzkoa-legazpi",
+      "territory": "Gipuzkoa",
+      "name": "Legazpi",
+      "accepted_answers": [
+        "Legazpi",
+        "Legazpia"
+      ]
+    },
+    {
+      "id": "gipuzkoa-legorreta",
+      "territory": "Gipuzkoa",
+      "name": "Legorreta",
+      "accepted_answers": [
+        "Legorreta"
+      ]
+    },
+    {
+      "id": "gipuzkoa-leintz-gatzaga",
+      "territory": "Gipuzkoa",
+      "name": "Leintz-Gatzaga",
+      "accepted_answers": [
+        "Leintz-Gatzaga",
+        "Salinas de Léniz"
+      ]
+    },
+    {
+      "id": "gipuzkoa-lezo",
+      "territory": "Gipuzkoa",
+      "name": "Lezo",
+      "accepted_answers": [
+        "Lezo"
+      ]
+    },
+    {
+      "id": "gipuzkoa-lizartza",
+      "territory": "Gipuzkoa",
+      "name": "Lizartza",
+      "accepted_answers": [
+        "Lizartza"
+      ]
+    },
+    {
+      "id": "gipuzkoa-mendaro",
+      "territory": "Gipuzkoa",
+      "name": "Mendaro",
+      "accepted_answers": [
+        "Mendaro"
+      ]
+    },
+    {
+      "id": "gipuzkoa-mutiloa",
+      "territory": "Gipuzkoa",
+      "name": "Mutiloa",
+      "accepted_answers": [
+        "Mutiloa"
+      ]
+    },
+    {
+      "id": "gipuzkoa-mutriku",
+      "territory": "Gipuzkoa",
+      "name": "Mutriku",
+      "accepted_answers": [
+        "Mutriku",
+        "Motrico"
+      ]
+    },
+    {
+      "id": "gipuzkoa-oiartzun",
+      "territory": "Gipuzkoa",
+      "name": "Oiartzun",
+      "accepted_answers": [
+        "Oiartzun",
+        "Oyarzun"
+      ]
+    },
+    {
+      "id": "gipuzkoa-olaberria",
+      "territory": "Gipuzkoa",
+      "name": "Olaberria",
+      "accepted_answers": [
+        "Olaberria"
+      ]
+    },
+    {
+      "id": "gipuzkoa-onati",
+      "territory": "Gipuzkoa",
+      "name": "Oñati",
+      "accepted_answers": [
+        "Oñati",
+        "Oñate"
+      ]
+    },
+    {
+      "id": "gipuzkoa-ordizia",
+      "territory": "Gipuzkoa",
+      "name": "Ordizia",
+      "accepted_answers": [
+        "Ordizia",
+        "Villafranca de Ordizia"
+      ]
+    },
+    {
+      "id": "gipuzkoa-orendain",
+      "territory": "Gipuzkoa",
+      "name": "Orendain",
+      "accepted_answers": [
+        "Orendain"
+      ]
+    },
+    {
+      "id": "gipuzkoa-orexa",
+      "territory": "Gipuzkoa",
+      "name": "Orexa",
+      "accepted_answers": [
+        "Orexa",
+        "Oreja"
+      ]
+    },
+    {
+      "id": "gipuzkoa-orio",
+      "territory": "Gipuzkoa",
+      "name": "Orio",
+      "accepted_answers": [
+        "Orio"
+      ]
+    },
+    {
+      "id": "gipuzkoa-ormaiztegi",
+      "territory": "Gipuzkoa",
+      "name": "Ormaiztegi",
+      "accepted_answers": [
+        "Ormaiztegi",
+        "Ormaiztegui"
+      ]
+    },
+    {
+      "id": "gipuzkoa-pasaia",
+      "territory": "Gipuzkoa",
+      "name": "Pasaia",
+      "accepted_answers": [
+        "Pasaia",
+        "Pasajes"
+      ]
+    },
+    {
+      "id": "gipuzkoa-segura",
+      "territory": "Gipuzkoa",
+      "name": "Segura",
+      "accepted_answers": [
+        "Segura"
+      ]
+    },
+    {
+      "id": "gipuzkoa-soraluze",
+      "territory": "Gipuzkoa",
+      "name": "Soraluze",
+      "accepted_answers": [
+        "Soraluze",
+        "Placencia de las Armas"
+      ]
+    },
+    {
+      "id": "gipuzkoa-tolosa",
+      "territory": "Gipuzkoa",
+      "name": "Tolosa",
+      "accepted_answers": [
+        "Tolosa"
+      ]
+    },
+    {
+      "id": "gipuzkoa-urnieta",
+      "territory": "Gipuzkoa",
+      "name": "Urnieta",
+      "accepted_answers": [
+        "Urnieta"
+      ]
+    },
+    {
+      "id": "gipuzkoa-urretxu",
+      "territory": "Gipuzkoa",
+      "name": "Urretxu",
+      "accepted_answers": [
+        "Urretxu",
+        "Villarreal de Urrechua"
+      ]
+    },
+    {
+      "id": "gipuzkoa-usurbil",
+      "territory": "Gipuzkoa",
+      "name": "Usurbil",
+      "accepted_answers": [
+        "Usurbil",
+        "Usúrbil"
+      ]
+    },
+    {
+      "id": "gipuzkoa-villabona",
+      "territory": "Gipuzkoa",
+      "name": "Villabona",
+      "accepted_answers": [
+        "Villabona"
+      ]
+    },
+    {
+      "id": "gipuzkoa-zaldibia",
+      "territory": "Gipuzkoa",
+      "name": "Zaldibia",
+      "accepted_answers": [
+        "Zaldibia",
+        "Zaldivia"
+      ]
+    },
+    {
+      "id": "gipuzkoa-zarautz",
+      "territory": "Gipuzkoa",
+      "name": "Zarautz",
+      "accepted_answers": [
+        "Zarautz",
+        "Zarauz"
+      ]
+    },
+    {
+      "id": "gipuzkoa-zegama",
+      "territory": "Gipuzkoa",
+      "name": "Zegama",
+      "accepted_answers": [
+        "Zegama",
+        "Cegama"
+      ]
+    },
+    {
+      "id": "gipuzkoa-zerain",
+      "territory": "Gipuzkoa",
+      "name": "Zerain",
+      "accepted_answers": [
+        "Zerain",
+        "Ceráin"
+      ]
+    },
+    {
+      "id": "gipuzkoa-zestoa",
+      "territory": "Gipuzkoa",
+      "name": "Zestoa",
+      "accepted_answers": [
+        "Zestoa",
+        "Cestona"
+      ]
+    },
+    {
+      "id": "gipuzkoa-zizurkil",
+      "territory": "Gipuzkoa",
+      "name": "Zizurkil",
+      "accepted_answers": [
+        "Zizurkil",
+        "Cizúrquil"
+      ]
+    },
+    {
+      "id": "gipuzkoa-zumaia",
+      "territory": "Gipuzkoa",
+      "name": "Zumaia",
+      "accepted_answers": [
+        "Zumaia",
+        "Zumaya"
+      ]
+    },
+    {
+      "id": "gipuzkoa-zumarraga",
+      "territory": "Gipuzkoa",
+      "name": "Zumarraga",
+      "accepted_answers": [
+        "Zumarraga",
+        "Zumárraga"
+      ]
+    },
+    {
+      "id": "lapurdi-ahetze",
+      "territory": "Lapurdi",
+      "name": "Ahetze",
+      "accepted_answers": [
+        "Ahetze"
+      ]
+    },
+    {
+      "id": "lapurdi-ahurti",
+      "territory": "Lapurdi",
+      "name": "Ahurti",
+      "accepted_answers": [
+        "Ahurti",
+        "Urt"
+      ]
+    },
+    {
+      "id": "lapurdi-ainhoa",
+      "territory": "Lapurdi",
+      "name": "Ainhoa",
+      "accepted_answers": [
+        "Ainhoa"
+      ]
+    },
+    {
+      "id": "lapurdi-angelu",
+      "territory": "Lapurdi",
+      "name": "Angelu",
+      "accepted_answers": [
+        "Angelu",
+        "Anglet"
+      ]
+    },
+    {
+      "id": "lapurdi-arbona",
+      "territory": "Lapurdi",
+      "name": "Arbona",
+      "accepted_answers": [
+        "Arbona",
+        "Arbonne"
+      ]
+    },
+    {
+      "id": "lapurdi-arrangoitze",
+      "territory": "Lapurdi",
+      "name": "Arrangoitze",
+      "accepted_answers": [
+        "Arrangoitze",
+        "Arcangues"
+      ]
+    },
+    {
+      "id": "lapurdi-azkaine",
+      "territory": "Lapurdi",
+      "name": "Azkaine",
+      "accepted_answers": [
+        "Azkaine",
+        "Ascain"
+      ]
+    },
+    {
+      "id": "lapurdi-baiona",
+      "territory": "Lapurdi",
+      "name": "Baiona",
+      "accepted_answers": [
+        "Baiona",
+        "Bayonne"
+      ]
+    },
+    {
+      "id": "lapurdi-bardoze",
+      "territory": "Lapurdi",
+      "name": "Bardoze",
+      "accepted_answers": [
+        "Bardoze",
+        "Bardos"
+      ]
+    },
+    {
+      "id": "lapurdi-basusarri",
+      "territory": "Lapurdi",
+      "name": "Basusarri",
+      "accepted_answers": [
+        "Basusarri",
+        "Bassussarry"
+      ]
+    },
+    {
+      "id": "lapurdi-beskoitze",
+      "territory": "Lapurdi",
+      "name": "Beskoitze",
+      "accepted_answers": [
+        "Beskoitze",
+        "Briscous"
+      ]
+    },
+    {
+      "id": "lapurdi-biarritz",
+      "territory": "Lapurdi",
+      "name": "Biarritz",
+      "accepted_answers": [
+        "Biarritz",
+        "Miarritze"
+      ]
+    },
+    {
+      "id": "lapurdi-bidarte",
+      "territory": "Lapurdi",
+      "name": "Bidarte",
+      "accepted_answers": [
+        "Bidarte",
+        "Bidart"
+      ]
+    },
+    {
+      "id": "lapurdi-biriatu",
+      "territory": "Lapurdi",
+      "name": "Biriatu",
+      "accepted_answers": [
+        "Biriatu",
+        "Biriatou"
+      ]
+    },
+    {
+      "id": "lapurdi-bokale",
+      "territory": "Lapurdi",
+      "name": "Bokale",
+      "accepted_answers": [
+        "Bokale",
+        "Boucau"
+      ]
+    },
+    {
+      "id": "lapurdi-donibane-lohizune",
+      "territory": "Lapurdi",
+      "name": "Donibane Lohizune",
+      "accepted_answers": [
+        "Donibane Lohizune",
+        "Saint-Jean-de-Luz"
+      ]
+    },
+    {
+      "id": "lapurdi-ezpeleta",
+      "territory": "Lapurdi",
+      "name": "Ezpeleta",
+      "accepted_answers": [
+        "Ezpeleta",
+        "Espelette"
+      ]
+    },
+    {
+      "id": "lapurdi-getaria",
+      "territory": "Lapurdi",
+      "name": "Getaria (Lapurdi)",
+      "accepted_answers": [
+        "Getaria (Lapurdi)",
+        "Getaria",
+        "Guéthary"
+      ]
+    },
+    {
+      "id": "lapurdi-gixune",
+      "territory": "Lapurdi",
+      "name": "Gixune",
+      "accepted_answers": [
+        "Gixune",
+        "Guiche"
+      ]
+    },
+    {
+      "id": "lapurdi-haltsu",
+      "territory": "Lapurdi",
+      "name": "Haltsu",
+      "accepted_answers": [
+        "Haltsu",
+        "Halsou"
+      ]
+    },
+    {
+      "id": "lapurdi-hazparne",
+      "territory": "Lapurdi",
+      "name": "Hazparne",
+      "accepted_answers": [
+        "Hazparne",
+        "Hasparren"
+      ]
+    },
+    {
+      "id": "lapurdi-hendaia",
+      "territory": "Lapurdi",
+      "name": "Hendaia",
+      "accepted_answers": [
+        "Hendaia",
+        "Hendaye"
+      ]
+    },
+    {
+      "id": "lapurdi-hiriburu",
+      "territory": "Lapurdi",
+      "name": "Hiriburu",
+      "accepted_answers": [
+        "Hiriburu",
+        "Saint-Pierre-d'Irube"
+      ]
+    },
+    {
+      "id": "lapurdi-itsasu",
+      "territory": "Lapurdi",
+      "name": "Itsasu",
+      "accepted_answers": [
+        "Itsasu",
+        "Itxassou"
+      ]
+    },
+    {
+      "id": "lapurdi-jatsu",
+      "territory": "Lapurdi",
+      "name": "Jatsu (Lapurdi)",
+      "accepted_answers": [
+        "Jatsu (Lapurdi)",
+        "Jatsu",
+        "Jatxou"
+      ]
+    },
+    {
+      "id": "lapurdi-kanbo",
+      "territory": "Lapurdi",
+      "name": "Kanbo",
+      "accepted_answers": [
+        "Kanbo",
+        "Cambo-les-Bains"
+      ]
+    },
+    {
+      "id": "lapurdi-larresoro",
+      "territory": "Lapurdi",
+      "name": "Larresoro",
+      "accepted_answers": [
+        "Larresoro",
+        "Larressore"
+      ]
+    },
+    {
+      "id": "lapurdi-lehuntze",
+      "territory": "Lapurdi",
+      "name": "Lehuntze",
+      "accepted_answers": [
+        "Lehuntze",
+        "Lahonce"
+      ]
+    },
+    {
+      "id": "lapurdi-lekorne",
+      "territory": "Lapurdi",
+      "name": "Lekorne",
+      "accepted_answers": [
+        "Lekorne",
+        "Mendionde"
+      ]
+    },
+    {
+      "id": "lapurdi-lekuine",
+      "territory": "Lapurdi",
+      "name": "Lekuine",
+      "accepted_answers": [
+        "Lekuine",
+        "Bonloc"
+      ]
+    },
+    {
+      "id": "lapurdi-luhuso",
+      "territory": "Lapurdi",
+      "name": "Luhuso",
+      "accepted_answers": [
+        "Luhuso",
+        "Louhossoa"
+      ]
+    },
+    {
+      "id": "lapurdi-makea",
+      "territory": "Lapurdi",
+      "name": "Makea",
+      "accepted_answers": [
+        "Makea",
+        "Macaye"
+      ]
+    },
+    {
+      "id": "lapurdi-milafranga",
+      "territory": "Lapurdi",
+      "name": "Milafranga",
+      "accepted_answers": [
+        "Milafranga",
+        "Villefranque"
+      ]
+    },
+    {
+      "id": "lapurdi-mugerre",
+      "territory": "Lapurdi",
+      "name": "Mugerre",
+      "accepted_answers": [
+        "Mugerre",
+        "Mouguerre"
+      ]
+    },
+    {
+      "id": "lapurdi-sara",
+      "territory": "Lapurdi",
+      "name": "Sara",
+      "accepted_answers": [
+        "Sara",
+        "Sare"
+      ]
+    },
+    {
+      "id": "lapurdi-senpere",
+      "territory": "Lapurdi",
+      "name": "Senpere",
+      "accepted_answers": [
+        "Senpere",
+        "Saint-Pée-sur-Nivelle"
+      ]
+    },
+    {
+      "id": "lapurdi-urketa",
+      "territory": "Lapurdi",
+      "name": "Urketa",
+      "accepted_answers": [
+        "Urketa",
+        "Urcuit"
+      ]
+    },
+    {
+      "id": "lapurdi-urruna",
+      "territory": "Lapurdi",
+      "name": "Urruña",
+      "accepted_answers": [
+        "Urruña",
+        "Urrugne"
+      ]
+    },
+    {
+      "id": "lapurdi-uztaritze",
+      "territory": "Lapurdi",
+      "name": "Uztaritze",
+      "accepted_answers": [
+        "Uztaritze",
+        "Ustaritz"
+      ]
+    },
+    {
+      "id": "lapurdi-ziburu",
+      "territory": "Lapurdi",
+      "name": "Ziburu",
+      "accepted_answers": [
+        "Ziburu",
+        "Ciboure"
+      ]
+    },
+    {
+      "id": "lapurdi-zuraide",
+      "territory": "Lapurdi",
+      "name": "Zuraide",
+      "accepted_answers": [
+        "Zuraide",
+        "Souraïde"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-ahatsa-altzieta-bazkazane",
+      "territory": "Baxe-Nafarroa",
+      "name": "Ahatsa-Altzieta-Bazkazane",
+      "accepted_answers": [
+        "Ahatsa-Altzieta-Bazkazane",
+        "Ahaxe-Alciette-Bascassan"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-aintzila",
+      "territory": "Baxe-Nafarroa",
+      "name": "Aintzila",
+      "accepted_answers": [
+        "Aintzila",
+        "Aincille"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-ainhize-monjolose",
+      "territory": "Baxe-Nafarroa",
+      "name": "Ainhize-Monjolose",
+      "accepted_answers": [
+        "Ainhize-Monjolose",
+        "Ainhice-Mongelos"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-aldude",
+      "territory": "Baxe-Nafarroa",
+      "name": "Aldude",
+      "accepted_answers": [
+        "Aldude",
+        "Les Aldudes"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-anhauze",
+      "territory": "Baxe-Nafarroa",
+      "name": "Anhauze",
+      "accepted_answers": [
+        "Anhauze",
+        "Anhaux"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-arhantsusi",
+      "territory": "Baxe-Nafarroa",
+      "name": "Arhantsusi",
+      "accepted_answers": [
+        "Arhantsusi",
+        "Arhansus"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-armendaritze",
+      "territory": "Baxe-Nafarroa",
+      "name": "Armendaritze",
+      "accepted_answers": [
+        "Armendaritze",
+        "Armendarits"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-arnegi",
+      "territory": "Baxe-Nafarroa",
+      "name": "Arnegi",
+      "accepted_answers": [
+        "Arnegi",
+        "Arnéguy"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-azkarate",
+      "territory": "Baxe-Nafarroa",
+      "name": "Azkarate",
+      "accepted_answers": [
+        "Azkarate",
+        "Ascarat"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-baigorri",
+      "territory": "Baxe-Nafarroa",
+      "name": "Baigorri",
+      "accepted_answers": [
+        "Baigorri",
+        "Saint-Étienne-de-Baïgorry"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-banka",
+      "territory": "Baxe-Nafarroa",
+      "name": "Banka",
+      "accepted_answers": [
+        "Banka",
+        "Banca"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-behorlegi",
+      "territory": "Baxe-Nafarroa",
+      "name": "Behorlegi",
+      "accepted_answers": [
+        "Behorlegi",
+        "Béhorléguy"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-bidarrai",
+      "territory": "Baxe-Nafarroa",
+      "name": "Bidarrai",
+      "accepted_answers": [
+        "Bidarrai",
+        "Bidarray"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-bunuze",
+      "territory": "Baxe-Nafarroa",
+      "name": "Bunuze",
+      "accepted_answers": [
+        "Bunuze",
+        "Bunus"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-duzunaritze-sarasketa",
+      "territory": "Baxe-Nafarroa",
+      "name": "Duzunaritze-Sarasketa",
+      "accepted_answers": [
+        "Duzunaritze-Sarasketa",
+        "Bussunarits-Sarrasquette"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-buztintze-hiriberri",
+      "territory": "Baxe-Nafarroa",
+      "name": "Buztintze-Hiriberri",
+      "accepted_answers": [
+        "Buztintze-Hiriberri",
+        "Bustince-Iriberry"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-zaro",
+      "territory": "Baxe-Nafarroa",
+      "name": "Zaro",
+      "accepted_answers": [
+        "Zaro",
+        "Çaro"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-ezterenzubi",
+      "territory": "Baxe-Nafarroa",
+      "name": "Ezterenzubi",
+      "accepted_answers": [
+        "Ezterenzubi",
+        "Estérençuby"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-gamarte",
+      "territory": "Baxe-Nafarroa",
+      "name": "Gamarte",
+      "accepted_answers": [
+        "Gamarte",
+        "Gamarthe"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-hozta",
+      "territory": "Baxe-Nafarroa",
+      "name": "Hozta",
+      "accepted_answers": [
+        "Hozta",
+        "Hosta"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-ibarla",
+      "territory": "Baxe-Nafarroa",
+      "name": "Ibarla",
+      "accepted_answers": [
+        "Ibarla",
+        "Ibarrolle"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-iholdi",
+      "territory": "Baxe-Nafarroa",
+      "name": "Iholdi",
+      "accepted_answers": [
+        "Iholdi",
+        "Iholdy"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-irisarri",
+      "territory": "Baxe-Nafarroa",
+      "name": "Irisarri",
+      "accepted_answers": [
+        "Irisarri",
+        "Irissarry"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-irulegi",
+      "territory": "Baxe-Nafarroa",
+      "name": "Irulegi",
+      "accepted_answers": [
+        "Irulegi",
+        "Irouléguy"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-izpura",
+      "territory": "Baxe-Nafarroa",
+      "name": "Izpura",
+      "accepted_answers": [
+        "Izpura",
+        "Ispoure"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-jatsu",
+      "territory": "Baxe-Nafarroa",
+      "name": "Jatsu",
+      "accepted_answers": [
+        "Jatsu",
+        "Jaxu"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-jutsi",
+      "territory": "Baxe-Nafarroa",
+      "name": "Jutsi",
+      "accepted_answers": [
+        "Jutsi",
+        "Juxue"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-lakarra",
+      "territory": "Baxe-Nafarroa",
+      "name": "Lakarra",
+      "accepted_answers": [
+        "Lakarra",
+        "Lacarre"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-landibarre",
+      "territory": "Baxe-Nafarroa",
+      "name": "Landibarre",
+      "accepted_answers": [
+        "Landibarre",
+        "Lantabat"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-larzabale",
+      "territory": "Baxe-Nafarroa",
+      "name": "Larzabale",
+      "accepted_answers": [
+        "Larzabale",
+        "Larceveau"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-lasa",
+      "territory": "Baxe-Nafarroa",
+      "name": "Lasa",
+      "accepted_answers": [
+        "Lasa",
+        "Lasse"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-lekunberri",
+      "territory": "Baxe-Nafarroa",
+      "name": "Lekunberri",
+      "accepted_answers": [
+        "Lekunberri",
+        "Lecumberry"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-mendibe",
+      "territory": "Baxe-Nafarroa",
+      "name": "Mendibe",
+      "accepted_answers": [
+        "Mendibe",
+        "Mendive"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-ortzaize",
+      "territory": "Baxe-Nafarroa",
+      "name": "Ortzaize",
+      "accepted_answers": [
+        "Ortzaize",
+        "Ossès"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-izura-azme",
+      "territory": "Baxe-Nafarroa",
+      "name": "Izura-Azme",
+      "accepted_answers": [
+        "Izura-Azme",
+        "Ostabat-Asme"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-pagola",
+      "territory": "Baxe-Nafarroa",
+      "name": "Pagola",
+      "accepted_answers": [
+        "Pagola",
+        "Pagolle"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-donazaharre",
+      "territory": "Baxe-Nafarroa",
+      "name": "Donazaharre",
+      "accepted_answers": [
+        "Donazaharre",
+        "Saint-Jean-le-Vieux"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-donibane-garazi",
+      "territory": "Baxe-Nafarroa",
+      "name": "Donibane Garazi",
+      "accepted_answers": [
+        "Donibane Garazi",
+        "Garazi",
+        "Saint-Jean-Pied-de-Port",
+        "San Juan Pie de Puerto"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-donaixti-ibarre",
+      "territory": "Baxe-Nafarroa",
+      "name": "Donaixti-Ibarre",
+      "accepted_answers": [
+        "Donaixti-Ibarre",
+        "Saint-Just-Ibarre"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-arrosa",
+      "territory": "Baxe-Nafarroa",
+      "name": "Arrosa",
+      "accepted_answers": [
+        "Arrosa",
+        "Saint-Martin-d'Arrossa"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-eiheralarre",
+      "territory": "Baxe-Nafarroa",
+      "name": "Eiheralarre",
+      "accepted_answers": [
+        "Eiheralarre",
+        "Saint-Michel"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-suhuskune",
+      "territory": "Baxe-Nafarroa",
+      "name": "Suhuskune",
+      "accepted_answers": [
+        "Suhuskune",
+        "Suhescun"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-uharte-garazi",
+      "territory": "Baxe-Nafarroa",
+      "name": "Uharte Garazi",
+      "accepted_answers": [
+        "Uharte Garazi",
+        "Uhart-Cize"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-urepele",
+      "territory": "Baxe-Nafarroa",
+      "name": "Urepele",
+      "accepted_answers": [
+        "Urepele",
+        "Urepel"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-aiziritze-gamue-zohazti",
+      "territory": "Baxe-Nafarroa",
+      "name": "Aiziritze-Gamue-Zohazti",
+      "accepted_answers": [
+        "Aiziritze-Gamue-Zohazti",
+        "Aïcirits-Camou-Suhast"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-amenduze-unaso",
+      "territory": "Baxe-Nafarroa",
+      "name": "Amendüze-Unaso",
+      "accepted_answers": [
+        "Amendüze-Unaso",
+        "Amendeuix-Oneix"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-amorotze-zokotze",
+      "territory": "Baxe-Nafarroa",
+      "name": "Amorotze-Zokotze",
+      "accepted_answers": [
+        "Amorotze-Zokotze",
+        "Amorots-Succos"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-erango",
+      "territory": "Baxe-Nafarroa",
+      "name": "Erango",
+      "accepted_answers": [
+        "Erango",
+        "Arancou"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-arberatze-zilhekoa",
+      "territory": "Baxe-Nafarroa",
+      "name": "Arberatze-Zilhekoa",
+      "accepted_answers": [
+        "Arberatze-Zilhekoa",
+        "Arberats-Sillègue"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-arboti-zohota",
+      "territory": "Baxe-Nafarroa",
+      "name": "Arboti-Zohota",
+      "accepted_answers": [
+        "Arboti-Zohota",
+        "Arbouet-Sussaute"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-arrueta-sarrikota",
+      "territory": "Baxe-Nafarroa",
+      "name": "Arrueta-Sarrikota",
+      "accepted_answers": [
+        "Arrueta-Sarrikota",
+        "Arraute-Charritte"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-aiherra",
+      "territory": "Baxe-Nafarroa",
+      "name": "Aiherra",
+      "accepted_answers": [
+        "Aiherra",
+        "Ayherre"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-behauze",
+      "territory": "Baxe-Nafarroa",
+      "name": "Behauze",
+      "accepted_answers": [
+        "Behauze",
+        "Béguios"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-behaskane-laphizketa",
+      "territory": "Baxe-Nafarroa",
+      "name": "Behaskane-Laphizketa",
+      "accepted_answers": [
+        "Behaskane-Laphizketa",
+        "Béhasque-Lapiste"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-burgue-erreiti",
+      "territory": "Baxe-Nafarroa",
+      "name": "Burgue-Erreiti",
+      "accepted_answers": [
+        "Burgue-Erreiti",
+        "Bergouey-Viellenave"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-bithirina",
+      "territory": "Baxe-Nafarroa",
+      "name": "Bithiriña",
+      "accepted_answers": [
+        "Bithiriña",
+        "Beyrie-sur-Joyeuse",
+        "Mithiriña",
+        "Mithiña",
+        "Bithiriñe"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-bidaxune",
+      "territory": "Baxe-Nafarroa",
+      "name": "Bidaxune",
+      "accepted_answers": [
+        "Bidaxune",
+        "Bidache"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-akamarre",
+      "territory": "Baxe-Nafarroa",
+      "name": "Akamarre",
+      "accepted_answers": [
+        "Akamarre",
+        "Came"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-gabadi",
+      "territory": "Baxe-Nafarroa",
+      "name": "Gabadi",
+      "accepted_answers": [
+        "Gabadi",
+        "Gabat"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-garruze",
+      "territory": "Baxe-Nafarroa",
+      "name": "Garrüze",
+      "accepted_answers": [
+        "Garrüze",
+        "Garris"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-heleta",
+      "territory": "Baxe-Nafarroa",
+      "name": "Heleta",
+      "accepted_answers": [
+        "Heleta",
+        "Hélette"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-ilharre",
+      "territory": "Baxe-Nafarroa",
+      "name": "Ilharre",
+      "accepted_answers": [
+        "Ilharre"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-izturitze",
+      "territory": "Baxe-Nafarroa",
+      "name": "Izturitze",
+      "accepted_answers": [
+        "Izturitze",
+        "Isturits"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-bastida",
+      "territory": "Baxe-Nafarroa",
+      "name": "Bastida",
+      "accepted_answers": [
+        "Bastida",
+        "Arberoa",
+        "Labastide-Clairence"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-labetze-bizkai",
+      "territory": "Baxe-Nafarroa",
+      "name": "Labetze-Bizkai",
+      "accepted_answers": [
+        "Labetze-Bizkai",
+        "Labets-Biscay"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-larribarre-sorhapuru",
+      "territory": "Baxe-Nafarroa",
+      "name": "Larribarre-Sorhapürü",
+      "accepted_answers": [
+        "Larribarre-Sorhapürü",
+        "Larribarre-Sorhapuru"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-lukuze-altzumarta",
+      "territory": "Baxe-Nafarroa",
+      "name": "Lüküze-Altzümarta",
+      "accepted_answers": [
+        "Lüküze-Altzümarta",
+        "Luxe-Sumberraute"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-martxueta",
+      "territory": "Baxe-Nafarroa",
+      "name": "Martxueta",
+      "accepted_answers": [
+        "Martxueta",
+        "Masparraute"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-mehaine",
+      "territory": "Baxe-Nafarroa",
+      "name": "Mehaine",
+      "accepted_answers": [
+        "Mehaine",
+        "Méharin"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-oragarre",
+      "territory": "Baxe-Nafarroa",
+      "name": "Oragarre",
+      "accepted_answers": [
+        "Oragarre",
+        "Orègue"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-ostankoa",
+      "territory": "Baxe-Nafarroa",
+      "name": "Ostankoa",
+      "accepted_answers": [
+        "Ostankoa",
+        "Orsanco"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-donoztiri",
+      "territory": "Baxe-Nafarroa",
+      "name": "Donoztiri",
+      "accepted_answers": [
+        "Donoztiri",
+        "Saint-Esteben"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-donamartiri",
+      "territory": "Baxe-Nafarroa",
+      "name": "Donamartiri",
+      "accepted_answers": [
+        "Donamartiri",
+        "Saint-Martin-d'Arberoue"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-donapaleu",
+      "territory": "Baxe-Nafarroa",
+      "name": "Donapaleu",
+      "accepted_answers": [
+        "Donapaleu",
+        "Saint-Palais"
+      ]
+    },
+    {
+      "id": "baxe-nafarroa-uhartehiri",
+      "territory": "Baxe-Nafarroa",
+      "name": "Uhartehiri",
+      "accepted_answers": [
+        "Uhartehiri",
+        "Uhart-Mixe"
+      ]
+    },
+    {
+      "id": "zuberoa-ainharbe",
+      "territory": "Zuberoa",
+      "name": "Ainharbe",
+      "accepted_answers": [
+        "Ainharbe",
+        "Aïnharp"
+      ]
+    },
+    {
+      "id": "zuberoa-aloze-ziboze-onizegaine",
+      "territory": "Zuberoa",
+      "name": "Aloze-Ziboze-Onizegaine",
+      "accepted_answers": [
+        "Aloze-Ziboze-Onizegaine",
+        "Alos-Sibas-Abense"
+      ]
+    },
+    {
+      "id": "zuberoa-altzai-altzabeheti-zunharreta",
+      "territory": "Zuberoa",
+      "name": "Altzai-Altzabeheti-Zunharreta",
+      "accepted_answers": [
+        "Altzai-Altzabeheti-Zunharreta",
+        "Alçay-Alçabéhéty-Sunharette"
+      ]
+    },
+    {
+      "id": "zuberoa-altzuruku",
+      "territory": "Zuberoa",
+      "name": "Altzürükü",
+      "accepted_answers": [
+        "Altzürükü",
+        "Aussurucq"
+      ]
+    },
+    {
+      "id": "zuberoa-arrokiaga",
+      "territory": "Zuberoa",
+      "name": "Arrokiaga",
+      "accepted_answers": [
+        "Arrokiaga",
+        "Roquiague"
+      ]
+    },
+    {
+      "id": "zuberoa-arue-ithorrotze-olhaibi",
+      "territory": "Zuberoa",
+      "name": "Arüe-Ithorrotze-Olhaibi",
+      "accepted_answers": [
+        "Arüe-Ithorrotze-Olhaibi",
+        "Aroue-Ithorots-Olhaïby"
+      ]
+    },
+    {
+      "id": "zuberoa-atharratze-sorholuze",
+      "territory": "Zuberoa",
+      "name": "Atharratze-Sorholüze",
+      "accepted_answers": [
+        "Atharratze-Sorholüze",
+        "Tardets-Sorholus"
+      ]
+    },
+    {
+      "id": "zuberoa-barkoxe",
+      "territory": "Zuberoa",
+      "name": "Barkoxe",
+      "accepted_answers": [
+        "Barkoxe",
+        "Barcus"
+      ]
+    },
+    {
+      "id": "zuberoa-berrogaine-lahuntze",
+      "territory": "Zuberoa",
+      "name": "Berrogaine-Lahüntze",
+      "accepted_answers": [
+        "Berrogaine-Lahüntze",
+        "Berrogain-Laruns"
+      ]
+    },
+    {
+      "id": "zuberoa-bildoze-onizepea",
+      "territory": "Zuberoa",
+      "name": "Bildoze-Onizepea",
+      "accepted_answers": [
+        "Bildoze-Onizepea",
+        "Viodos-Abense-de-Bas"
+      ]
+    },
+    {
+      "id": "zuberoa-domintxaine-berroeta",
+      "territory": "Zuberoa",
+      "name": "Domintxaine-Berroeta",
+      "accepted_answers": [
+        "Domintxaine-Berroeta",
+        "Domezain-Berraute"
+      ]
+    },
+    {
+      "id": "zuberoa-eskiula",
+      "territory": "Zuberoa",
+      "name": "Eskiula",
+      "accepted_answers": [
+        "Eskiula",
+        "Esquiule"
+      ]
+    },
+    {
+      "id": "zuberoa-etxarri",
+      "territory": "Zuberoa",
+      "name": "Etxarri",
+      "accepted_answers": [
+        "Etxarri",
+        "Etcharry"
+      ]
+    },
+    {
+      "id": "zuberoa-etxebarre",
+      "territory": "Zuberoa",
+      "name": "Etxebarre",
+      "accepted_answers": [
+        "Etxebarre",
+        "Etchebar"
+      ]
+    },
+    {
+      "id": "zuberoa-ezpeize-undureine",
+      "territory": "Zuberoa",
+      "name": "Ezpeize-Ündüreine",
+      "accepted_answers": [
+        "Ezpeize-Ündüreine",
+        "Espès-Undurein"
+      ]
+    },
+    {
+      "id": "zuberoa-gamere-zihiga",
+      "territory": "Zuberoa",
+      "name": "Gamere-Zihiga",
+      "accepted_answers": [
+        "Gamere-Zihiga",
+        "Camou-Cihigue"
+      ]
+    },
+    {
+      "id": "zuberoa-garindaine",
+      "territory": "Zuberoa",
+      "name": "Garindaine",
+      "accepted_answers": [
+        "Garindaine",
+        "Garindein"
+      ]
+    },
+    {
+      "id": "zuberoa-gotaine-irabarne",
+      "territory": "Zuberoa",
+      "name": "Gotaine-Irabarne",
+      "accepted_answers": [
+        "Gotaine-Irabarne",
+        "Gotein-Libarrenx"
+      ]
+    },
+    {
+      "id": "zuberoa-hauze",
+      "territory": "Zuberoa",
+      "name": "Hauze",
+      "accepted_answers": [
+        "Hauze",
+        "Haux"
+      ]
+    },
+    {
+      "id": "zuberoa-idauze-mendi",
+      "territory": "Zuberoa",
+      "name": "Idauze-Mendi",
+      "accepted_answers": [
+        "Idauze-Mendi",
+        "Idaux-Mendy"
+      ]
+    },
+    {
+      "id": "zuberoa-iruri",
+      "territory": "Zuberoa",
+      "name": "Iruri",
+      "accepted_answers": [
+        "Iruri",
+        "Trois-Villes"
+      ]
+    },
+    {
+      "id": "zuberoa-jestaze",
+      "territory": "Zuberoa",
+      "name": "Jestaze",
+      "accepted_answers": [
+        "Jestaze",
+        "Gestas"
+      ]
+    },
+    {
+      "id": "zuberoa-lakarri-arhane-sarrikotagaine",
+      "territory": "Zuberoa",
+      "name": "Lakarri-Arhane-Sarrikotagaine",
+      "accepted_answers": [
+        "Lakarri-Arhane-Sarrikotagaine",
+        "Lacarry-Arhan-Charritte-de-Haut"
+      ]
+    },
+    {
+      "id": "zuberoa-larraine",
+      "territory": "Zuberoa",
+      "name": "Larraine",
+      "accepted_answers": [
+        "Larraine",
+        "Larrau"
+      ]
+    },
+    {
+      "id": "zuberoa-lexantzu-zunharre",
+      "territory": "Zuberoa",
+      "name": "Lexantzü-Zünharre",
+      "accepted_answers": [
+        "Lexantzü-Zünharre",
+        "Lichans-Sunhar"
+      ]
+    },
+    {
+      "id": "zuberoa-ligi-atherei",
+      "territory": "Zuberoa",
+      "name": "Ligi-Atherei",
+      "accepted_answers": [
+        "Ligi-Atherei",
+        "Licq-Athérey"
+      ]
+    },
+    {
+      "id": "zuberoa-liginaga-astue",
+      "territory": "Zuberoa",
+      "name": "Liginaga-Astüe",
+      "accepted_answers": [
+        "Liginaga-Astüe",
+        "Laguinge-Restoue"
+      ]
+    },
+    {
+      "id": "zuberoa-lohitzune-oihergi",
+      "territory": "Zuberoa",
+      "name": "Lohitzüne-Oihergi",
+      "accepted_answers": [
+        "Lohitzüne-Oihergi",
+        "Lohitzun-Oyhercq"
+      ]
+    },
+    {
+      "id": "zuberoa-maule-lextarre",
+      "territory": "Zuberoa",
+      "name": "Maule-Lextarre",
+      "accepted_answers": [
+        "Maule-Lextarre",
+        "Mauléon-Licharre"
+      ]
+    },
+    {
+      "id": "zuberoa-mendikota",
+      "territory": "Zuberoa",
+      "name": "Mendikota",
+      "accepted_answers": [
+        "Mendikota",
+        "Menditte"
+      ]
+    },
+    {
+      "id": "zuberoa-mitikile-larrori-mendibile",
+      "territory": "Zuberoa",
+      "name": "Mitikile-Larrori-Mendibile",
+      "accepted_answers": [
+        "Mitikile-Larrori-Mendibile",
+        "Moncayolle-Larrory-Mendibieu"
+      ]
+    },
+    {
+      "id": "zuberoa-montori",
+      "territory": "Zuberoa",
+      "name": "Montori",
+      "accepted_answers": [
+        "Montori",
+        "Montory"
+      ]
+    },
+    {
+      "id": "zuberoa-muskildi",
+      "territory": "Zuberoa",
+      "name": "Muskildi",
+      "accepted_answers": [
+        "Muskildi",
+        "Musculdy"
+      ]
+    },
+    {
+      "id": "zuberoa-ospitalepea",
+      "territory": "Zuberoa",
+      "name": "Ospitalepea",
+      "accepted_answers": [
+        "Ospitalepea",
+        "L'Hôpital-Saint-Blaise"
+      ]
+    },
+    {
+      "id": "zuberoa-ozaraine-erribareita",
+      "territory": "Zuberoa",
+      "name": "Ozaraine-Erribareita",
+      "accepted_answers": [
+        "Ozaraine-Erribareita",
+        "Osserain-Rivareyte"
+      ]
+    },
+    {
+      "id": "zuberoa-ozaze-zuhara",
+      "territory": "Zuberoa",
+      "name": "Ozaze-Zühara",
+      "accepted_answers": [
+        "Ozaze-Zühara",
+        "Ossas-Suhare"
+      ]
+    },
+    {
+      "id": "zuberoa-santa-grazi",
+      "territory": "Zuberoa",
+      "name": "Santa-Grazi",
+      "accepted_answers": [
+        "Santa-Grazi",
+        "Sainte-Engrâce"
+      ]
+    },
+    {
+      "id": "zuberoa-sarrikotapea",
+      "territory": "Zuberoa",
+      "name": "Sarrikotapea",
+      "accepted_answers": [
+        "Sarrikotapea",
+        "Charritte-de-Bas"
+      ]
+    },
+    {
+      "id": "zuberoa-sohuta",
+      "territory": "Zuberoa",
+      "name": "Sohüta",
+      "accepted_answers": [
+        "Sohüta",
+        "Chéraute"
+      ]
+    },
+    {
+      "id": "zuberoa-urdinarbe",
+      "territory": "Zuberoa",
+      "name": "Urdiñarbe",
+      "accepted_answers": [
+        "Urdiñarbe",
+        "Ordiarp"
+      ]
+    },
+    {
+      "id": "zuberoa-urrustoi-larrabile",
+      "territory": "Zuberoa",
+      "name": "Urrüstoi-Larrabile",
+      "accepted_answers": [
+        "Urrüstoi-Larrabile",
+        "Arrast-Larrebieu"
+      ]
+    },
+    {
+      "id": "zuberoa-zalgize-doneztebe",
+      "territory": "Zuberoa",
+      "name": "Zalgize-Doneztebe",
+      "accepted_answers": [
+        "Zalgize-Doneztebe",
+        "Sauguis-Saint-Étienne"
+      ]
+    }
+  ]
+}
