@@ -51,6 +51,9 @@ let queue = [];
 let index = 0;
 let errors = 0;
 
+// Nom de la dernière commune révélée après trois erreurs.
+let revealedName = '';
+
 let zoom = 1;
 let pan = {x:0,y:0};
 
@@ -62,6 +65,8 @@ let originalViewBox = null;
 let currentDone = [];
 let currentFailed = [];
 let reviewMode = false;
+
+let municipalityMenu = null;
 
 let state = loadState();
 
@@ -96,7 +101,11 @@ function norm(s){
 }
 
 function answers(m){
-  return [...new Set([m.name,...(m.accepted_answers || [])]
+  return [...new Set([
+    m.name,
+    ...(m.accepted_answers || []),
+    ...(m.individual_answers || [])
+  ]
     .flatMap(a => String(a).split('/')))]
     .map(norm)
     .filter(Boolean);
@@ -294,8 +303,6 @@ async function loadMap(){
       };
     });
 
-    // Pour deux communes homonymes, on compare les deux
-    // associations possibles et on retient la meilleure.
     if(candidates.length === 2){
       const [m1,m2] = candidates;
       const [p1,p2] = positions;
@@ -416,10 +423,12 @@ function filterMapByScope(){
    COLORATION DES COMMUNES
 -------------------------------------------------- */
 
+// Seule la cible jaune est effacée à chaque nouvelle question.
+// Les communes rouges et vertes restent donc colorées.
 function clearQuestionMarks(){
-  mapSvg?.querySelectorAll('.is-target,.is-wrong')
+  mapSvg?.querySelectorAll('.is-target')
     .forEach(el =>
-      el.classList.remove('is-target','is-wrong')
+      el.classList.remove('is-target')
     );
 }
 
@@ -474,6 +483,87 @@ function restoreCorrectAnswers(){
   for(const id of currentDone){
     paintMunicipality(id,'correct');
   }
+
+  for(const id of currentFailed){
+    paintMunicipality(id,'wrong');
+  }
+}
+
+/* --------------------------------------------------
+   REVELATION MANUELLE - MODE IDATZIZ
+-------------------------------------------------- */
+
+// Affiche le nom au-dessus de la carte.
+function showMunicipalityName(m){
+  $('#mapInstruction').textContent = m.name;
+}
+
+// Ferme le menu contextuel.
+function closeMunicipalityMenu(){
+  if(municipalityMenu){
+    municipalityMenu.remove();
+    municipalityMenu = null;
+  }
+}
+
+// Révèle une commune et la marque en rouge.
+function revealMunicipality(m){
+  showMunicipalityName(m);
+
+  if(
+    currentDone.includes(m.id) ||
+    currentFailed.includes(m.id)
+  ){
+    return;
+  }
+
+  currentFailed.push(m.id);
+  state.mistakes[m.id] = true;
+
+  const s = state.stats[m.id] || {seen:0,correct:0};
+  s.seen++;
+  state.stats[m.id] = s;
+
+  paintMunicipality(m.id,'wrong');
+
+  updateScore();
+  persistProgress();
+
+  if(currentDone.length + currentFailed.length >= queue.length){
+    setTimeout(finishGame,600);
+  }
+}
+
+// Ouvre le menu contextuel « Ikusi ».
+function openMunicipalityMenu(e,m){
+  closeMunicipalityMenu();
+
+  municipalityMenu = document.createElement('div');
+  municipalityMenu.textContent = 'Ikusi';
+
+  Object.assign(municipalityMenu.style,{
+    position:'fixed',
+    left:`${e.clientX}px`,
+    top:`${e.clientY}px`,
+    zIndex:'99999',
+    padding:'10px 20px',
+    background:'#ffffff',
+    color:'#183c35',
+    border:'1px solid #cccccc',
+    borderRadius:'7px',
+    boxShadow:'0 3px 12px rgba(0,0,0,.2)',
+    cursor:'pointer',
+    fontSize:'14px',
+    fontWeight:'600'
+  });
+
+  municipalityMenu.addEventListener('click',event => {
+    event.stopPropagation();
+    revealMunicipality(m);
+    closeMunicipalityMenu();
+  });
+
+  document.body.appendChild(municipalityMenu);
 }
 
 /* --------------------------------------------------
@@ -485,6 +575,8 @@ async function initGame(resume=false){
   $('#stats').classList.add('hidden');
   $('#game').classList.remove('hidden');
   $('#pauseOverlay').classList.add('hidden');
+
+  closeMunicipalityMenu();
 
   try {
     if(!mapSvg){
@@ -537,6 +629,7 @@ async function initGame(resume=false){
   }
 
   errors = 0;
+  revealedName = '';
 
   $('#modeLabel').textContent = modeNames[mode];
   $('#scopeLabel').textContent = scope.name;
@@ -590,6 +683,8 @@ function showQuestion(){
   $('#shapeInput').value = '';
   $('#suggestions').innerHTML = '';
 
+  // Efface uniquement la cible jaune.
+  // Les communes rouges et vertes sont conservées.
   clearQuestionMarks();
 
   if(mode === 'locate'){
@@ -597,7 +692,11 @@ function showQuestion(){
   }
 
   if(mode === 'shape'){
-    $('#mapInstruction').textContent = 'Zein udalerri da?';
+    // Le nom révélé reste affiché jusqu'à
+    // la prochaine bonne réponse.
+    $('#mapInstruction').textContent =
+      revealedName || 'Zein udalerri da?';
+
     highlightTarget(m);
   }
 
@@ -630,7 +729,10 @@ function updateScore(){
 -------------------------------------------------- */
 
 function recordCorrect(m){
-  if(currentDone.includes(m.id)) return;
+  if(
+    currentDone.includes(m.id) ||
+    currentFailed.includes(m.id)
+  ) return;
 
   currentDone.push(m.id);
 
@@ -645,22 +747,51 @@ function recordCorrect(m){
 
   paintMunicipality(m.id,'correct');
 
+  // En Idatziz, le nom révélé disparaît après
+  // la saisie correcte d'une autre commune.
+  if(mode === 'write'){
+    $('#mapInstruction').textContent =
+      'Zure aurrerapena mapan ikus dezakezu';
+  }
+
   feedback('Oso ondo!','good');
 
   updateScore();
   persistProgress();
 }
 
+// Une commune ne devient rouge qu'après trois erreurs.
+// Son nom reste affiché pendant les questions suivantes.
 function mark(m,correct){
+  if(
+    !m ||
+    currentDone.includes(m.id) ||
+    currentFailed.includes(m.id)
+  ) return;
+
   if(correct){
     recordCorrect(m);
+
+    if(mode === 'shape'){
+      // La bonne réponse suivante efface le nom révélé.
+      revealedName = '';
+      $('#mapInstruction').textContent = 'Zein udalerri da?';
+    }
+
     setTimeout(nextQuestion,550);
     return;
   }
 
   errors++;
 
-  currentFailed.push(m.id);
+  // En Forma eta kokapena, vider la saisie
+  // après chaque mauvaise réponse.
+  if(mode === 'shape'){
+    $('#shapeInput').value = '';
+    $('#suggestions').innerHTML = '';
+    $('#shapeInput').focus();
+  }
+
   state.mistakes[m.id] = true;
 
   const s = state.stats[m.id] || {seen:0,correct:0};
@@ -669,10 +800,24 @@ function mark(m,correct){
   state.stats[m.id] = s;
 
   if(errors >= 3){
+
+    // Enregistrer définitivement la commune comme ratée.
+    if(!currentFailed.includes(m.id)){
+      currentFailed.push(m.id);
+    }
+
+    // Révéler le nom et le conserver pour les
+    // questions suivantes.
+    if(mode === 'shape'){
+      revealedName = m.name;
+      $('#mapInstruction').textContent = revealedName;
+    }
+
     feedback(`Erantzuna: ${m.name}`,'bad');
 
     paintTarget('wrong');
 
+    updateScore();
     persistProgress();
 
     setTimeout(nextQuestion,1250);
@@ -722,7 +867,8 @@ function submitFreeAnswer(){
   if(!norm(val)) return;
 
   const remaining = queue.filter(item =>
-    !currentDone.includes(item.id)
+    !currentDone.includes(item.id) &&
+    !currentFailed.includes(item.id)
   );
 
   // Correspondances exactes d'abord.
@@ -730,21 +876,35 @@ function submitFreeAnswer(){
     answers(m).includes(norm(val))
   );
 
-  // Sinon, recherche approximative.
+  // Si aucune correspondance exacte,
+  // recherche approximative.
   if(!matches.length){
-    matches = remaining.filter(m =>
+    const approximate = remaining.filter(m =>
       matchesAnswer(m,val)
     );
+
+    // Une réponse approximative doit être unique.
+    if(approximate.length === 1){
+      matches = approximate;
+    }
   }
 
-  if(matches.length !== 1){
+  // Aucune correspondance.
+  if(!matches.length){
     const alreadyFound = queue.find(item =>
       currentDone.includes(item.id) &&
       matchesAnswer(item,val)
     );
 
+    const alreadyRevealed = queue.find(item =>
+      currentFailed.includes(item.id) &&
+      matchesAnswer(item,val)
+    );
+
     if(alreadyFound){
       feedback(`${alreadyFound.name}: dagoeneko asmatuta!`,'bad');
+    } else if(alreadyRevealed){
+      feedback(`${alreadyRevealed.name}: dagoeneko agerian!`,'bad');
     } else {
       feedback('Ez dugu udalerri hori aurkitu. Saiatu berriro.','bad');
     }
@@ -753,12 +913,14 @@ function submitFreeAnswer(){
     return;
   }
 
-  recordCorrect(matches[0]);
+  // Toutes les correspondances exactes sont validées.
+  // Cela permet de résoudre les homonymes ensemble.
+  matches.forEach(m => recordCorrect(m));
 
   $('#answer').value = '';
   $('#answer').focus();
 
-  if(currentDone.length >= queue.length){
+  if(currentDone.length + currentFailed.length >= queue.length){
     setTimeout(finishGame,600);
   }
 }
@@ -865,6 +1027,7 @@ function startReview(){
   currentFailed = [];
   reviewMode = true;
   errors = 0;
+  revealedName = '';
 
   $('#home').classList.add('hidden');
   $('#stats').classList.add('hidden');
@@ -880,6 +1043,9 @@ function startReview(){
   restoreCorrectAnswers();
 
   if(mode === 'write'){
+    $('#mapInstruction').textContent =
+      'Zure aurrerapena mapan ikus dezakezu';
+
     $('#answer').value = '';
     $('#feedback').textContent = '';
     $('#answer').focus();
@@ -1003,6 +1169,7 @@ function setup(){
 
   // Retour au menu.
   $('#menuBtn').onclick = () => {
+    closeMunicipalityMenu();
     persistProgress();
 
     $('#game').classList.add('hidden');
@@ -1027,12 +1194,17 @@ function setup(){
   };
 
   // Passer une commune.
+  // Une commune passée devient définitivement rouge.
   $('#skipBtn').onclick = () => {
     if(mode === 'write') return;
 
-    if(queue[index]){
-      currentFailed.push(queue[index].id);
-      state.mistakes[queue[index].id] = true;
+    const m = queue[index];
+
+    if(m && !currentFailed.includes(m.id)){
+      currentFailed.push(m.id);
+      state.mistakes[m.id] = true;
+
+      paintMunicipality(m.id,'wrong');
 
       persistProgress();
       nextQuestion();
@@ -1053,31 +1225,105 @@ function setup(){
   $('#zoomOut').onclick = () => setZoom(zoom/1.2);
   $('#zoomReset').onclick = resetMapView;
 
-  // Clic sur les communes dans Kokapena.
+  // Clic gauche sur les communes.
   $('#mapCanvas').addEventListener('click',e => {
-    if(mode !== 'locate') return;
-
     const el = e.target.closest('[data-game-muni]');
-
     if(!el) return;
 
-    const m = queue[index];
-
-    if(!m) return;
-
     const clicked = mapGroups.get(el.dataset.gameMuni);
-
     if(!clicked) return;
 
-    if(!scope.territories.includes(
-      clicked.municipality.territory
-    )) return;
+    const municipality = clicked.municipality;
 
-    mark(m,el.dataset.gameMuni === m.id);
+    if(!scope.territories.includes(municipality.territory)){
+      return;
+    }
+
+    if(mode === 'write'){
+      // En Idatziz, clic sur une commune rouge ou verte :
+      // affiche simplement son nom.
+      if(
+        currentDone.includes(municipality.id) ||
+        currentFailed.includes(municipality.id)
+      ){
+        showMunicipalityName(municipality);
+      }
+
+      return;
+    }
+
+    if(mode !== 'locate') return;
+
+    const m = queue[index];
+    if(!m) return;
+
+    mark(m,municipality.id === m.id);
   });
+
+  // Clic droit : menu « Ikusi » en mode Idatziz.
+  $('#mapCanvas').addEventListener('contextmenu',e => {
+    if(mode !== 'write') return;
+
+    const el = e.target.closest('[data-game-muni]');
+    if(!el) return;
+
+    const clicked = mapGroups.get(el.dataset.gameMuni);
+    if(!clicked) return;
+
+    const municipality = clicked.municipality;
+
+    if(!scope.territories.includes(municipality.territory)){
+      return;
+    }
+
+    e.preventDefault();
+    e.stopPropagation();
+
+    openMunicipalityMenu(e,municipality);
+  });
+
+  // Fermer le menu lorsqu'on clique ailleurs.
+  document.addEventListener('click',e => {
+    if(municipalityMenu && !municipalityMenu.contains(e.target)){
+      closeMunicipalityMenu();
+    }
+  });
+
+  document.addEventListener('scroll',closeMunicipalityMenu,true);
 
   // Déplacement de la carte.
   const vp = $('#mapViewport');
+  const canvas = $('#mapCanvas');
+
+  // Le zoom est calculé depuis le coin supérieur gauche du canvas.
+  canvas.style.transformOrigin = '0 0';
+
+  // Zoom à la molette, centré sur la position du curseur.
+  vp.addEventListener('wheel', e => {
+    e.preventDefault();
+
+    const facteur = e.deltaY < 0 ? 1.12 : 1 / 1.12;
+    const nouveauZoom = Math.max(0.65, Math.min(4, zoom * facteur));
+
+    if (nouveauZoom === zoom) return;
+
+    const rect = canvas.getBoundingClientRect();
+
+    // Position du canvas avant transformation.
+    const origineX = rect.left - pan.x;
+    const origineY = rect.top - pan.y;
+
+    // Position du curseur dans le canvas, avant le nouveau zoom.
+    const pointX = (e.clientX - rect.left) / zoom;
+    const pointY = (e.clientY - rect.top) / zoom;
+
+    // Ajuste le déplacement pour conserver le point sous le curseur.
+    pan.x = e.clientX - origineX - pointX * nouveauZoom;
+    pan.y = e.clientY - origineY - pointY * nouveauZoom;
+
+    zoom = nouveauZoom;
+    applyTransform();
+  }, { passive: false });
 
   let drag = null;
   let moved = false;

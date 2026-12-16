@@ -112,3 +112,7 @@
   pointer-events: all;
 }
 
+.map-canvas svg {
+  transform: rotate(-9deg);
+  transform-origin: center center;
+}

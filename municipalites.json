@@ -558,6 +558,10 @@
       "accepted_answers": [
         "Biurrun-Olkotz",
         "Biurrun-Olcoz"
+      ],
+      "individual_answers": [
+        "Biurrun",
+        "Olkotz"
       ]
     },
     {
@@ -1445,6 +1449,10 @@
       "accepted_answers": [
         "Lizoainibar-Arriasgoiti",
         "Lizoáin-Arriasgoiti"
+      ],
+      "individual_answers": [
+        "Lizoainibar",
+        "Arriasgoiti"
       ]
     },
     {
@@ -1823,6 +1831,10 @@
       "accepted_answers": [
         "Orotz-Betelu",
         "Oroz-Betelu"
+      ],
+      "individual_answers": [
+        "Orotz",
+        "Betelu"
       ]
     },
     {
@@ -1993,6 +2005,10 @@
       "accepted_answers": [
         "Tebas - Muru Artederreta",
         "Tiebas - Muruarte de Reta"
+      ],
+      "individual_answers": [
+        "Tebas",
+        "Muru Artederreta"
       ]
     },
     {
@@ -2389,6 +2405,10 @@
       "name": "Arraia-Maeztu",
       "accepted_answers": [
         "Arraia-Maeztu"
+      ],
+      "individual_answers": [
+        "Arraia",
+        "Maeztu"
       ]
     },
     {
@@ -2397,6 +2417,10 @@
       "name": "Arratzua-Ubarrundia",
       "accepted_answers": [
         "Arratzua-Ubarrundia"
+      ],
+      "individual_answers": [
+        "Arratzua",
+        "Ubarrundia"
       ]
     },
     {
@@ -2527,6 +2551,10 @@
       "name": "Iruraiz-Gauna",
       "accepted_answers": [
         "Iruraiz-Gauna"
+      ],
+      "individual_answers": [
+        "Iruraiz",
+        "Gauna"
       ]
     },
     {
@@ -3152,6 +3180,10 @@
       "accepted_answers": [
         "Gamiz-Fika",
         "Gamiz-Fica"
+      ],
+      "individual_answers": [
+        "Gamiz",
+        "Fika"
       ]
     },
     {
@@ -3188,6 +3220,10 @@
       "accepted_answers": [
         "Gernika-Lumo",
         "Guernica y Luno"
+      ],
+      "individual_answers": [
+        "Gernika",
+        "Lumo"
       ]
     },
     {
@@ -3399,6 +3435,10 @@
       "accepted_answers": [
         "Markina-Xemein",
         "Marquina-Jeméin"
+      ],
+      "individual_answers": [
+        "Markina",
+        "Xemein"
       ]
     },
     {
@@ -3738,6 +3778,10 @@
       "accepted_answers": [
         "Ziortza-Bolibar",
         "Cenarruza-Puebla de Bolívar"
+      ],
+      "individual_answers": [
+        "Ziortza",
+        "Bolibar"
       ]
     },
     {
@@ -3975,6 +4019,10 @@
       "accepted_answers": [
         "Bidania-Goiatz",
         "Bidegoian"
+      ],
+      "individual_answers": [
+        "Bidania",
+        "Goiatz"
       ]
     },
     {
@@ -4061,6 +4109,10 @@
       "name": "Ezkio-Itsaso",
       "accepted_answers": [
         "Ezkio-Itsaso"
+      ],
+      "individual_answers": [
+        "Ezkio",
+        "Itsaso"
       ]
     },
     {
@@ -4185,6 +4237,10 @@
       "name": "Lasarte-Oria",
       "accepted_answers": [
         "Lasarte-Oria"
+      ],
+      "individual_answers": [
+        "Lasarte",
+        "Oria"
       ]
     },
     {
@@ -4856,6 +4912,11 @@
       "accepted_answers": [
         "Ahatsa-Altzieta-Bazkazane",
         "Ahaxe-Alciette-Bascassan"
+      ],
+      "individual_answers": [
+        "Ahatsa",
+        "Altzieta",
+        "Bazkazane"
       ]
     },
     {
@@ -4874,6 +4935,10 @@
       "accepted_answers": [
         "Ainhize-Monjolose",
         "Ainhice-Mongelos"
+      ],
+      "individual_answers": [
+        "Ainhize",
+        "Monjolose"
       ]
     },
     {
@@ -4982,6 +5047,10 @@
       "accepted_answers": [
         "Duzunaritze-Sarasketa",
         "Bussunarits-Sarrasquette"
+      ],
+      "individual_answers": [
+        "Duzunaritze",
+        "Sarasketa"
       ]
     },
     {
@@ -4991,6 +5060,10 @@
       "accepted_answers": [
         "Buztintze-Hiriberri",
         "Bustince-Iriberry"
+      ],
+      "individual_answers": [
+        "Buztintze",
+        "Hiriberri"
       ]
     },
     {
@@ -5162,6 +5235,10 @@
       "accepted_answers": [
         "Izura-Azme",
         "Ostabat-Asme"
+      ],
+      "individual_answers": [
+        "Izura",
+        "Azme"
       ]
     },
     {
@@ -5200,6 +5277,10 @@
       "accepted_answers": [
         "Donaixti-Ibarre",
         "Saint-Just-Ibarre"
+      ],
+      "individual_answers": [
+        "Donaixti",
+        "Ibarre"
       ]
     },
     {
@@ -5254,6 +5335,11 @@
       "accepted_answers": [
         "Aiziritze-Gamue-Zohazti",
         "Aïcirits-Camou-Suhast"
+      ],
+      "individual_answers": [
+        "Aiziritze",
+        "Gamue",
+        "Zohazti"
       ]
     },
     {
@@ -5263,6 +5349,10 @@
       "accepted_answers": [
         "Amendüze-Unaso",
         "Amendeuix-Oneix"
+      ],
+      "individual_answers": [
+        "Amendüze",
+        "Unaso"
       ]
     },
     {
@@ -5272,6 +5362,10 @@
       "accepted_answers": [
         "Amorotze-Zokotze",
         "Amorots-Succos"
+      ],
+      "individual_answers": [
+        "Amorotze",
+        "Zokotze"
       ]
     },
     {
@@ -5290,6 +5384,10 @@
       "accepted_answers": [
         "Arberatze-Zilhekoa",
         "Arberats-Sillègue"
+      ],
+      "individual_answers": [
+        "Arberatze",
+        "Zilhekoa"
       ]
     },
     {
@@ -5299,6 +5397,10 @@
       "accepted_answers": [
         "Arboti-Zohota",
         "Arbouet-Sussaute"
+      ],
+      "individual_answers": [
+        "Arboti",
+        "Zohota"
       ]
     },
     {
@@ -5308,6 +5410,10 @@
       "accepted_answers": [
         "Arrueta-Sarrikota",
         "Arraute-Charritte"
+      ],
+      "individual_answers": [
+        "Arrueta",
+        "Sarrikota"
       ]
     },
     {
@@ -5335,6 +5441,10 @@
       "accepted_answers": [
         "Behaskane-Laphizketa",
         "Béhasque-Lapiste"
+      ],
+      "individual_answers": [
+        "Behaskane",
+        "Laphizketa"
       ]
     },
     {
@@ -5344,6 +5454,10 @@
       "accepted_answers": [
         "Burgue-Erreiti",
         "Bergouey-Viellenave"
+      ],
+      "individual_answers": [
+        "Burgue",
+        "Erreiti"
       ]
     },
     {
@@ -5437,6 +5551,10 @@
       "accepted_answers": [
         "Labetze-Bizkai",
         "Labets-Biscay"
+      ],
+      "individual_answers": [
+        "Labetze",
+        "Bizkai"
       ]
     },
     {
@@ -5446,6 +5564,10 @@
       "accepted_answers": [
         "Larribarre-Sorhapürü",
         "Larribarre-Sorhapuru"
+      ],
+      "individual_answers": [
+        "Larribarre",
+        "Sorhapürü"
       ]
     },
     {
@@ -5455,6 +5577,10 @@
       "accepted_answers": [
         "Lüküze-Altzümarta",
         "Luxe-Sumberraute"
+      ],
+      "individual_answers": [
+        "Lüküze",
+        "Altzümarta"
       ]
     },
     {
@@ -5545,6 +5671,11 @@
       "accepted_answers": [
         "Aloze-Ziboze-Onizegaine",
         "Alos-Sibas-Abense"
+      ],
+      "individual_answers": [
+        "Aloze",
+        "Ziboze",
+        "Onizegaine"
       ]
     },
     {
@@ -5554,6 +5685,11 @@
       "accepted_answers": [
         "Altzai-Altzabeheti-Zunharreta",
         "Alçay-Alçabéhéty-Sunharette"
+      ],
+      "individual_answers": [
+        "Altzai",
+        "Altzabeheti",
+        "Zunharreta"
       ]
     },
     {
@@ -5581,6 +5717,11 @@
       "accepted_answers": [
         "Arüe-Ithorrotze-Olhaibi",
         "Aroue-Ithorots-Olhaïby"
+      ],
+      "individual_answers": [
+        "Arüe",
+        "Ithorrotze",
+        "Olhaibi"
       ]
     },
     {
@@ -5590,6 +5731,10 @@
       "accepted_answers": [
         "Atharratze-Sorholüze",
         "Tardets-Sorholus"
+      ],
+      "individual_answers": [
+        "Atharratze",
+        "Sorholüze"
       ]
     },
     {
@@ -5608,6 +5753,10 @@
       "accepted_answers": [
         "Berrogaine-Lahüntze",
         "Berrogain-Laruns"
+      ],
+      "individual_answers": [
+        "Berrogaine",
+        "Lahüntze"
       ]
     },
     {
@@ -5617,6 +5766,10 @@
       "accepted_answers": [
         "Bildoze-Onizepea",
         "Viodos-Abense-de-Bas"
+      ],
+      "individual_answers": [
+        "Bildoze",
+        "Onizepea"
       ]
     },
     {
@@ -5626,6 +5779,10 @@
       "accepted_answers": [
         "Domintxaine-Berroeta",
         "Domezain-Berraute"
+      ],
+      "individual_answers": [
+        "Domintxaine",
+        "Berroeta"
       ]
     },
     {
@@ -5662,6 +5819,10 @@
       "accepted_answers": [
         "Ezpeize-Ündüreine",
         "Espès-Undurein"
+      ],
+      "individual_answers": [
+        "Ezpeize",
+        "Ündüreine"
       ]
     },
     {
@@ -5671,6 +5832,10 @@
       "accepted_answers": [
         "Gamere-Zihiga",
         "Camou-Cihigue"
+      ],
+      "individual_answers": [
+        "Gamere",
+        "Zihiga"
       ]
     },
     {
@@ -5689,6 +5854,10 @@
       "accepted_answers": [
         "Gotaine-Irabarne",
         "Gotein-Libarrenx"
+      ],
+      "individual_answers": [
+        "Gotaine",
+        "Irabarne"
       ]
     },
     {
@@ -5707,6 +5876,10 @@
       "accepted_answers": [
         "Idauze-Mendi",
         "Idaux-Mendy"
+      ],
+      "individual_answers": [
+        "Idauze",
+        "Mendi"
       ]
     },
     {
@@ -5734,6 +5907,11 @@
       "accepted_answers": [
         "Lakarri-Arhane-Sarrikotagaine",
         "Lacarry-Arhan-Charritte-de-Haut"
+      ],
+      "individual_answers": [
+        "Lakarri",
+        "Arhane",
+        "Sarrikotagaine"
       ]
     },
     {
@@ -5752,6 +5930,10 @@
       "accepted_answers": [
         "Lexantzü-Zünharre",
         "Lichans-Sunhar"
+      ],
+      "individual_answers": [
+        "Lexantzü",
+        "Zünharre"
       ]
     },
     {
@@ -5761,6 +5943,10 @@
       "accepted_answers": [
         "Ligi-Atherei",
         "Licq-Athérey"
+      ],
+      "individual_answers": [
+        "Ligi",
+        "Atherei"
       ]
     },
     {
@@ -5770,6 +5956,10 @@
       "accepted_answers": [
         "Liginaga-Astüe",
         "Laguinge-Restoue"
+      ],
+      "individual_answers": [
+        "Liginaga",
+        "Astüe"
       ]
     },
     {
@@ -5779,6 +5969,10 @@
       "accepted_answers": [
         "Lohitzüne-Oihergi",
         "Lohitzun-Oyhercq"
+      ],
+      "individual_answers": [
+        "Lohitzüne",
+        "Oihergi"
       ]
     },
     {
@@ -5788,6 +5982,10 @@
       "accepted_answers": [
         "Maule-Lextarre",
         "Mauléon-Licharre"
+      ],
+      "individual_answers": [
+        "Maule",
+        "Lextarre"
       ]
     },
     {
@@ -5806,6 +6004,11 @@
       "accepted_answers": [
         "Mitikile-Larrori-Mendibile",
         "Moncayolle-Larrory-Mendibieu"
+      ],
+      "individual_answers": [
+        "Mitikile",
+        "Larrori",
+        "Mendibile"
       ]
     },
     {
@@ -5842,6 +6045,10 @@
       "accepted_answers": [
         "Ozaraine-Erribareita",
         "Osserain-Rivareyte"
+      ],
+      "individual_answers": [
+        "Ozaraine",
+        "Erribareita"
       ]
     },
     {
@@ -5851,6 +6058,10 @@
       "accepted_answers": [
         "Ozaze-Zühara",
         "Ossas-Suhare"
+      ],
+      "individual_answers": [
+        "Ozaze",
+        "Zühara"
       ]
     },
     {
@@ -5896,6 +6107,10 @@
       "accepted_answers": [
         "Urrüstoi-Larrabile",
         "Arrast-Larrebieu"
+      ],
+      "individual_answers": [
+        "Urrüstoi",
+        "Larrabile"
       ]
     },
     {
@@ -5905,6 +6120,44 @@
       "accepted_answers": [
         "Zalgize-Doneztebe",
         "Sauguis-Saint-Étienne"
+      ],
+      "individual_answers": [
+        "Zalgize",
+        "Doneztebe"
+      ]
+    },
+    {
+      "id": "araba-condado-de-trevino",
+      "territory": "Araba",
+      "name": "Condado de Treviño",
+      "accepted_answers": [
+        "Condado de Treviño",
+        "Condado de Trevino",
+        "Treviño",
+        "Trevino",
+        "Trebiñu",
+        "Trebinu"
+      ]
+    },
+    {
+      "id": "araba-la-puebla-de-arganzon",
+      "territory": "Araba",
+      "name": "La Puebla de Arganzón",
+      "accepted_answers": [
+        "La Puebla de Arganzón",
+        "La Puebla de Arganzon",
+        "Argantzun",
+        "Argantzon"
+      ]
+    },
+    {
+      "id": "bizkaia-valle-de-villaverde",
+      "territory": "Bizkaia",
+      "name": "Valle de Villaverde",
+      "accepted_answers": [
+        "Valle de Villaverde",
+        "Villaverde",
+        "Turtzioz"
       ]
     }
   ]
