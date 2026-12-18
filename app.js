@@ -955,47 +955,7 @@ function finishGame(){
   save();
 
   const found = currentDone.length;
-  const notFound = queue.length - found;
-
-  $('#foundCount').textContent = found;
-  $('#notFoundCount').textContent = notFound;
-
-  if(notFound === 0){
-
-    $('#endTitle').textContent = 'Zorionak!';
-
-    $('#endMessage').textContent =
-      'Udalerri guztiak aurkitu dituzu! Lan bikaina!';
-
-  } else {
-
-    $('#endTitle').textContent = 'Jokoa amaitu da!';
-
-    $('#endMessage').textContent =
-      'Ondo egindako lana! Jarraitu praktikatzen!';
-
-  }
-
-  $('#endOverlay').classList.remove('hidden');
-
-  renderResume();
-}
-  // IDATZIZ : comportement actuel conservé.
-  if(mode === 'write'){
-
-    $('#game').classList.add('hidden');
-    $('#home').classList.remove('hidden');
-
-    $('#savedHint').textContent =
-      `Amaitu duzu! ${currentDone.length} / ${queue.length} udalerri asmatu dituzu.`;
-
-    renderResume();
-    return;
-  }
-
-  // KOKAPENA eta FORMA ETA KOKAPENA.
-  const found = currentDone.length;
-  const notFound = queue.length - found;
+  const notFound = currentFailed.length;
 
   $('#foundCount').textContent = found;
   $('#notFoundCount').textContent = notFound;
