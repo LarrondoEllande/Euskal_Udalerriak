@@ -22,6 +22,61 @@
   stroke-width: 1.8 !important;
 }
 
+
+/* FIN DE PARTIE */
+
+.end-card {
+  background: var(--paper);
+  padding: 35px;
+  border-radius: 18px;
+  text-align: center;
+  width: min(100%, 430px);
+}
+
+.end-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  margin: 15px 0 25px;
+}
+
+.end-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.end-stat {
+  background: #f4f3ec;
+  padding: 20px 10px;
+  border-radius: 12px;
+}
+
+.end-stat strong {
+  display: block;
+  font-size: 32px;
+  color: var(--green2);
+}
+
+.end-stat span {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+#endMessage {
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 20px 0;
+}
+
+.end-card button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+
 /* Commune à identifier : Forma eta kokapena */
 .map-canvas .is-target {
   fill: #efc34d !important;
