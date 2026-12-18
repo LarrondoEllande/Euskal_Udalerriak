@@ -39,18 +39,40 @@
   margin: 15px 0 25px;
 }
 
-.end-stats {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  margin-bottom: 20px;
+
+/* Centrage des statistiques dans le message de fin */
+.end-card .end-stats {
+  display: grid !important;
+  grid-template-columns: repeat(2, 200px);
+  justify-content: center !important;
+  align-items: stretch;
+  gap: 20px;
+
+  width: 100%;
+  max-width: none;
+  margin: 0 auto 20px;
+  box-sizing: border-box;
 }
 
-.end-stat {
-  background: #f4f3ec;
-  padding: 20px 10px;
-  border-radius: 12px;
+.end-card .end-stat {
+  width: 200px;
+  max-width: 100%;
+  text-align: center;
+  box-sizing: border-box;
 }
+
+/* Adaptation aux petits écrans */
+@media (max-width: 520px) {
+  .end-card .end-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .end-card .end-stat {
+    width: 100%;
+  }
+}
+
 
 .end-stat strong {
   display: block;
