@@ -982,11 +982,12 @@ function nextQuestion(){
    FIN DE PARTIE
 -------------------------------------------------- */
 
+
 function finishGame(){
   if(gameFinished) return;
 
-  // Empêche une fin prématurée si une question reste à traiter.
-  const completed = new Set([...currentDone,...currentFailed]);
+  // Vérifie que toutes les communes ont été traitées.
+  const completed = new Set([...currentDone, ...currentFailed]);
 
   if(completed.size < queue.length){
     return;
@@ -996,40 +997,48 @@ function finishGame(){
   closeMunicipalityMenu();
 
   const foundIds = new Set(currentDone);
-  const failedIds = new Set(currentFailed);
 
-  // Toute commune non trouvée à la fin est comptée comme non trouvée.
+  // Toute commune non trouvée est comptée comme telle.
   for(const municipality of queue){
-    if(!foundIds.has(municipality.id) && !failedIds.has(municipality.id)){
-      currentFailed.push(municipality.id);
+    if(!foundIds.has(municipality.id)){
+      if(!currentFailed.includes(municipality.id)){
+        currentFailed.push(municipality.id);
+      }
       state.mistakes[municipality.id] = true;
     }
   }
 
   const found = foundIds.size;
-  const notFound = Math.max(0,queue.length-found);
+  const notFound = Math.max(0, queue.length - found);
+
+  // Calcul du pourcentage de réussite.
+  const percentage = queue.length > 0
+    ? Math.round((found / queue.length) * 100)
+    : 0;
 
   state.progress[key()] = {
-    queue:queue.map(m => m.id),
-    index:queue.length,
-    done:[...currentDone],
-    failed:[...currentFailed],
-    active:false
+    queue: queue.map(m => m.id),
+    index: queue.length,
+    done: [...currentDone],
+    failed: [...currentFailed],
+    active: false
   };
 
   save();
 
+  // Affichage des statistiques.
   $('#foundCount').textContent = String(found);
   $('#notFoundCount').textContent = String(notFound);
 
+  // Message de fin en Euskara.
   if(notFound === 0){
     $('#endTitle').textContent = 'Zorionak!';
     $('#endMessage').textContent =
-      'Udalerri guztiak aurkitu dituzu! Lan bikaina!';
+      `Udalerri guztiak aurkitu dituzu! Lan bikaina! Arrakasta: ${percentage}%.`;
   } else {
     $('#endTitle').textContent = 'Jokoa amaitu da!';
     $('#endMessage').textContent =
-      'Ondo egindako lana! Jarraitu praktikatzen!';
+      `Ondo egindako lana! Jarraitu praktikatzen! Arrakasta: ${percentage}%.`;
   }
 
   $('#pauseOverlay').classList.add('hidden');
