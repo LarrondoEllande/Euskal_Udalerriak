@@ -66,6 +66,8 @@ let currentDone = [];
 let currentFailed = [];
 let reviewMode = false;
 
+let gameFinished = false;
+
 let municipalityMenu = null;
 
 let state = loadState();
@@ -571,6 +573,8 @@ function openMunicipalityMenu(e,m){
 -------------------------------------------------- */
 
 async function initGame(resume=false){
+   gameFinished = false;
+  $('#endOverlay').classList.add('hidden');
   $('#home').classList.add('hidden');
   $('#stats').classList.add('hidden');
   $('#game').classList.remove('hidden');
@@ -935,6 +939,11 @@ function nextQuestion(){
 -------------------------------------------------- */
 
 function finishGame(){
+
+  if(gameFinished) return;
+
+  gameFinished = true;
+
   const p = progressObj();
 
   p.active = false;
@@ -945,14 +954,47 @@ function finishGame(){
 
   save();
 
-  $('#game').classList.add('hidden');
-  $('#home').classList.remove('hidden');
+  // IDATZIZ : comportement actuel conservé.
+  if(mode === 'write'){
 
-  $('#savedHint').textContent =
-    `Amaitu duzu! ${currentDone.length} / ${queue.length} udalerri asmatu dituzu.`;
+    $('#game').classList.add('hidden');
+    $('#home').classList.remove('hidden');
+
+    $('#savedHint').textContent =
+      `Amaitu duzu! ${currentDone.length} / ${queue.length} udalerri asmatu dituzu.`;
+
+    renderResume();
+    return;
+  }
+
+  // KOKAPENA eta FORMA ETA KOKAPENA.
+  const found = currentDone.length;
+  const notFound = queue.length - found;
+
+  $('#foundCount').textContent = found;
+  $('#notFoundCount').textContent = notFound;
+
+  if(notFound === 0){
+
+    $('#endTitle').textContent = 'Zorionak!';
+
+    $('#endMessage').textContent =
+      'Udalerri guztiak aurkitu dituzu! Lan bikaina!';
+
+  } else {
+
+    $('#endTitle').textContent = 'Jokoa amaitu da!';
+
+    $('#endMessage').textContent =
+      'Ondo egindako lana! Jarraitu praktikatzen!';
+
+  }
+
+  $('#endOverlay').classList.remove('hidden');
 
   renderResume();
 }
+
 
 function renderResume(){
   const p = progressObj();
@@ -1137,6 +1179,16 @@ function setup(){
   $('#shapeInput').addEventListener('keydown',e => {
     if(e.key === 'Enter') submitAnswer();
   });
+
+     $('#endMenuBtn').onclick = () => {
+
+    $('#endOverlay').classList.add('hidden');
+
+    $('#game').classList.add('hidden');
+    $('#home').classList.remove('hidden');
+
+    renderResume();
+  };
 
   // Suggestions uniquement dans Forma eta kokapena.
   $('#shapeInput').addEventListener('input',() => {
