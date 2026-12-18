@@ -77,16 +77,33 @@ let state = loadState();
 -------------------------------------------------- */
 
 function loadState(){
+  const emptyState = {progress:{},stats:{},mistakes:{}};
+
   try {
-    return JSON.parse(localStorage.getItem(storeKey)) ||
-      {progress:{},stats:{},mistakes:{}};
-  } catch {
-    return {progress:{},stats:{},mistakes:{}};
+    const saved = JSON.parse(localStorage.getItem(storeKey));
+
+    if(!saved || typeof saved !== 'object') return emptyState;
+
+    return {
+      progress: saved.progress && typeof saved.progress === 'object'
+        ? saved.progress : {},
+      stats: saved.stats && typeof saved.stats === 'object'
+        ? saved.stats : {},
+      mistakes: saved.mistakes && typeof saved.mistakes === 'object'
+        ? saved.mistakes : {}
+    };
+  } catch(error) {
+    console.warn('Sauvegarde illisible, réinitialisation de la progression.',error);
+    return emptyState;
   }
 }
 
 function save(){
-  localStorage.setItem(storeKey,JSON.stringify(state));
+  try {
+    localStorage.setItem(storeKey,JSON.stringify(state));
+  } catch(error) {
+    console.error('Impossible de sauvegarder la progression :',error);
+  }
 }
 
 function key(){
@@ -179,16 +196,29 @@ function getCandidates(){
 }
 
 function progressObj(){
-  return state.progress[key()] ||
-    {queue:[],index:0,done:[],failed:[],active:false};
+  const saved = state.progress[key()];
+
+  if(!saved || typeof saved !== 'object'){
+    return {queue:[],index:0,done:[],failed:[],active:false};
+  }
+
+  return {
+    queue: Array.isArray(saved.queue) ? saved.queue : [],
+    index: Number.isInteger(saved.index) ? saved.index : 0,
+    done: Array.isArray(saved.done) ? saved.done : [],
+    failed: Array.isArray(saved.failed) ? saved.failed : [],
+    active: Boolean(saved.active)
+  };
 }
 
 function persistProgress(){
+  if(gameFinished) return;
+
   state.progress[key()] = {
     queue:queue.map(m => m.id),
     index,
-    done:currentDone,
-    failed:currentFailed,
+    done:[...currentDone],
+    failed:[...currentFailed],
     active:true
   };
 
@@ -510,6 +540,8 @@ function closeMunicipalityMenu(){
 
 // Révèle une commune et la marque en rouge.
 function revealMunicipality(m){
+  if(gameFinished) return;
+
   showMunicipalityName(m);
 
   if(
@@ -532,7 +564,7 @@ function revealMunicipality(m){
   persistProgress();
 
   if(currentDone.length + currentFailed.length >= queue.length){
-    setTimeout(finishGame,600);
+    finishGame();
   }
 }
 
@@ -607,17 +639,22 @@ async function initGame(resume=false){
 
   reviewMode = false;
 
-  if(resume && p.active && p.queue?.length){
+  if(resume && p.active && p.queue.length){
     const byId = new Map(candidates.map(m => [m.id,m]));
 
     queue = p.queue.map(id => byId.get(id)).filter(Boolean);
-    index = p.index || 0;
-    currentDone = p.done || [];
-    currentFailed = p.failed || [];
+    index = Math.max(0,Math.min(p.index,queue.length));
+    currentDone = p.done.filter(id => queue.some(m => m.id === id));
+    currentFailed = p.failed.filter(id => queue.some(m => m.id === id));
 
-    if(index >= queue.length && mode !== 'write'){
+    const completed = new Set([...currentDone,...currentFailed]);
+
+    // Une partie déjà terminée ne doit jamais être relancée comme une reprise.
+    if(!queue.length || completed.size >= queue.length || index >= queue.length && mode !== 'write'){
       resume = false;
     }
+  } else {
+    resume = false;
   }
 
   if(!resume){
@@ -768,6 +805,7 @@ function recordCorrect(m){
 // Son nom reste affiché pendant les questions suivantes.
 function mark(m,correct){
   if(
+    gameFinished ||
     !m ||
     currentDone.includes(m.id) ||
     currentFailed.includes(m.id)
@@ -843,6 +881,8 @@ function feedback(t,kind){
 }
 
 function submitAnswer(){
+  if(gameFinished) return;
+
   if(mode === 'write'){
     submitFreeAnswer();
     return;
@@ -866,6 +906,8 @@ function submitAnswer(){
 -------------------------------------------------- */
 
 function submitFreeAnswer(){
+  if(gameFinished) return;
+
   const val = $('#answer').value;
 
   if(!norm(val)) return;
@@ -925,11 +967,13 @@ function submitFreeAnswer(){
   $('#answer').focus();
 
   if(currentDone.length + currentFailed.length >= queue.length){
-    setTimeout(finishGame,600);
+    finishGame();
   }
 }
 
 function nextQuestion(){
+  if(gameFinished) return;
+
   index++;
   showQuestion();
 }
@@ -939,48 +983,60 @@ function nextQuestion(){
 -------------------------------------------------- */
 
 function finishGame(){
-
   if(gameFinished) return;
 
+  // Empêche une fin prématurée si une question reste à traiter.
+  const completed = new Set([...currentDone,...currentFailed]);
+
+  if(completed.size < queue.length){
+    return;
+  }
+
   gameFinished = true;
+  closeMunicipalityMenu();
 
-  const p = progressObj();
+  const foundIds = new Set(currentDone);
+  const failedIds = new Set(currentFailed);
 
-  p.active = false;
-  p.done = currentDone;
-  p.failed = currentFailed;
+  // Toute commune non trouvée à la fin est comptée comme non trouvée.
+  for(const municipality of queue){
+    if(!foundIds.has(municipality.id) && !failedIds.has(municipality.id)){
+      currentFailed.push(municipality.id);
+      state.mistakes[municipality.id] = true;
+    }
+  }
 
-  state.progress[key()] = p;
+  const found = foundIds.size;
+  const notFound = Math.max(0,queue.length-found);
+
+  state.progress[key()] = {
+    queue:queue.map(m => m.id),
+    index:queue.length,
+    done:[...currentDone],
+    failed:[...currentFailed],
+    active:false
+  };
 
   save();
 
-  const found = currentDone.length;
-  const notFound = currentFailed.length;
-
-  $('#foundCount').textContent = found;
-  $('#notFoundCount').textContent = notFound;
+  $('#foundCount').textContent = String(found);
+  $('#notFoundCount').textContent = String(notFound);
 
   if(notFound === 0){
-
     $('#endTitle').textContent = 'Zorionak!';
-
     $('#endMessage').textContent =
       'Udalerri guztiak aurkitu dituzu! Lan bikaina!';
-
   } else {
-
     $('#endTitle').textContent = 'Jokoa amaitu da!';
-
     $('#endMessage').textContent =
       'Ondo egindako lana! Jarraitu praktikatzen!';
-
   }
 
+  $('#pauseOverlay').classList.add('hidden');
   $('#endOverlay').classList.remove('hidden');
 
   renderResume();
 }
-
 
 function renderResume(){
   const p = progressObj();
