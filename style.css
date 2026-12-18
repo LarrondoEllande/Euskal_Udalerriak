@@ -26,87 +26,88 @@
 
 /* FIN DE PARTIE */
 
-.end-card {
+/* Le panneau de fin reprend la structure pause-card du HTML. */
+#endOverlay .pause-card {
   background: var(--paper);
+  width: min(100%, 430px);
+  max-width: 430px;
   padding: 35px;
+  margin: 0 auto;
   border-radius: 18px;
   text-align: center;
-  width: min(100%, 430px);
-  margin: 0 auto;
   box-sizing: border-box;
 }
 
-.end-card h2 {
+#endOverlay .pause-card h2 {
   font-family: 'Playfair Display', serif;
   font-size: 30px;
   margin: 15px 0 25px;
 }
 
-/* Statistiques : deux cases réellement centrées */
-.end-card .end-stats {
+/* Deux statistiques centrées dans le panneau de fin */
+#endOverlay .stat-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   justify-content: center;
   align-items: stretch;
   gap: 12px;
-
   width: 100%;
   max-width: 340px;
   margin: 25px auto;
   box-sizing: border-box;
 }
 
-.end-card .end-stat {
+#endOverlay .stat {
   width: 100%;
   min-width: 0;
   padding: 18px 8px;
   text-align: center;
-  box-sizing: border-box;
   background: #f4f3ec;
   border-radius: 12px;
+  box-sizing: border-box;
 }
 
-.end-stat strong {
+#endOverlay .stat strong {
   display: block;
   font-size: 32px;
   color: var(--green2);
+  text-align: center;
 }
 
-.end-stat span {
+#endOverlay .stat span {
   display: block;
   font-size: 11px;
   color: var(--muted);
   margin-top: 5px;
-  overflow-wrap: break-word;
   text-align: center;
+  overflow-wrap: break-word;
 }
 
-#endMessage {
+#endOverlay #endMessage {
   font-weight: 700;
   line-height: 1.5;
   margin: 20px 0;
 }
 
-.end-card button {
+#endOverlay .pause-card button {
   width: 100%;
   margin-top: 10px;
 }
 
-/* Adaptation aux petits écrans */
 @media (max-width: 520px) {
-  .end-card {
+  #endOverlay .pause-card {
     padding: 25px 18px;
   }
 
-  .end-card .end-stats {
+  #endOverlay .stat-grid {
     gap: 10px;
   }
 
-  .end-card .end-stat {
+  #endOverlay .stat {
     padding: 15px 5px;
   }
 
-  .end-stat strong {
+  #endOverlay .stat strong {
     font-size: 27px;
   }
 }
