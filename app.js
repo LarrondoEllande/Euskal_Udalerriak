@@ -954,6 +954,32 @@ function finishGame(){
 
   save();
 
+  const found = currentDone.length;
+  const notFound = queue.length - found;
+
+  $('#foundCount').textContent = found;
+  $('#notFoundCount').textContent = notFound;
+
+  if(notFound === 0){
+
+    $('#endTitle').textContent = 'Zorionak!';
+
+    $('#endMessage').textContent =
+      'Udalerri guztiak aurkitu dituzu! Lan bikaina!';
+
+  } else {
+
+    $('#endTitle').textContent = 'Jokoa amaitu da!';
+
+    $('#endMessage').textContent =
+      'Ondo egindako lana! Jarraitu praktikatzen!';
+
+  }
+
+  $('#endOverlay').classList.remove('hidden');
+
+  renderResume();
+}
   // IDATZIZ : comportement actuel conservé.
   if(mode === 'write'){
 
@@ -1052,6 +1078,9 @@ function showStats(){
 -------------------------------------------------- */
 
 function startReview(){
+     gameFinished = false;
+  $('#endOverlay').classList.add('hidden');
+   
   const wrong = data.municipalities.filter(m =>
     state.mistakes?.[m.id] &&
     scope.territories.includes(m.territory) &&
