@@ -171,3 +171,24 @@
   transform: rotate(-9deg);
   transform-origin: center center;
 }
+
+
+/* Centrage des statistiques de fin de partie */
+.end-stats {
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.end-stat {
+  width: 180px;
+  max-width: 100%;
+  text-align: center;
+  box-sizing: border-box;
+}
