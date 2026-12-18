@@ -23,6 +23,7 @@
 }
 
 
+
 /* FIN DE PARTIE */
 
 .end-card {
@@ -31,6 +32,8 @@
   border-radius: 18px;
   text-align: center;
   width: min(100%, 430px);
+  margin: 0 auto;
+  box-sizing: border-box;
 }
 
 .end-card h2 {
@@ -39,40 +42,29 @@
   margin: 15px 0 25px;
 }
 
-
-/* Centrage des statistiques dans le message de fin */
+/* Statistiques : deux cases réellement centrées */
 .end-card .end-stats {
-  display: grid !important;
-  grid-template-columns: repeat(2, 200px);
-  justify-content: center !important;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-content: center;
   align-items: stretch;
-  gap: 20px;
+  gap: 12px;
 
   width: 100%;
-  max-width: none;
-  margin: 0 auto 20px;
+  max-width: 340px;
+  margin: 25px auto;
   box-sizing: border-box;
 }
 
 .end-card .end-stat {
-  width: 200px;
-  max-width: 100%;
+  width: 100%;
+  min-width: 0;
+  padding: 18px 8px;
   text-align: center;
   box-sizing: border-box;
+  background: #f4f3ec;
+  border-radius: 12px;
 }
-
-/* Adaptation aux petits écrans */
-@media (max-width: 520px) {
-  .end-card .end-stats {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-  }
-
-  .end-card .end-stat {
-    width: 100%;
-  }
-}
-
 
 .end-stat strong {
   display: block;
@@ -85,6 +77,8 @@
   font-size: 11px;
   color: var(--muted);
   margin-top: 5px;
+  overflow-wrap: break-word;
+  text-align: center;
 }
 
 #endMessage {
@@ -98,6 +92,24 @@
   margin-top: 10px;
 }
 
+/* Adaptation aux petits écrans */
+@media (max-width: 520px) {
+  .end-card {
+    padding: 25px 18px;
+  }
+
+  .end-card .end-stats {
+    gap: 10px;
+  }
+
+  .end-card .end-stat {
+    padding: 15px 5px;
+  }
+
+  .end-stat strong {
+    font-size: 27px;
+  }
+}
 
 /* Commune à identifier : Forma eta kokapena */
 .map-canvas .is-target {
@@ -192,25 +204,4 @@
 .map-canvas svg {
   transform: rotate(-9deg);
   transform-origin: center center;
-}
-
-
-/* Centrage des statistiques de fin de partie */
-.end-stats {
-  width: 100%;
-  max-width: 390px;
-  margin: 0 auto 20px;
-
-  display: flex;
-  justify-content: center;
-  align-items: stretch;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-.end-stat {
-  width: 180px;
-  max-width: 100%;
-  text-align: center;
-  box-sizing: border-box;
 }
